@@ -136,7 +136,10 @@ class H(BaseHTTPRequestHandler):
                 import render as render_mod
                 key = q["key"][0]
                 p = draft_path(key)
-                report = render_mod.render(read_json(p), p.parent / "infographic.png")
+                from peoplelib import write_stamp
+                d = read_json(p)
+                report = render_mod.render(d, p.parent / "infographic.png")
+                write_stamp(p.parent / "infographic.png", d, report)
                 return self.send(200, {"report": report, "url": f"/content/drafts/{key}/infographic.png"})
             if u.path == "/api/check":
                 data = json.loads(self.body())

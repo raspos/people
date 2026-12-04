@@ -5,8 +5,8 @@ description: DataBrew '숫자로 보는'(people.databrew.co.kr) 인물 인포그
 
 # 숫자로 보는 — 매일 제작
 
-프로젝트: `C:\Users\kimwo\OneDrive\바탕 화면\_Projects\people` (먼저 그 폴더의 `CLAUDE.md` 를 읽고 원칙을 따른다).
-모든 명령은 그 폴더에서 `python scripts/...` 로 실행한다.
+프로젝트: 이 저장소(people). 먼저 저장소의 `CLAUDE.md` 를 읽고 원칙을 따른다.
+모든 명령은 저장소 폴더에서 `python scripts/...` 로 실행한다.
 
 ## 1. 제작 — "오늘의 숫자로 보는 콘텐츠를 제작해줘"
 1. 입력 JSON 과 사진을 찾는다. 사용자가 붙여 넣은 JSON 은 그대로 파일로 저장(내용 수정 금지). 사진 경로·사진 출처·이용 조건을 확인하고, 없으면 사용자에게 묻는다(사진을 만들어 내지 않는다).

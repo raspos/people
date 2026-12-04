@@ -20,7 +20,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from peoplelib import DRAFTS, PUBLISHED, ROOT, read_json, write_json  # noqa: E402
+from peoplelib import DRAFTS, PUBLISHED, ROOT, read_json, write_json, write_stamp  # noqa: E402
 import render as render_mod  # noqa: E402
 import validate as validate_mod  # noqa: E402
 
@@ -94,6 +94,7 @@ def main(argv=None):
     print("3) 인포그래픽 렌더")
     png = path.parent / "infographic.png"
     report = render_mod.render(data, png)
+    write_stamp(png, data, report)   # 발행은 이 PNG 를 그대로 쓴다(이후 초안이 바뀌면 발행 거부)
     print("  " + render_mod.describe(report).replace("\n", "\n  "))
 
     if not a.no_site:

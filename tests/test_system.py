@@ -102,8 +102,10 @@ class Render(unittest.TestCase):
         near = lambda c, t: all(abs(a - b) <= 4 for a, b in zip(c, t))
         self.assertTrue(near(im.getpixel((300, 315)), band), "왼쪽 위 띠")
         self.assertFalse(near(im.getpixel((700, 315)), band), "TMI 쪽에는 띠가 없어야 함")
-        dark = sum(1 for x in range(600, 800) if im.getpixel((x, 330))[0] < 120)
-        self.assertGreater(dark, 40, "TMI 점선")
+        dots = [x for x in range(545, 840) if im.getpixel((x, 330))[0] < 120]
+        self.assertGreater(len(dots), 40, "TMI 점선")
+        self.assertGreaterEqual(min(dots), 593, "점선은 595px 근처에서 시작(발행본과 같게)")
+        self.assertLessEqual(min(dots), 600)
         for y in (540, 765):   # 둘째·셋째 줄 띠는 가운데를 지나 이어진다(사진 없을 때 보임)
             self.assertTrue(near(im.getpixel((540, y)), band), f"y={y} 띠 연결")
 
@@ -113,12 +115,15 @@ class Render(unittest.TestCase):
         d["metrics"][1]["label"] = "아주 길게 늘어진 소제목이 들어오면 줄어들어야 한다"
         d["metrics"][4]["lines"] = ["설명 줄이 길어서 기본 폭을 넘어가는 경우를 시험합니다", "둘째 줄"]
         d["name"] = "가나다라마바사아자차"
+        d["portrait"] = copy.deepcopy(FIX["han-junho"]["portrait"])   # 사진이 있을 때 글자가 가운데를 덮지 않는지
         r = self.render.render(d, OUT / "long.png")
         keys = {s["key"] for s in r["shrunk"]}
         self.assertIn("left-top.value", keys)
         self.assertIn("left-middle.label", keys)
         self.assertEqual(r["size"], [1080, 1080])
-        self.assertEqual([o for o in r["overflow"] if o["key"] != "right-middle.lines"], [])
+        # 최소 글자 크기로도 못 넣는 문구는 '넘침'으로 보고된다(→ preview 종료 코드 2, 발행 기준 미달)
+        self.assertEqual({o["key"] for o in r["overflow"]} - {"left-middle.label", "right-middle.lines"}, set())
+        self.assertIn("left-middle.label", {o["key"] for o in r["overflow"]})
 
     def test_refuses_published_folder(self):
         with self.assertRaises(SystemExit):
@@ -161,9 +166,19 @@ class Pipeline(unittest.TestCase):
         try:
             folder.mkdir(parents=True, exist_ok=True)
             (folder / "draft.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
-            r = self.run_py("scripts/publish.py", key, "--dry-run")
+            r = self.run_py("scripts/publish.py", key, "--dry-run")          # 미리보기 전 → 거부
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("미리보기", r.stdout)
+            r = self.run_py("scripts/preview.py", key, "--no-site")
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            r = self.run_py("scripts/publish.py", key, "--dry-run")          # 확인한 PNG 그대로 발행
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
             self.assertIn("인물 3건", r.stdout)
+            d["metrics"][3]["value"] = "155"                                  # 미리보기 뒤 수정 → 거부
+            (folder / "draft.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+            r = self.run_py("scripts/publish.py", key, "--dry-run")
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("바뀌었습니다", r.stdout)
         finally:
             shutil.rmtree(folder, ignore_errors=True)
 

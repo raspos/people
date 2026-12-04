@@ -5,7 +5,7 @@
     python scripts/publish.py <key> --approve --local-only   # 커밋·push·운영 확인 생략(시험용)
     python scripts/publish.py <key> --dry-run                # 임시 복사본에서 전 과정 시험(저장소 무변경)
 
-순서: 승인 확인 → 발행 기준 검사 → 최종 PNG(images/) → 발행 파일(content/published/) →
+순서: 승인 확인 → 발행 기준 검사 → 승인한 미리보기 PNG → images/ → 발행 파일(content/published/) →
       사이트 생성(상세·아카이브·검색·사이트맵·RSS·OG·허브용 api) → git 커밋·push →
       Actions 배포 완료 대기 → 운영 URL 한 번 확인.
 운영 URL 확인에 실패하면 '발행 완료'가 아니다(종료 코드 4).
@@ -24,8 +24,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from peoplelib import IMAGES, PUBLISHED, ROOT, image_name, key_of, read_json, write_json  # noqa: E402
-import render as render_mod  # noqa: E402
+from peoplelib import IMAGES, PUBLISHED, ROOT, image_name, key_of, read_json, stamp_problem, write_json  # noqa: E402
 import validate as validate_mod  # noqa: E402
 from preview import resolve_draft  # noqa: E402
 
@@ -134,18 +133,18 @@ def main(argv=None):
         print(f"  오류: 이미 발행된 파일이 있습니다 — 덮어쓰지 않습니다 ({rec_path.name}, {name})")
         return 1
 
-    print("2) 최종 PNG")
-    with tempfile.TemporaryDirectory() as tmp:
-        tmp_png = Path(tmp) / name
-        report = render_mod.render(data, tmp_png)
-        if report.get("overflow"):
-            print("  오류: 글자 넘침 —", report["overflow"])
+    print("2) 최종 PNG — 사용자가 확인한 미리보기 PNG 를 그대로 쓴다")
+    preview_png = path.parent / "infographic.png"
+    problem = stamp_problem(preview_png, data)
+    if problem:
+        print("  오류:", problem)
+        return 1
+    from PIL import Image
+    with Image.open(preview_png) as im:
+        if im.size != (1080, 1080):
+            print("  오류: 크기가 1080×1080 이 아님", im.size)
             return 1
-        if report["size"] != [1080, 1080]:
-            print("  오류: 크기가 1080×1080 이 아님", report["size"])
-            return 1
-        shutil.copy2(tmp_png, img_path)
-    shutil.copy2(img_path, path.parent / "infographic.png")
+    shutil.copy2(preview_png, img_path)
     print(f"  images/{name}")
 
     print("3) 발행 파일")
@@ -171,6 +170,13 @@ def main(argv=None):
         return 0
 
     print("5) 커밋·push")
+    git("fetch", "-q", "origin", "main")
+    ahead = git("rev-list", "--count", "origin/main..HEAD")
+    staged = git("diff", "--cached", "--name-only")
+    if ahead != "0" or staged:
+        print(f"  멈춤: 발행과 무관한 미반영 커밋 {ahead}개 / 스테이징된 파일이 있어 함께 공개되지 않도록 커밋·push 하지 않았습니다.")
+        print("  발행 파일은 만들어 두었습니다(images/, content/published/). 사용자 확인 뒤 push 하세요.")
+        return 5
     git("add", str(img_path.relative_to(ROOT)), str(rec_path.relative_to(ROOT)))
     git("commit", "-m", f"발행: {data['name']} — {data['article_title']} ({data['published_at']})")
     git("push", "origin", "main")

@@ -21,6 +21,34 @@ MODEL = "isnet-general-use"   # 사람 윤곽이 깔끔한 편. 안 되면 u2net
 PAD = 4
 
 
+def clean_floor(img, band=0.06) -> int:
+    """발 아래에 함께 잘려 나온 무대·바닥 조각을 지운다(사진을 새로 그리지 않음).
+    아래쪽 band 비율 안을 위에서부터 훑어, 불투명 픽셀 평균색이 밝고 푸른 줄이 처음 나오면
+    그 줄부터 아래를 모두 투명하게 한다. 신발·바지는 어두워서 걸리지 않는다. 지운 픽셀 수를 돌려준다."""
+    import numpy as np
+    from PIL import Image
+    a = np.array(img)
+    h = a.shape[0]
+    y0 = int(h * (1 - band))
+    cut_at = None
+    for y in range(y0, h):
+        row = a[y].astype(int)
+        m = row[:, 3] > 0
+        if m.sum() < 8:
+            continue
+        r, g, b = row[m][:, :3].mean(axis=0)
+        luma = 0.299 * r + 0.587 * g + 0.114 * b
+        if luma > 90 and b - r > 55:   # 밝고 푸른 무대 바닥(회색 광택은 신발일 수 있어 제외)
+            cut_at = y
+            break
+    if cut_at is None:
+        return 0
+    n = int((a[cut_at:, :, 3] > 0).sum())
+    a[cut_at:, :, 3] = 0
+    img.paste(Image.fromarray(a))
+    return n
+
+
 def cut(src: Path, out: Path, model: str = MODEL) -> dict:
     from PIL import Image, ImageOps
     from rembg import new_session, remove
@@ -32,6 +60,7 @@ def cut(src: Path, out: Path, model: str = MODEL) -> dict:
         im = ImageOps.exif_transpose(im).convert("RGB")
         w0, h0 = im.size
         res = remove(im, session=new_session(model), post_process_mask=True)
+    floor_px = clean_floor(res)
     alpha = res.getchannel("A")
     # 반투명 잡티를 걷어 내고 인물 영역만 남긴다
     mask = alpha.point(lambda v: 255 if v > 24 else 0)
@@ -46,14 +75,16 @@ def cut(src: Path, out: Path, model: str = MODEL) -> dict:
     res.save(out)
     w, h = res.size
     info = {"out": str(out), "size": [w, h], "source_size": [w0, h0], "bbox": [x0, y0, x1, y1],
-            "aspect": round(w / h, 3), "warnings": []}
+            "aspect": round(w / h, 3), "floor_removed_px": floor_px, "warnings": []}
     # 전신 사진이면 세로가 가로의 2배 이상인 경우가 대부분
     if h < w * 1.6:
         info["warnings"].append("인물 영역이 가로로 넓습니다. 전신 사진이 아닐 수 있습니다(상반신만이면 다른 사진을 구하세요).")
     if h < 700:
         info["warnings"].append(f"인물 높이 {h}px — 1080 인포그래픽에서 690px 로 키우면 흐려질 수 있습니다.")
     if y1 >= h0 - 2:
-        info["warnings"].append("인물이 사진 아래 끝에서 잘렸습니다(발이 안 보일 수 있음).")
+        info["warnings"].append("인물 영역이 사진 아래 끝까지 닿습니다 — 발이 잘렸거나 바닥이 함께 남았는지 확인하세요.")
+    if floor_px:
+        info["warnings"].append(f"발 아래 바닥 조각 {floor_px}px 를 지웠습니다 — 미리보기로 발 모양을 확인하세요.")
     return info
 
 

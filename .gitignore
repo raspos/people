@@ -1,3 +1,8 @@
 _site/
 __pycache__/
 *.pyc
+# 초안과 원본 사진은 공개 저장소에 올리지 않는다(발행 때 최종 PNG 만 커밋)
+content/drafts/
+portraits/originals/
+portraits/cutouts/
+tests/output/

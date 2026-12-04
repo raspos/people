@@ -255,7 +255,8 @@ def build_index(site, items):
 
     names = ", ".join(i["name"] for i in items[:6])
     desc = f"{site['subtitle']}. DataBrew 인물 인포그래픽 연재" + (f" — {names}" if names else "")
-    og = f"{site['site_url']}/{latest['image']}" if latest else ""
+    # 공유 미리보기는 전용 1200×630 이미지(templates/og.html → assets/og.png)
+    og = f"{site['site_url']}/assets/og.png?v={file_hash(ROOT / 'assets/og.png')}"
     ld = {
         "@context": "https://schema.org", "@type": "CollectionPage",
         "name": site["title"], "description": desc, "url": site["site_url"] + "/",
@@ -265,7 +266,7 @@ def build_index(site, items):
     }
     extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
     page = head(site, title=f"{site['title']} | {site['subtitle']}", desc=desc, url=site["site_url"] + "/",
-                image=og, img_size=latest["_size"] if latest else (1080, 1080), rel="", extra=extra)
+                image=og, img_size=(1200, 630), rel="", extra=extra)
     more_hidden = "" if len(items) > PAGE_SIZE else " hidden"
     page += f"""<body>
 <div class="wrap">

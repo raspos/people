@@ -17,6 +17,8 @@
 
 ## 새 인물 추가
 
+제목·설명은 [편집 원칙](docs/editorial.md)을 따른다 — 인포그래픽은 팩트를, 설명글은 스토리를(존댓말, 세 문장 100~150자 안팎).
+
 1. 이미지를 `images/<slug>-YYYYMMDD.png` 로 넣는다(원본 그대로, 1:1).
 2. `content/people.json` 배열 끝에 항목을 추가한다. 주소는 `/<date 의 YYYY/MM/DD>/<slug>/` 가 된다.
 

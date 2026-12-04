@@ -26,6 +26,7 @@ CATEGORIES = ("정치", "경제·기업", "스포츠", "문화·연예", "사회
 REQUIRED = ("slug", "name", "date", "title", "category", "image", "descriptions", "source")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 PAGE_SIZE = 12
+POLITE_RE = re.compile(r"(니다|세요|까요|어요|아요|이에요|예요|요)[.?!…]*[\"'’”)]*$")
 DETAIL_REL = "../../../../"  # /YYYY/MM/DD/slug/ → 사이트 뿌리
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -64,7 +65,7 @@ def load() -> tuple[dict, list[dict]]:
     site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
     site["site_url"] = site["site_url"].rstrip("/")
     raw = json.loads(content_path().read_text(encoding="utf-8"))
-    errors, seen = [], set()
+    errors, warnings, seen = [], [], set()
     for n, item in enumerate(raw):
         tag = f"[{n}] {item.get('name', '?')}"
         missing = [k for k in REQUIRED if not item.get(k)]
@@ -86,6 +87,13 @@ def load() -> tuple[dict, list[dict]]:
             errors.append(f"{tag}: category 는 {' / '.join(CATEGORIES)} 중 하나")
         if not isinstance(item["descriptions"], list) or len(item["descriptions"]) != 3:
             errors.append(f"{tag}: descriptions 는 문장 3개")
+        else:  # 편집 원칙(docs/editorial.md) — 막지는 않고 알려만 준다
+            n_chars = len(" ".join(item["descriptions"]))
+            if not 90 <= n_chars <= 170:
+                warnings.append(f"{tag}: 설명 {n_chars}자 (원칙 100~150자 안팎)")
+            for s in item["descriptions"]:
+                if not POLITE_RE.search(s):
+                    warnings.append(f"{tag}: 존댓말로 끝나지 않는 문장 — {s[-15:]}")
         img = ROOT / item["image"]
         if not img.is_file():
             errors.append(f"{tag}: 이미지 없음 {item['image']}")
@@ -97,6 +105,8 @@ def load() -> tuple[dict, list[dict]]:
         item.setdefault("keywords", [])
         item.setdefault("photo_source", "")
         item["_order"] = n
+    for w in warnings:
+        print("주의:", w)
     if errors:
         sys.exit("데이터 오류\n  " + "\n  ".join(errors))
     # 최신 발행일 먼저, 같은 날이면 JSON 에 나중에 추가한 항목 먼저

@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""실제 인물 사진의 배경을 지워 투명 PNG(인물만, 여백 제거)를 만든다. 사진을 새로 그리지 않는다.
+
+    python scripts/remove_background.py 원본.jpg --out portraits/cutouts/hong-gildong-20261205.png
+    python scripts/remove_background.py content/drafts/<key>/draft.json   # portrait.original → portrait.cutout
+
+- JPG·PNG·WebP. 로컬 rembg(u2net 계열 모델, 무료) 사용. 처음 한 번 모델을 내려받는다.
+- 원본은 그대로 두고 결과만 따로 저장한다(원본/배경 제거본 분리 보관).
+- 결과 인물 영역 비율을 검사해 전신이 아닌 듯하면 경고한다(신체를 만들어 붙이지 않는다).
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from peoplelib import CUTOUTS, ROOT, read_json, write_json  # noqa: E402
+
+MODEL = "isnet-general-use"   # 사람 윤곽이 깔끔한 편. 안 되면 u2net_human_seg
+PAD = 4
+
+
+def cut(src: Path, out: Path, model: str = MODEL) -> dict:
+    from PIL import Image, ImageOps
+    from rembg import new_session, remove
+
+    src, out = Path(src), Path(out)
+    if src.resolve() == out.resolve():
+        raise SystemExit("원본을 덮어쓰지 않습니다. --out 을 다른 경로로 주세요.")
+    with Image.open(src) as im:
+        im = ImageOps.exif_transpose(im).convert("RGB")
+        w0, h0 = im.size
+        res = remove(im, session=new_session(model), post_process_mask=True)
+    alpha = res.getchannel("A")
+    # 반투명 잡티를 걷어 내고 인물 영역만 남긴다
+    mask = alpha.point(lambda v: 255 if v > 24 else 0)
+    bbox = mask.getbbox()
+    if not bbox:
+        raise SystemExit("인물을 찾지 못했습니다. 다른 사진이 필요합니다.")
+    x0, y0, x1, y1 = bbox
+    x0, y0 = max(0, x0 - PAD), max(0, y0 - PAD)
+    x1, y1 = min(w0, x1 + PAD), min(h0, y1 + PAD)
+    res = res.crop((x0, y0, x1, y1))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    res.save(out)
+    w, h = res.size
+    info = {"out": str(out), "size": [w, h], "source_size": [w0, h0], "bbox": [x0, y0, x1, y1],
+            "aspect": round(w / h, 3), "warnings": []}
+    # 전신 사진이면 세로가 가로의 2배 이상인 경우가 대부분
+    if h < w * 1.6:
+        info["warnings"].append("인물 영역이 가로로 넓습니다. 전신 사진이 아닐 수 있습니다(상반신만이면 다른 사진을 구하세요).")
+    if h < 700:
+        info["warnings"].append(f"인물 높이 {h}px — 1080 인포그래픽에서 690px 로 키우면 흐려질 수 있습니다.")
+    if y1 >= h0 - 2:
+        info["warnings"].append("인물이 사진 아래 끝에서 잘렸습니다(발이 안 보일 수 있음).")
+    return info
+
+
+def main(argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("input", help="원본 사진 또는 draft.json")
+    ap.add_argument("--out")
+    ap.add_argument("--model", default=MODEL)
+    a = ap.parse_args(argv)
+    inp = Path(a.input)
+    draft = None
+    if inp.suffix.lower() == ".json":
+        draft = read_json(inp)
+        p = draft.get("portrait") or {}
+        if not p.get("original"):
+            raise SystemExit("draft.json 의 portrait.original 이 비어 있습니다. 사진을 먼저 넣어 주세요.")
+        src = ROOT / p["original"]
+        out = Path(a.out) if a.out else CUTOUTS / f"{draft['slug']}-{draft['published_at'].replace('-', '')}.png"
+    else:
+        src = inp
+        out = Path(a.out) if a.out else CUTOUTS / (inp.stem + ".png")
+    if not src.is_file():
+        raise SystemExit(f"사진 파일이 없습니다: {src}")
+    info = cut(src, out, a.model)
+    if draft is not None:
+        draft["portrait"]["cutout"] = Path(out).resolve().relative_to(ROOT).as_posix()
+        write_json(inp, draft)
+    print(f"배경 제거: {info['out']} {info['size'][0]}×{info['size'][1]} (원본 {info['source_size'][0]}×{info['source_size'][1]})")
+    for w in info["warnings"]:
+        print("  주의:", w)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

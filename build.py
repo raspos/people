@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """숫자로 보는 — 정적 사이트 생성기 (파이썬 표준 라이브러리만 사용)
 
-content/people.json + images/ + assets/ + site.json  →  _site/
+content/published/*.json + images/ + assets/ + site.json  →  _site/
 
-    python build.py                       # _site/ 생성
-    python build.py --check               # 데이터 검사만
-    python build.py --content other.json  # 다른 원장으로 생성(시험용)
+    python build.py                      # _site/ 생성
+    python build.py --check              # 데이터 검사만
+    python build.py --content 다른폴더    # 다른 발행 폴더로 생성(시험용)
+
+발행 파일 형식은 schemas/person.schema.json (발행 때 image·seq 가 붙음). 초안은 읽지 않는다.
 """
 from __future__ import annotations
 
@@ -55,19 +57,43 @@ def image_size(path: Path) -> tuple[int, int] | None:
     return None
 
 
-def content_path() -> Path:
+CATEGORY_KO = {"politics": "정치", "economy": "경제·기업", "sports": "스포츠",
+               "culture": "문화·연예", "society": "사회", "international": "국제"}
+
+
+def content_dir() -> Path:
     if "--content" in sys.argv:
         return Path(sys.argv[sys.argv.index("--content") + 1]).resolve()
-    return ROOT / "content" / "people.json"
+    return ROOT / "content" / "published"
+
+
+def from_record(rec: dict) -> dict:
+    """발행 파일(입력 스키마 + image·seq) → 사이트 생성용 항목."""
+    names = [x.get("name") for x in rec.get("sources") or [] if x.get("name")]
+    portrait = rec.get("portrait") or {}
+    return {
+        "slug": rec.get("slug"), "name": rec.get("name"), "date": rec.get("published_at"),
+        "title": rec.get("article_title"), "subtitle": rec.get("subtitle", ""),
+        "category": CATEGORY_KO.get(rec.get("category"), rec.get("category")),
+        "image": rec.get("image"), "descriptions": rec.get("description"),
+        "keywords": rec.get("keywords") or [],
+        "source": rec.get("source_line") or ", ".join(names),
+        "photo_source": portrait.get("credit", ""),
+        "featured": bool(rec.get("featured")), "seq": rec.get("seq", 0),
+        "status": rec.get("status"),
+    }
 
 
 def load() -> tuple[dict, list[dict]]:
     site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
     site["site_url"] = site["site_url"].rstrip("/")
-    raw = json.loads(content_path().read_text(encoding="utf-8"))
+    files = sorted(content_dir().glob("*.json"))
+    raw = [from_record(json.loads(f.read_text(encoding="utf-8"))) for f in files]
     errors, warnings, seen = [], [], set()
     for n, item in enumerate(raw):
-        tag = f"[{n}] {item.get('name', '?')}"
+        tag = f"[{files[n].name}] {item.get('name', '?')}"
+        if item.get("status") != "published":
+            errors.append(f"{tag}: status 가 published 가 아님 — 발행 폴더에는 발행본만 둔다")
         missing = [k for k in REQUIRED if not item.get(k)]
         if missing:
             errors.append(f"{tag}: 빠진 항목 {missing}")
@@ -109,8 +135,9 @@ def load() -> tuple[dict, list[dict]]:
         print("주의:", w)
     if errors:
         sys.exit("데이터 오류\n  " + "\n  ".join(errors))
-    # 최신 발행일 먼저, 같은 날이면 JSON 에 나중에 추가한 항목 먼저
-    items = sorted(raw, key=lambda x: (x["_date"], x["_order"]), reverse=True)
+    # 최신 발행일 먼저. 같은 날이면 대표(featured) 인물 먼저, 그다음 나중에 발행한 순(seq)
+    # → api/people.json 의 items[0] 이 허브 '숫자로 보는' 칸에 걸린다
+    items = sorted(raw, key=lambda x: (x["_date"], x["featured"], x["seq"]), reverse=True)
     return site, items
 
 
@@ -166,6 +193,7 @@ def head(site, *, title, desc, url, image, img_size, rel, article=False, extra="
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
 <link rel="stylesheet" href="{rel}assets/style.css?v={file_hash(ROOT / 'assets/style.css')}">
 <link rel="alternate" type="application/json" href="{rel}api/people.json">
+<link rel="alternate" type="application/rss+xml" title="{esc(site['title'])}" href="{rel}feed.xml">
 {extra}</head>
 """
 
@@ -392,14 +420,50 @@ def build_sitemap(site, items):
             + "\n".join(rows) + "\n</urlset>\n")
 
 
+def build_rss(site, items):
+    from email.utils import format_datetime
+    def pub(it):
+        return format_datetime(dt.datetime.combine(it["_date"], dt.time(6, 0), tzinfo=dt.timezone(dt.timedelta(hours=9))))
+    rows = []
+    for it in items[:50]:
+        img = f"{site['site_url']}/{it['image']}"
+        body = "".join(f"<p>{esc(x)}</p>" for x in it["descriptions"])
+        rows.append(f"""  <item>
+    <title>{esc(share_title(site, it))}</title>
+    <link>{esc(abs_url(site, it))}</link>
+    <guid isPermaLink="true">{esc(abs_url(site, it))}</guid>
+    <pubDate>{pub(it)}</pubDate>
+    <category>{esc(it['category'])}</category>
+    <description>{esc(f'<p><img src="{img}" alt="{it["name"]}" width="1080" height="1080"></p>' + body)}</description>
+    <enclosure url="{esc(img)}" type="image/png" length="{(ROOT / it['image']).stat().st_size}"/>
+  </item>""")
+    last = pub(items[0]) if items else ""
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{esc(site['title'])} | {esc(site['brand'])}</title>
+  <link>{esc(site['site_url'])}/</link>
+  <description>{esc(site['subtitle'])}</description>
+  <language>ko</language>
+  <lastBuildDate>{last}</lastBuildDate>
+  <atom:link href="{esc(site['site_url'])}/feed.xml" rel="self" type="application/rss+xml"/>
+{chr(10).join(rows)}
+</channel>
+</rss>
+"""
+
+
 def build_api(site, items):
     """DataBrew 메인 페이지 연동용: 최신순, 절대 주소."""
     return json.dumps({
         "title": site["title"], "subtitle": site["subtitle"], "url": site["site_url"] + "/",
         "updated": items[0]["date"] if items else None,
+        # 허브는 items[0] 을 쓴다(최신 날짜의 대표 인물). featured 는 같은 값을 이름으로 가리킨다
+        "featured": items[0]["slug"] if items else None,
         "items": [{
             "slug": i["slug"], "name": i["name"], "date": i["date"], "title": i["title"],
-            "category": i["category"], "descriptions": i["descriptions"],
+            "category": i["category"], "descriptions": i["descriptions"], "keywords": i["keywords"],
+            "featured": i["featured"],
             "source": i["source"], "photo_source": i["photo_source"],
             "url": abs_url(site, i), "image": f"{site['site_url']}/{i['image']}",
         } for i in items],
@@ -414,11 +478,17 @@ def main():
     if "--check" in sys.argv:
         print(f"OK: {len(items)}건")
         return
+    OUT = Path(sys.argv[sys.argv.index("--out") + 1]).resolve() if "--out" in sys.argv else ROOT / "_site"
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     shutil.copytree(ROOT / "images", OUT / "images")  # 원본 그대로 복사(변환 없음)
+    for it in items:  # 미리보기: images/ 밖(초안 폴더)의 그림도 같은 상대 경로로
+        dest = OUT / it["image"]
+        if not dest.exists():
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(ROOT / it["image"], dest)
     w = lambda rel, text: ((OUT / rel).parent.mkdir(parents=True, exist_ok=True), (OUT / rel).write_text(text, encoding="utf-8"))
     w("index.html", build_index(site, items))
     for i, it in enumerate(items):
@@ -427,6 +497,7 @@ def main():
     w("sitemap.xml", build_sitemap(site, items))
     w("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {site['site_url']}/sitemap.xml\n")
     w("api/people.json", build_api(site, items))
+    w("feed.xml", build_rss(site, items))
     w(".nojekyll", "")
     if site.get("cname"):
         w("CNAME", site["cname"].strip() + "\n")

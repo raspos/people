@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "_note": "테스트 전용 고정값. 발행본 이미지에서 옮겨 적은 값이며, 지표별 출처 연결은 확인된 것이 아니다. 발행·수정에 쓰지 말 것.",
+  "name": "한준호",
+  "slug": "han-junho",
+  "published_at": "2026-12-04",
+  "category": "politics",
+  "subtitle": "인사청문회 앞두고 학력 누락 사과",
+  "article_title": "쉰둘이라고요?",
+  "description": [
+    "52세라는 나이가 무색한 동안의 소유자, 한준호입니다.",
+    "아나운서에서 재선 국회의원으로 변신한 그의 이력서가 인사청문회를 앞두고 다시 주목받고 있습니다.",
+    "뒤늦게 공개된 대학 졸업 이력부터 후보자 측이 밝힌 IQ까지, 여섯 개의 숫자에 담았습니다."
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "쉰둘이라고?",
+      "value": "52",
+      "unit": "세",
+      "lines": [
+        "1974년 2월생",
+        "전북 전주 출신"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "이력서에 없던 첫 대학",
+      "value": "약 5",
+      "unit": "년",
+      "lines": [
+        "1992년 원광보건대 입학",
+        "군 복무 후 1997년 졸업"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "MBC 마이크를 잡다",
+      "value": "15",
+      "unit": "년",
+      "lines": [
+        "2003년 아나운서 입사",
+        "2018년 퇴사"
+      ],
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "type": "tmi",
+      "label": "멘사 회원이었다?",
+      "value": "154",
+      "unit": "",
+      "lines": [
+        "후보자 준비단 발표(12.3)",
+        "2009년 멘사 가입"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "right-middle",
+      "label": "두 번째 금배지",
+      "value": "61.25",
+      "unit": "%",
+      "lines": [
+        "2024년 총선 경기 고양을",
+        "2020년 52.47%"
+      ],
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "가족 재산은 얼마?",
+      "value": "6억8602",
+      "unit": "만원",
+      "lines": [
+        "2026년 11월 27일 제출",
+        "인사청문요청안 기준"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/han-junho-20261204.jpg",
+    "cutout": "portraits/cutouts/han-junho-20261204.png",
+    "credit": "",
+    "source_url": "",
+    "usage_rights": ""
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "인사청문요청안·준비단",
+      "url": "",
+      "as_of": ""
+    },
+    {
+      "id": "s2",
+      "name": "선관위(참여연대)",
+      "url": "",
+      "as_of": ""
+    },
+    {
+      "id": "s3",
+      "name": "연합뉴스·뉴시스",
+      "url": "",
+      "as_of": ""
+    }
+  ],
+  "featured": true,
+  "status": "draft"
+}

@@ -1,0 +1,75 @@
+/* 숫자로 보는 — 고정 인포그래픽 템플릿 (1080×1080)
+   수치는 발행본(images/koo-jawook-20261204.png · han-junho-20261204.png)에서 픽셀로 잰 값이다.
+   디자인을 바꾸지 말 것. 바꿔야 하면 사용자 승인 후 tests/ 의 대조 시험을 함께 갱신한다. */
+@font-face {
+  font-family: "DB Noto Sans KR";
+  src: url("fonts/NotoSansKR-VF.ttf") format("truetype");
+  font-weight: 100 900;
+}
+:root {
+  --bg: #D9D7D3;          /* 217,215,211 */
+  --grid: #CCCBC6;        /* 204,203,198 — 36px 에서 시작, 72px 간격, 1px */
+  --ink: #2E3233;         /* 46,50,51 */
+  --ink-2: #3D4142;
+  --band: #C4C4BF;        /* 196,196,191 */
+  --rule: #B1B4B0;        /* 177,180,176 */
+  --font: "DB Noto Sans KR", "Noto Sans KR", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1080px; overflow: hidden; background: var(--bg); }
+#canvas {
+  position: relative; width: 1080px; height: 1080px; overflow: hidden;
+  font-family: var(--font); color: var(--ink);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: 36px 36px;
+  -webkit-font-smoothing: antialiased;
+  font-kerning: normal;
+}
+.abs { position: absolute; white-space: nowrap; }
+
+/* ---------- 머리 ---------- */
+.date   { left: 40px; top: 31px; font-size: 22px; font-weight: 700; letter-spacing: -.005em; line-height: 1.2; }
+.logo   { right: 40px; top: 21px; text-align: right; line-height: 1; }
+.logo .l1 { display: block; font-size: 23px; font-weight: 700; letter-spacing: -.01em; line-height: 22px; }
+.logo .l2 { display: block; font-size: 32px; font-weight: 800; letter-spacing: .005em; line-height: 30px; margin-top: 2px; }
+.kicker { left: 50%; transform: translateX(-50%); top: 47px; text-align: center; font-size: 38px; font-weight: 700; letter-spacing: -.03em; line-height: 1.2; }
+.name   { left: 50%; transform: translateX(-50%); top: 87px; text-align: center; font-size: 104px; font-weight: 800; letter-spacing: -.02em; line-height: 1.24; }
+.sub    { left: 50%; transform: translateX(-50%); top: 219px; text-align: center; font-size: 27px; font-weight: 400; letter-spacing: -.02em; line-height: 1.3; }
+.rule   { left: 40px; width: 1000px; height: 2px; background: var(--rule); }
+.rule.top { top: 280px; }
+.rule.bottom { top: 1011px; }
+
+/* ---------- 회색 띠 (TMI 는 띠 없음) ---------- */
+.band { position: absolute; height: 45px; background: var(--band); }
+.lbl  { position: absolute; height: 45px; line-height: 45px; font-size: 25px; font-weight: 400; letter-spacing: -.01em; color: var(--ink-2); white-space: nowrap; }
+.lbl.l { left: 51px; text-align: left; }
+.lbl.r { right: 51px; text-align: right; }
+.lbl.tmi { font-weight: 700; color: var(--ink); }
+.dots { position: absolute; height: 5px;
+  background-image: radial-gradient(circle, var(--ink) 2.4px, transparent 2.6px);
+  background-size: 10px 5px; background-repeat: repeat-x; background-position: right center; }
+
+/* ---------- 숫자 ---------- */
+.val  { position: absolute; font-size: 79px; font-weight: 800; letter-spacing: -.03em; line-height: 1; white-space: nowrap; }
+.val.l { left: 38px; transform-origin: left center; }
+.val.r { right: 41px; transform-origin: right center; text-align: right; }
+.lines { position: absolute; font-size: 22px; font-weight: 400; letter-spacing: -.01em; line-height: 29px; color: var(--ink-2); white-space: nowrap; }
+.lines.l { left: 41px; text-align: left; }
+.lines.r { right: 41px; text-align: right; }
+.lines span { display: block; }
+
+/* ---------- 인물 (상자·테두리·배경 없음) ---------- */
+.portrait { position: absolute; z-index: 2; pointer-events: none; }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+.txt { z-index: 3; }
+
+/* ---------- 바닥 ---------- */
+.src { left: 40px; top: 1021px; font-size: 19px; font-weight: 400; letter-spacing: -.02em; line-height: 1.4; color: var(--ink-2); max-width: 720px; overflow: hidden; }
+.url { right: 40px; top: 1019px; font-size: 21px; font-weight: 700; letter-spacing: -.01em; line-height: 1.4; }
+
+/* 시험용: 넘침 표시 */
+.overflow { outline: 3px solid #d00; }

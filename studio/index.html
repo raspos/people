@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>숫자로 보는 — 제작 화면</title>
+<style>
+@font-face { font-family: "DB Noto Sans KR"; src: url("/templates/fonts/NotoSansKR-VF.ttf"); font-weight: 100 900; }
+:root { --bg:#D9D7D3; --ink:#2E3233; --band:#C4C4BF; --rule:#B1B4B0; --paper:#E4E3DF; --bad:#9b1c1c; --warn:#7a5a00; }
+* { box-sizing: border-box; border-radius: 0; }
+body { margin: 0; font: 14px/1.5 "DB Noto Sans KR", "Malgun Gothic", sans-serif; color: var(--ink); background: var(--bg); }
+header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 20px; border-bottom: 2px solid var(--rule); background: var(--paper); position: sticky; top: 0; z-index: 5; }
+header h1 { margin: 0 12px 0 0; font-size: 20px; font-weight: 900; letter-spacing: -.03em; }
+button, select, input, textarea { font: inherit; color: var(--ink); }
+button { border: 1px solid var(--ink); background: transparent; padding: 6px 12px; cursor: pointer; font-weight: 700; }
+button:hover { background: var(--ink); color: var(--bg); }
+button.primary { background: var(--ink); color: var(--bg); }
+button:disabled { opacity: .4; cursor: default; }
+main { display: grid; grid-template-columns: minmax(420px, 1fr) 560px; gap: 24px; padding: 20px; align-items: start; }
+.form section { background: var(--paper); border-top: 3px solid var(--ink); padding: 12px 14px 14px; margin-bottom: 16px; }
+.form h2 { margin: 0 0 10px; font-size: 15px; font-weight: 800; }
+label { display: block; font-size: 12px; font-weight: 700; margin: 8px 0 3px; }
+input[type=text], input[type=date], input[type=url], select, textarea { width: 100%; border: 1px solid #8d8f8c; background: #fff; padding: 6px 8px; }
+textarea { resize: vertical; min-height: 44px; }
+.row { display: grid; gap: 8px; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); }
+.metric { border: 1px solid var(--rule); padding: 8px 10px 10px; margin-top: 10px; background: #efeeea; }
+.metric h3 { margin: 0; font-size: 13px; }
+.metric.tmi h3::after { content: " · TMI (점선, 띠 없음)"; font-weight: 400; color: #666; }
+.count { font-size: 12px; color: #555; }
+.preview { position: sticky; top: 70px; }
+.frame { width: 540px; height: 540px; overflow: hidden; border-top: 3px solid var(--ink); background: var(--bg); }
+.frame iframe { width: 1080px; height: 1080px; border: 0; transform: scale(.5); transform-origin: 0 0; }
+.report { margin-top: 10px; font-size: 13px; }
+.report .e { color: var(--bad); } .report .w { color: var(--warn); }
+.src-row { display: grid; grid-template-columns: 70px 1fr 1fr 110px 28px; gap: 6px; margin-top: 6px; }
+.note { font-size: 12px; color: #555; }
+input[type=range] { width: 100%; }
+</style>
+</head>
+<body>
+<header>
+  <h1>숫자로 보는 · 제작</h1>
+  <select id="drafts" aria-label="초안 목록"><option value="">초안 선택…</option></select>
+  <button id="new">새 초안</button>
+  <label style="margin:0"><input type="file" id="importJson" accept=".json" hidden><span class="btnlike"><button type="button" onclick="importJson.click()">JSON 불러오기</button></span></label>
+  <button id="save" class="primary">초안 저장</button>
+  <button id="check">발행 전 검사</button>
+  <button id="png">PNG 출력</button>
+  <span id="status" class="note"></span>
+</header>
+<main>
+  <div class="form" id="form">
+    <section>
+      <h2>기본</h2>
+      <div class="row" style="--n:3">
+        <div><label>인물 이름</label><input type="text" data-k="name"></div>
+        <div><label>slug (영문)</label><input type="text" data-k="slug" placeholder="hong-gildong"></div>
+        <div><label>발행일</label><input type="date" data-k="published_at"></div>
+      </div>
+      <label>인포그래픽 부제</label><input type="text" data-k="subtitle">
+      <div class="row">
+        <div><label>카테고리</label><select data-k="category">
+          <option value="politics">정치</option><option value="economy">경제·기업</option><option value="sports">스포츠</option>
+          <option value="culture">문화·연예</option><option value="society">사회</option><option value="international">국제</option></select></div>
+        <div><label>허브 대표 콘텐츠</label><label style="font-weight:400"><input type="checkbox" data-k="featured"> 같은 날 여러 명이면 이 인물을 허브에 건다</label></div>
+      </div>
+    </section>
+    <section>
+      <h2>숫자 6개</h2>
+      <div id="metrics"></div>
+    </section>
+    <section>
+      <h2>인물 사진</h2>
+      <div class="row">
+        <div><label>사진 올리기 (JPG·PNG·WebP)</label><input type="file" id="photo" accept=".jpg,.jpeg,.png,.webp"></div>
+        <div><label>&nbsp;</label><button id="cutout" type="button">배경 제거 실행</button> <span id="cutinfo" class="note"></span></div>
+      </div>
+      <div class="row" style="--n:3">
+        <div><label>크기 <span id="scaleV"></span></label><input type="range" min="0.5" max="1.6" step="0.01" data-k="portrait.layout.scale"></div>
+        <div><label>좌우 <span id="oxV"></span></label><input type="range" min="-300" max="300" step="1" data-k="portrait.layout.offset_x"></div>
+        <div><label>위아래 <span id="oyV"></span></label><input type="range" min="-300" max="300" step="1" data-k="portrait.layout.offset_y"></div>
+      </div>
+      <div class="row">
+        <div><label>사진 출처</label><input type="text" data-k="portrait.credit" placeholder="예: 연합뉴스"></div>
+        <div><label>이용 조건</label><input type="text" data-k="portrait.usage_rights" placeholder="예: 사용자 제공, 보도용 사용 허락"></div>
+      </div>
+      <label>사진 원문 주소</label><input type="url" data-k="portrait.source_url">
+      <p class="note" id="paths"></p>
+    </section>
+    <section>
+      <h2>웹사이트 제목·설명</h2>
+      <label>콘텐츠 제목</label><input type="text" data-k="article_title">
+      <label>첫 문장 — 의외이거나 흥미로운 사실</label><textarea data-k="description.0"></textarea>
+      <label>두 번째 문장 — 오늘의 뉴스 가치</label><textarea data-k="description.1"></textarea>
+      <label>세 번째 문장 — 숫자의 의미·인물의 서사</label><textarea data-k="description.2"></textarea>
+      <div class="count" id="dcount"></div>
+    </section>
+    <section>
+      <h2>출처</h2>
+      <div id="sources"></div>
+      <button type="button" id="addSrc" style="margin-top:8px">출처 추가</button>
+      <label>인포그래픽 '자료:' 줄 직접 지정 (비우면 출처 이름을 쉼표로 이음)</label><input type="text" data-k="source_line">
+    </section>
+    <p class="note">발행은 이 화면에서 하지 않습니다. Claude Code 에 "승인. 발행해줘" 라고 말하면 검사 후 발행합니다.</p>
+  </div>
+  <div class="preview">
+    <div class="frame"><iframe id="ig" src="/templates/infographic.html" title="실시간 미리보기"></iframe></div>
+    <div class="report" id="report"></div>
+  </div>
+</main>
+<script>
+(function () {
+  "use strict";
+  var POS = [["left-top","왼쪽 위"],["left-middle","왼쪽 가운데"],["left-bottom","왼쪽 아래"],["right-top","오른쪽 위"],["right-middle","오른쪽 가운데"],["right-bottom","오른쪽 아래"]];
+  var data = null, key = null, timer = null;
+  var $ = function (id) { return document.getElementById(id); };
+  var api = function (url, opt) {
+    return fetch(url, opt).then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || r.status); return j; }); });
+  };
+  var say = function (t) { $("status").textContent = t; };
+  function getK(obj, k) { return k.split(".").reduce(function (o, p) { return o == null ? undefined : o[p]; }, obj); }
+  function setK(obj, k, v) {
+    var ps = k.split("."), o = obj;
+    for (var i = 0; i < ps.length - 1; i++) { if (o[ps[i]] == null) o[ps[i]] = {}; o = o[ps[i]]; }
+    o[ps[ps.length - 1]] = v;
+  }
+
+  function metricHtml(i, label) {
+    var p = POS[i][0];
+    return '<div class="metric' + (p === "right-top" ? " tmi" : "") + '"><h3>' + label + "</h3>" +
+      '<label>소제목</label><input type="text" data-m="' + i + '.label">' +
+      '<div class="row" style="--n:2"><div><label>숫자</label><input type="text" data-m="' + i + '.value"></div>' +
+      '<div><label>단위</label><input type="text" data-m="' + i + '.unit"></div></div>' +
+      '<label>설명 첫 줄</label><input type="text" data-m="' + i + '.lines.0">' +
+      '<label>설명 둘째 줄</label><input type="text" data-m="' + i + '.lines.1">' +
+      '<label>출처 id (쉼표)</label><input type="text" data-m="' + i + '.source_ids"></div>';
+  }
+  $("metrics").innerHTML = POS.map(function (p, i) { return metricHtml(i, p[1]); }).join("");
+
+  function metricIndex(pos) {
+    for (var i = 0; i < data.metrics.length; i++) if (data.metrics[i].position === pos) return i;
+    data.metrics.push({ position: pos, label: "", value: "", unit: "", lines: ["", ""], source_ids: [] });
+    return data.metrics.length - 1;
+  }
+  function fill() {
+    document.querySelectorAll("[data-k]").forEach(function (el) {
+      var v = getK(data, el.getAttribute("data-k"));
+      if (el.type === "checkbox") el.checked = !!v;
+      else el.value = v == null ? (el.type === "range" ? (el.getAttribute("data-k").endsWith("scale") ? 1 : 0) : "") : v;
+    });
+    document.querySelectorAll("[data-m]").forEach(function (el) {
+      var parts = el.getAttribute("data-m").split("."), i = metricIndex(POS[+parts[0]][0]);
+      var v = getK(data.metrics[i], parts.slice(1).join("."));
+      el.value = Array.isArray(v) ? v.join(", ") : (v == null ? "" : v);
+    });
+    renderSources();
+    refresh();
+  }
+  function renderSources() {
+    $("sources").innerHTML = (data.sources || []).map(function (s, i) {
+      return '<div class="src-row"><input type="text" data-s="' + i + '.id" placeholder="id" value="' + esc(s.id) + '">' +
+        '<input type="text" data-s="' + i + '.name" placeholder="이름" value="' + esc(s.name) + '">' +
+        '<input type="url" data-s="' + i + '.url" placeholder="주소" value="' + esc(s.url || "") + '">' +
+        '<input type="text" data-s="' + i + '.as_of" placeholder="기준일" value="' + esc(s.as_of || "") + '">' +
+        '<button type="button" data-del="' + i + '" title="삭제">×</button></div>';
+    }).join("");
+  }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  document.addEventListener("input", function (e) {
+    if (!data) return;
+    var el = e.target, k;
+    if ((k = el.getAttribute("data-k"))) {
+      var v = el.type === "checkbox" ? el.checked : (el.type === "range" ? +el.value : el.value);
+      setK(data, k, v);
+    } else if ((k = el.getAttribute("data-m"))) {
+      var parts = k.split("."), i = metricIndex(POS[+parts[0]][0]), sub = parts.slice(1).join(".");
+      setK(data.metrics[i], sub, sub === "source_ids" ? el.value.split(",").map(function (x) { return x.trim(); }).filter(Boolean) : el.value);
+    } else if ((k = el.getAttribute("data-s"))) {
+      var sp = k.split(".");
+      data.sources[+sp[0]][sp[1]] = el.value;
+    } else return;
+    refresh();
+  });
+  document.addEventListener("change", function (e) { if (e.target.type === "checkbox") e.target.dispatchEvent(new Event("input", { bubbles: true })); });
+  $("sources").addEventListener("click", function (e) {
+    var d = e.target.getAttribute("data-del");
+    if (d == null) return;
+    data.sources.splice(+d, 1); renderSources(); refresh();
+  });
+  $("addSrc").onclick = function () { data.sources.push({ id: "s" + (data.sources.length + 1), name: "", url: "", as_of: "" }); renderSources(); };
+
+  // 실시간 미리보기: 같은 템플릿에 데이터만 보낸다
+  function refresh() {
+    var L = (data.portrait && data.portrait.layout) || {};
+    $("scaleV").textContent = Math.round((L.scale || 1) * 100) + "%";
+    $("oxV").textContent = (L.offset_x || 0) + "px";
+    $("oyV").textContent = (L.offset_y || 0) + "px";
+    var n = (data.description || []).join(" ").length;
+    $("dcount").textContent = "설명 " + n + "자 (원칙 100~150자 안팎)";
+    $("paths").textContent = "원본: " + (data.portrait.original || "없음") + " · 배경 제거본: " + (data.portrait.cutout || "없음");
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      $("ig").contentWindow.postMessage({ type: "render", data: data, base: "/" }, "*");
+    }, 120);
+  }
+  window.addEventListener("message", function (e) {
+    if (!e.data || e.data.type !== "rendered") return;
+    var r = e.data.report, out = [];
+    r.overflow.forEach(function (o) { out.push('<div class="e">넘침: ' + esc(o.key) + "</div>"); });
+    r.shrunk.forEach(function (s) { out.push('<div class="w">글자 축소: ' + esc(s.key) + " " + s.from + "→" + s.to + "px</div>"); });
+    r.warnings.forEach(function (w) { out.push('<div class="w">' + esc(w) + "</div>"); });
+    $("report").dataset.live = out.join("");
+    paintReport();
+  });
+  function paintReport(extra) {
+    $("report").innerHTML = ($("report").dataset.live || "") + (extra || $("report").dataset.check || "");
+  }
+
+  function load(k) {
+    return api("/api/draft?key=" + encodeURIComponent(k)).then(function (d) {
+      data = d; key = k; data.portrait.layout = data.portrait.layout || { scale: 1, offset_x: 0, offset_y: 0 };
+      fill(); say("불러옴: " + k);
+    });
+  }
+  function list(sel) {
+    return api("/api/drafts").then(function (keys) {
+      $("drafts").innerHTML = '<option value="">초안 선택…</option>' + keys.map(function (k) { return "<option>" + k + "</option>"; }).join("");
+      if (sel) $("drafts").value = sel;
+    });
+  }
+  function save() {
+    return api("/api/save" + (key ? "?key=" + encodeURIComponent(key) : ""), { method: "POST", body: JSON.stringify(data) })
+      .then(function (r) { key = r.key; say("저장: " + r.key); return list(r.key); })
+      .catch(function (e) { say("저장 실패: " + e.message); throw e; });
+  }
+  $("drafts").onchange = function () { if (this.value) load(this.value); };
+  $("new").onclick = function () { api("/api/blank").then(function (d) { data = d; key = null; fill(); say("새 초안 — slug·발행일을 넣고 저장하세요"); }); };
+  $("importJson").onchange = function () {
+    var f = this.files[0]; if (!f) return;
+    f.text().then(function (t) {
+      data = JSON.parse(t); key = null;
+      data.portrait = data.portrait || { original: "", cutout: "", credit: "", source_url: "", usage_rights: "" };
+      data.portrait.layout = data.portrait.layout || { scale: 1, offset_x: 0, offset_y: 0 };
+      fill(); return save();
+    }).catch(function (e) { say("불러오기 실패: " + e.message); });
+    this.value = "";
+  };
+  $("save").onclick = save;
+  $("photo").onchange = function () {
+    var f = this.files[0]; if (!f) return;
+    (key ? Promise.resolve() : save()).then(function () {
+      say("사진 올리는 중…");
+      return api("/api/upload?key=" + encodeURIComponent(key) + "&name=" + encodeURIComponent(f.name), { method: "POST", body: f });
+    }).then(function (d) { data.portrait = Object.assign(d.portrait, { layout: data.portrait.layout }); fill(); say("사진 올림 — 배경 제거를 실행하세요"); })
+      .catch(function (e) { say("업로드 실패: " + e.message); });
+    this.value = "";
+  };
+  $("cutout").onclick = function () {
+    var b = this; b.disabled = true; say("배경 제거 중… (처음엔 모델을 불러오느라 오래 걸립니다)");
+    save().then(function () { return api("/api/cutout?key=" + encodeURIComponent(key), { method: "POST" }); })
+      .then(function (r) {
+        data.portrait.cutout = r.data.portrait.cutout; fill();
+        $("cutinfo").textContent = r.info.size.join("×") + (r.info.warnings.length ? " · " + r.info.warnings.join(" ") : "");
+        say("배경 제거 완료");
+      }).catch(function (e) { say("배경 제거 실패: " + e.message); }).then(function () { b.disabled = false; });
+  };
+  $("check").onclick = function () {
+    api("/api/check?publish=1", { method: "POST", body: JSON.stringify(Object.assign({}, data, { status: "approved" })) }).then(function (r) {
+      var h = "<hr>" + (r.errors.length ? r.errors.map(function (e) { return '<div class="e">오류: ' + esc(e) + "</div>"; }).join("") : "<div>오류 없음</div>") +
+        r.warnings.map(function (w) { return '<div class="w">주의: ' + esc(w) + "</div>"; }).join("");
+      $("report").dataset.check = h; paintReport(); say("검사 완료");
+    });
+  };
+  $("png").onclick = function () {
+    save().then(function () { say("PNG 렌더 중…"); return api("/api/render?key=" + encodeURIComponent(key), { method: "POST" }); })
+      .then(function (r) { say("PNG: " + r.report.size.join("×")); window.open(r.url + "?t=" + Date.now(), "_blank"); })
+      .catch(function (e) { say("PNG 실패: " + e.message); });
+  };
+  $("ig").onload = function () { if (data) refresh(); };
+  list().then(function () {
+    var first = $("drafts").options[1];
+    if (first) { $("drafts").value = first.value; load(first.value); } else $("new").click();
+  });
+})();
+</script>
+</body>
+</html>

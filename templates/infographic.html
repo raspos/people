@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>숫자로 보는 — 인포그래픽 템플릿</title>
+<link rel="stylesheet" href="infographic.css">
+</head>
+<body>
+<div id="canvas"></div>
+<script>
+/* 고정 템플릿. renderInfographic(data, opts) 로 그린다.
+   data 는 schemas/person.schema.json 형식. 반환값은 넘침·축소 보고. */
+(function () {
+  "use strict";
+  var DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+  // 줄(띠) 위치: 띠 윗변 y. 숫자·설명은 띠 기준 상대 위치
+  var ROWS = { top: 310, middle: 535, bottom: 760 };
+  var BAND_H = 45, VAL_DY = 58, LINES_DY = 150;
+  var LEFT = 40, RIGHT = 1040, CENTER = 540;
+  var ROW0_LEFT_BAND_END = 540;   // 첫 줄 왼쪽 띠는 인물 근처(가운데)까지
+  var TMI_DOTS_START = 560;       // TMI 점선은 인물 뒤에서 시작해 제목 앞에서 끝남
+  var LIMITS = {                  // [기본 글자 크기, 최소, 최대 폭]
+    val: [79, 48, 330], lbl: [25, 18, 440], lblTop: [25, 18, 470], lines: [22, 16, 430],
+    name: [104, 64, 940], sub: [27, 19, 1000], src: [19, 14, 780]
+  };
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function fmtDate(iso) {
+    var p = String(iso || "").split("-").map(Number);
+    if (p.length !== 3 || !p[0]) return iso || "";
+    var d = new Date(Date.UTC(p[0], p[1] - 1, p[2]));
+    return p[0] + "." + String(p[1]).padStart(2, "0") + "." + String(p[2]).padStart(2, "0") + " " + DAYS[d.getUTCDay()];
+  }
+  // 폭이 넘치면 글자 크기를 줄인다. 최소 크기에서도 넘치면 보고
+  function fit(node, kind, report, key) {
+    var lim = LIMITS[kind], size = lim[0];
+    node.style.fontSize = size + "px";
+    while (node.scrollWidth > lim[2] && size > lim[1]) {
+      size -= 1;
+      node.style.fontSize = size + "px";
+    }
+    var w = node.scrollWidth;
+    if (size !== lim[0]) report.shrunk.push({ key: key, from: lim[0], to: size });
+    if (w > lim[2]) { report.overflow.push({ key: key, width: w, max: lim[2] }); node.classList.add("overflow"); }
+    return size;
+  }
+
+  window.renderInfographic = function (data, opts) {
+    opts = opts || {};
+    var base = opts.base || "";
+    var c = document.getElementById("canvas");
+    c.innerHTML = "";
+    var report = { shrunk: [], overflow: [], warnings: [] };
+    var add = function (node) { c.appendChild(node); return node; };
+
+    // 머리
+    add(el("div", "abs date txt", fmtDate(data.published_at)));
+    var logo = add(el("div", "abs logo txt"));
+    logo.appendChild(el("span", "l1", "data"));
+    logo.appendChild(el("span", "l2", "BREW"));
+    add(el("div", "abs kicker txt", "숫자로 보는"));
+    var name = add(el("div", "abs name txt", data.name || ""));
+    var sub = add(el("div", "abs sub txt", data.subtitle || ""));
+    add(el("div", "abs rule top"));
+    add(el("div", "abs rule bottom"));
+
+    // 숫자 6개
+    var byPos = {};
+    (data.metrics || []).forEach(function (m) { byPos[m.position] = m; });
+    ["top", "middle", "bottom"].forEach(function (row) {
+      var y = ROWS[row];
+      ["left", "right"].forEach(function (side) {
+        var m = byPos[side + "-" + row];
+        var s = side === "left" ? "l" : "r";
+        var isTmi = m && (m.type === "tmi");
+        var lblKind = row === "top" ? "lblTop" : "lbl";
+        // 띠: 첫 줄 왼쪽은 가운데까지, 둘째·셋째 줄은 좌우가 인물 뒤로 이어짐, TMI 는 띠 없음
+        if (!isTmi) {
+          var band = add(el("div", "band"));
+          band.style.top = y + "px";
+          if (row === "top") {
+            band.style.left = (side === "left" ? LEFT : ROW0_LEFT_BAND_END) + "px";
+            band.style.width = (side === "left" ? ROW0_LEFT_BAND_END - LEFT : RIGHT - ROW0_LEFT_BAND_END) + "px";
+          } else {
+            band.style.left = (side === "left" ? LEFT : CENTER) + "px";
+            band.style.width = (side === "left" ? CENTER - LEFT : RIGHT - CENTER) + "px";
+          }
+        }
+        if (!m) { report.warnings.push("빈 자리: " + side + "-" + row); return; }
+        var lbl = add(el("div", "lbl txt " + s + (isTmi ? " tmi" : ""), (isTmi ? "TMI : " : "") + (m.label || "")));
+        lbl.style.top = y + "px";
+        fit(lbl, lblKind, report, m.position + ".label");
+        if (isTmi) {
+          var dots = add(el("div", "dots"));
+          var lblLeft = RIGHT - 11 - lbl.scrollWidth;
+          var end = lblLeft - 14;
+          end = end - ((end - TMI_DOTS_START) % 10);
+          dots.style.left = TMI_DOTS_START + "px";
+          dots.style.width = Math.max(0, end - TMI_DOTS_START) + "px";
+          dots.style.top = (y + BAND_H / 2 - 4.5) + "px";
+        }
+        var val = add(el("div", "val txt " + s));
+        var num = el("span", "num", m.value == null ? "" : String(m.value));
+        val.appendChild(num);
+        if (m.unit) val.appendChild(el("span", "unit", m.unit));
+        val.style.top = (y + VAL_DY) + "px";
+        var size = fit(val, "val", report, m.position + ".value");
+        // 글자를 줄여도 윗선은 그대로(발행본 한준호 '6억8602만원'과 같은 처리)
+        var lines = add(el("div", "lines txt " + s));
+        (m.lines || []).forEach(function (t) { lines.appendChild(el("span", null, t)); });
+        lines.style.top = (y + LINES_DY) + "px";
+        if ((m.lines || []).length > 2) report.overflow.push({ key: m.position + ".lines", count: m.lines.length, max: 2 });
+        fit(lines, "lines", report, m.position + ".lines");
+      });
+    });
+
+    // 인물: 배경 제거한 실제 사진. 상자·테두리·배경 없이 띠 위, 글자 아래에 얹는다
+    var p = data.portrait || {};
+    var lay = p.layout || {};
+    if (p.cutout) {
+      var box = add(el("div", "portrait"));
+      var img = el("img");
+      img.alt = "";
+      box.appendChild(img);
+      var scale = lay.scale || 1, h = 690 * scale;
+      var place = function () {
+        var ratio = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 0.45;
+        var w = h * ratio;
+        box.style.height = h + "px";
+        box.style.width = w + "px";
+        box.style.left = (CENTER - w / 2 + (lay.offset_x || 0)) + "px";
+        box.style.top = (990 - h + (lay.offset_y || 0)) + "px";
+      };
+      img.onload = place;
+      img.src = (/^(https?:|data:|file:|\/)/.test(p.cutout) ? "" : base) + p.cutout;
+      place();
+      report.portrait = true;
+    } else {
+      report.warnings.push("인물 사진 없음");
+      report.portrait = false;
+    }
+
+    // 바닥
+    var names = (data.sources || []).map(function (s) { return s.name; }).filter(Boolean);
+    var srcText = data.source_line || names.join(", ");
+    var src = add(el("div", "abs src txt", "자료: " + srcText));
+    fit(src, "src", report, "sources");
+    add(el("div", "abs url txt", "databrew.co.kr"));
+
+    fit(name, "name", report, "name");
+    fit(sub, "sub", report, "subtitle");
+    return report;
+  };
+
+  // 사진까지 다 불러왔는지
+  window.infographicReady = function () {
+    var imgs = Array.prototype.slice.call(document.images);
+    return document.fonts.ready.then(function () {
+      return Promise.all(imgs.map(function (i) {
+        return i.complete ? 0 : new Promise(function (ok) { i.onload = i.onerror = ok; });
+      }));
+    }).then(function () {
+      // onload 에서 자리 잡기가 끝난 뒤
+      imgs.forEach(function (i) { if (i.onload) i.onload(); });
+      return true;
+    });
+  };
+
+  // 제작 화면(studio)은 postMessage 로 데이터를 보낸다
+  window.addEventListener("message", function (e) {
+    if (!e.data || e.data.type !== "render") return;
+    var r = window.renderInfographic(e.data.data, { base: e.data.base || "" });
+    window.infographicReady().then(function () {
+      (e.source || parent).postMessage({ type: "rendered", report: r }, "*");
+    });
+  });
+})();
+</script>
+</body>
+</html>

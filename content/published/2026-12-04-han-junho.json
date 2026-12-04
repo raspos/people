@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "legacy": true,
+  "_note": "초기 발행본(제작 시스템 이전). 이미지는 images/ 원본 그대로이며 다시 렌더링하지 않는다.",
+  "name": "한준호",
+  "slug": "han-junho",
+  "published_at": "2026-12-04",
+  "category": "politics",
+  "subtitle": "인사청문회 앞두고 학력 누락 사과",
+  "article_title": "쉰둘이라고요?",
+  "description": [
+    "52세라는 나이가 무색한 동안의 소유자, 한준호입니다.",
+    "아나운서에서 재선 국회의원으로 변신한 그의 이력서가 인사청문회를 앞두고 다시 주목받고 있습니다.",
+    "뒤늦게 공개된 대학 졸업 이력부터 후보자 측이 밝힌 IQ까지, 여섯 개의 숫자에 담았습니다."
+  ],
+  "keywords": [
+    "인사청문회",
+    "학력",
+    "MBC 아나운서",
+    "국회의원",
+    "고양을"
+  ],
+  "source_line": "인사청문요청안·준비단, 선관위(참여연대), 연합뉴스·뉴시스",
+  "sources": [],
+  "portrait": {
+    "original": "",
+    "cutout": "",
+    "credit": "",
+    "source_url": "",
+    "usage_rights": ""
+  },
+  "image": "images/han-junho-20261204.png",
+  "featured": true,
+  "seq": 2,
+  "status": "published"
+}

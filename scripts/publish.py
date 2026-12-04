@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""발행 — 사용자가 '승인. 발행해줘' 라고 명시한 뒤에만 --approve 를 붙여 실행한다.
+
+    python scripts/publish.py content/drafts/<key> --approve
+    python scripts/publish.py <key> --approve --local-only   # 커밋·push·운영 확인 생략(시험용)
+    python scripts/publish.py <key> --dry-run                # 임시 복사본에서 전 과정 시험(저장소 무변경)
+
+순서: 승인 확인 → 발행 기준 검사 → 최종 PNG(images/) → 발행 파일(content/published/) →
+      사이트 생성(상세·아카이브·검색·사이트맵·RSS·OG·허브용 api) → git 커밋·push →
+      Actions 배포 완료 대기 → 운영 URL 한 번 확인.
+운영 URL 확인에 실패하면 '발행 완료'가 아니다(종료 코드 4).
+이미 있는 발행 파일·이미지는 절대 덮어쓰지 않는다.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from peoplelib import IMAGES, PUBLISHED, ROOT, image_name, key_of, read_json, write_json  # noqa: E402
+import render as render_mod  # noqa: E402
+import validate as validate_mod  # noqa: E402
+from preview import resolve_draft  # noqa: E402
+
+REPO = "raspos/people"
+UA = {"User-Agent": "people-publish-check"}
+
+
+def git(*args, check=True):
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
+    if check and r.returncode:
+        raise SystemExit(f"git {' '.join(args)} 실패\n{r.stdout}{r.stderr}")
+    return r.stdout.strip()
+
+
+def fetch(url, timeout=20):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.status, r.read()
+
+
+def wait_deploy(sha: str, limit=900) -> str:
+    """해당 커밋의 Pages 배포 워크플로가 끝날 때까지(최대 15분) 기다린다. 공개 API, 30초 간격."""
+    url = f"https://api.github.com/repos/{REPO}/actions/runs?head_sha={sha}&per_page=5"
+    t0 = time.time()
+    while time.time() - t0 < limit:
+        try:
+            _, body = fetch(url)
+            runs = json.loads(body).get("workflow_runs", [])
+            if runs and all(r["status"] == "completed" for r in runs):
+                return "success" if all(r["conclusion"] == "success" for r in runs) else \
+                    ",".join(str(r["conclusion"]) for r in runs)
+        except Exception:
+            pass
+        time.sleep(30)
+    return "timeout"
+
+
+def verify_live(site_url: str, data: dict) -> list[str]:
+    problems = []
+    page = f"{site_url}/{data['published_at'].replace('-', '/')}/{data['slug']}/"
+    try:
+        st, body = fetch(page + f"?v={int(time.time())}")
+        if st != 200 or data["name"].encode() not in body:
+            problems.append(f"상세 페이지 응답 이상: {page} ({st})")
+    except Exception as e:
+        problems.append(f"상세 페이지 접속 실패: {page} ({e})")
+    try:
+        st, body = fetch(f"{site_url}/images/{image_name(data)}")
+        if st != 200 or body[:8] != b"\x89PNG\r\n\x1a\n":
+            problems.append("이미지 응답 이상")
+    except Exception as e:
+        problems.append(f"이미지 접속 실패 ({e})")
+    try:
+        _, body = fetch(f"{site_url}/api/people.json?v={int(time.time())}")
+        first = json.loads(body)["items"][0]
+        print(f"  허브 대표 콘텐츠(items[0]): {first['name']} — {first['title']}")
+    except Exception as e:
+        problems.append(f"api/people.json 확인 실패 ({e})")
+    return problems
+
+
+def dry_run(draft_arg: str) -> int:
+    """저장소를 임시 폴더에 복사해 거기서 --local-only 로 전 과정을 돌린다."""
+    draft = resolve_draft(draft_arg).resolve()
+    with tempfile.TemporaryDirectory() as tmp:
+        dst = Path(tmp) / "people"
+        shutil.copytree(ROOT, dst, ignore=shutil.ignore_patterns(".git", "_site", "_preview", "__pycache__", "tests"))
+        rel = draft.relative_to(ROOT)
+        r = subprocess.run([sys.executable, str(dst / "scripts" / "publish.py"), str(dst / rel), "--approve", "--local-only"],
+                           text=True, encoding="utf-8")
+        print(f"(시험 실행 — 임시 폴더에서만 진행했고 저장소는 그대로입니다: 종료 코드 {r.returncode})")
+        return r.returncode
+
+
+def main(argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("draft")
+    ap.add_argument("--approve", action="store_true", help="사용자가 '승인. 발행해줘' 라고 했을 때만")
+    ap.add_argument("--local-only", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args(argv)
+    if a.dry_run:
+        return dry_run(a.draft)
+    if not a.approve:
+        print("발행하지 않았습니다: 사용자 승인('승인. 발행해줘') 확인 표시 --approve 가 없습니다.")
+        return 3
+
+    path = resolve_draft(a.draft)
+    data = read_json(path)
+    data["status"] = "approved"
+
+    print("1) 발행 기준 검사")
+    errors, warns = validate_mod.check(data, for_publish=True)
+    for w in warns:
+        print("  주의:", w)
+    if errors:
+        for e in errors:
+            print("  오류:", e)
+        return 1
+
+    key, name = key_of(data), image_name(data)
+    rec_path, img_path = PUBLISHED / f"{key}.json", IMAGES / name
+    if rec_path.exists() or img_path.exists():
+        print(f"  오류: 이미 발행된 파일이 있습니다 — 덮어쓰지 않습니다 ({rec_path.name}, {name})")
+        return 1
+
+    print("2) 최종 PNG")
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_png = Path(tmp) / name
+        report = render_mod.render(data, tmp_png)
+        if report.get("overflow"):
+            print("  오류: 글자 넘침 —", report["overflow"])
+            return 1
+        if report["size"] != [1080, 1080]:
+            print("  오류: 크기가 1080×1080 이 아님", report["size"])
+            return 1
+        shutil.copy2(tmp_png, img_path)
+    shutil.copy2(img_path, path.parent / "infographic.png")
+    print(f"  images/{name}")
+
+    print("3) 발행 파일")
+    seqs = [read_json(f).get("seq", 0) for f in PUBLISHED.glob("*.json")]
+    rec = {k: v for k, v in data.items() if not k.startswith("_")}
+    rec.update({"image": f"images/{name}", "seq": max(seqs, default=0) + 1, "status": "published"})
+    write_json(rec_path, rec)
+    print(f"  content/published/{rec_path.name}")
+
+    print("4) 사이트 생성")
+    r = subprocess.run([sys.executable, str(ROOT / "build.py")], capture_output=True, text=True, encoding="utf-8")
+    if r.returncode:
+        rec_path.unlink(missing_ok=True)
+        img_path.unlink(missing_ok=True)
+        print("  오류: 사이트 생성 실패 — 발행 파일을 되돌렸습니다\n" + r.stdout + r.stderr)
+        return 1
+    print("  " + r.stdout.strip().splitlines()[-1])
+    data["status"] = "published"
+    write_json(path, data)
+
+    if a.local_only:
+        print("5) 커밋·push·운영 확인 — 건너뜀(--local-only). 공개되지 않았습니다.")
+        return 0
+
+    print("5) 커밋·push")
+    git("add", str(img_path.relative_to(ROOT)), str(rec_path.relative_to(ROOT)))
+    git("commit", "-m", f"발행: {data['name']} — {data['article_title']} ({data['published_at']})")
+    git("push", "origin", "main")
+    sha = git("rev-parse", "HEAD")
+    print(f"  {sha[:7]} push 완료")
+
+    print("6) 배포 대기 → 운영 확인")
+    state = wait_deploy(sha)
+    site_url = read_json(ROOT / "site.json")["site_url"].rstrip("/")
+    if state != "success":
+        print(f"  배포 상태: {state} — 발행 완료로 보지 않습니다. Actions 를 확인하세요.")
+        return 4
+    problems = verify_live(site_url, data)
+    if problems:
+        for p in problems:
+            print("  문제:", p)
+        print("  운영 확인 실패 — 발행 완료로 보지 않습니다.")
+        return 4
+    print(f"  확인: {site_url}/{data['published_at'].replace('-', '/')}/{data['slug']}/")
+    print("발행 완료")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

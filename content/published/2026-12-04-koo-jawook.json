@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "legacy": true,
+  "_note": "초기 발행본(제작 시스템 이전). 이미지는 images/ 원본 그대로이며 다시 렌더링하지 않는다.",
+  "name": "구자욱",
+  "slug": "koo-jawook",
+  "published_at": "2026-12-04",
+  "category": "sports",
+  "subtitle": "KBO 역대 최고액 FA 계약",
+  "article_title": "1억3000만원에서 150억원까지",
+  "description": [
+    "고등학교를 졸업하고 프로에 입단할 당시 구자욱의 계약금은 1억3000만원이었습니다.",
+    "15년 뒤 그의 계약금은 115배로 뛰었습니다.",
+    "대구에서 인천으로 향하는 308억원의 사나이, 그의 야구 인생을 숫자로 돌아봤습니다."
+  ],
+  "keywords": [
+    "KBO",
+    "FA",
+    "SSG 랜더스",
+    "삼성 라이온즈",
+    "야구"
+  ],
+  "source_line": "KBO, SSG 랜더스, 중앙일보·연합뉴스",
+  "sources": [],
+  "portrait": {
+    "original": "",
+    "cutout": "",
+    "credit": "",
+    "source_url": "",
+    "usage_rights": ""
+  },
+  "image": "images/koo-jawook-20261204.png",
+  "featured": false,
+  "seq": 1,
+  "status": "published"
+}

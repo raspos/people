@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "_note": "테스트 전용 고정값. 발행본 이미지에서 옮겨 적은 값이며, 지표별 출처 연결은 확인된 것이 아니다. 발행·수정에 쓰지 말 것.",
+  "name": "구자욱",
+  "slug": "koo-jawook",
+  "published_at": "2026-12-04",
+  "category": "sports",
+  "subtitle": "KBO 역대 최고액 FA 계약",
+  "article_title": "1억3000만원에서 150억원까지",
+  "description": [
+    "고등학교를 졸업하고 프로에 입단할 당시 구자욱의 계약금은 1억3000만원이었습니다.",
+    "15년 뒤 그의 계약금은 115배로 뛰었습니다.",
+    "대구에서 인천으로 향하는 308억원의 사나이, 그의 야구 인생을 숫자로 돌아봤습니다."
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "308억의 사나이",
+      "value": "308",
+      "unit": "억원",
+      "lines": [
+        "SSG와 8년 최대 총액",
+        "계약금 150억·옵션 29억"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "신인 때보다 뛴 계약금",
+      "value": "115",
+      "unit": "배",
+      "lines": [
+        "2012년 입단 1억3000만원",
+        "2026년 FA 계약금 150억원"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "푸른 유니폼과의 작별",
+      "value": "15",
+      "unit": "년",
+      "lines": [
+        "2012~2026년 삼성 소속",
+        "2015년 1군 데뷔"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "type": "tmi",
+      "label": "국내 에이전트",
+      "value": "0",
+      "unit": "명",
+      "lines": [
+        "국내 에이전트 없이",
+        "직접 FA 협상"
+      ],
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "position": "right-middle",
+      "label": "마흔 넘어도 현역",
+      "value": "41",
+      "unit": "세",
+      "lines": [
+        "1993년 2월생",
+        "2034시즌 종료 기준"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "삼성에서의 마지막 가을",
+      "value": "0.500",
+      "unit": "",
+      "lines": [
+        "2026년 한국시리즈 타율",
+        "삼성 우승·시리즈 MVP"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "",
+    "cutout": "",
+    "credit": "",
+    "source_url": "",
+    "usage_rights": ""
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "KBO",
+      "url": "",
+      "as_of": ""
+    },
+    {
+      "id": "s2",
+      "name": "SSG 랜더스",
+      "url": "",
+      "as_of": ""
+    },
+    {
+      "id": "s3",
+      "name": "중앙일보·연합뉴스",
+      "url": "",
+      "as_of": ""
+    }
+  ],
+  "featured": false,
+  "status": "draft"
+}

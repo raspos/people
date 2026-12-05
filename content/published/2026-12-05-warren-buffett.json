@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "name": "워런 버핏",
+  "slug": "warren-buffett",
+  "published_at": "2026-12-05",
+  "category": "economy",
+  "subtitle": "주식 3주로 시작한 투자 인생",
+  "article_title": "주식 3주로 시작한 투자 인생",
+  "description": [
+    "열한 살 소년의 첫 투자는 114.75달러짜리 주식 세 주였습니다.",
+    "버크셔해서웨이의 주가가 반토막 난 해도 있었지만, 61년간 연평균 복리수익률은 19.7%에 달했습니다.",
+    "콜라를 즐겼던 오마하의 현인은 막대한 재산을 사회에 돌려주고 떠났습니다."
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "오마하의 현인, 영면하다",
+      "value": "96",
+      "unit": "세",
+      "lines": [
+        "1930년 8월 30일 출생",
+        "2026년 12월 1일 별세"
+      ],
+      "source_ids": [
+        "b1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "꼬마 투자자의 첫 주식",
+      "value": "11",
+      "unit": "세",
+      "lines": [
+        "1942년 114.75달러로",
+        "시티즈서비스 우선주 3주 매수"
+      ],
+      "source_ids": [
+        "b2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "61년간 복리의 마법",
+      "value": "19.7",
+      "unit": "%",
+      "lines": [
+        "1965~2025년 버크셔 연복리 수익률",
+        "S&P500(배당 포함)은 10.5%"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "못 말리는 콜라 사랑",
+      "value": "5",
+      "unit": "캔",
+      "lines": [
+        "하루 355mL 콜라 최소 5캔",
+        "마신다고 밝힌 버핏"
+      ],
+      "source_ids": [
+        "b4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "투자의 대가도 반토막",
+      "value": "-48.7",
+      "unit": "%",
+      "lines": [
+        "1974년 버크셔 주가 하락률",
+        "S&P500은 -26.4%"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "부를 사회에 돌려주다",
+      "value": "660",
+      "unit": "억 달러",
+      "lines": [
+        "2006~2026년 생전 주식 기부액",
+        "AP통신 집계 약 660억 달러"
+      ],
+      "source_ids": [
+        "b5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/warren-buffett-20261205.jpg",
+    "cutout": "portraits/cutouts/warren-buffett-20261205.png",
+    "credit": "Minda Haas Kuhlmann / Wikimedia Commons (CC BY 2.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warren_Buffett!_He_caught_a_ceremonial_first_pitch_tonight.jpg",
+    "usage_rights": "CC BY 2.0(https://creativecommons.org/licenses/by/2.0/) — 저작자 표시 필수. 변경: 자르기·배경 제거"
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "버크셔해서웨이 공식 별세 발표",
+      "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "b2",
+      "name": "AP통신 버핏 생애 숫자 정리",
+      "url": "https://apnews.com/article/274c69ed58f379ca8b1a52cf7fcf2fef",
+      "as_of": "2026-12-03"
+    },
+    {
+      "id": "b3",
+      "name": "버크셔해서웨이 2025 연차보고서 pp.19–20",
+      "url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "as_of": "2025-12-31"
+    },
+    {
+      "id": "b4",
+      "name": "코카콜라 공식 추모 글",
+      "url": "https://www.coca-colacompany.com/media-center/Warren-Buffett-1930-2026",
+      "as_of": "2026-12-01"
+    },
+    {
+      "id": "b5",
+      "name": "AP통신 생전 기부액 집계",
+      "url": "https://apnews.com/article/ec8d5d8297f05c34b547b7387fec8084",
+      "as_of": "2026-12-04"
+    }
+  ],
+  "featured": true,
+  "status": "published",
+  "source_line": "버크셔해서웨이, AP통신, 코카콜라",
+  "image": "images/warren-buffett-20261205.png",
+  "seq": 3
+}

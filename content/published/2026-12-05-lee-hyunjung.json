@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "name": "이현중",
+  "slug": "lee-hyunjung",
+  "published_at": "2026-12-05",
+  "category": "sports",
+  "subtitle": "20억원보다 NBA",
+  "article_title": "20억원보다 NBA",
+  "description": [
+    "20억원의 연봉 제안도 이현중의 발걸음을 돌려놓지 못했습니다.",
+    "일본 무대를 평정하고 다시 미국으로 건너간 그는 G리그에서도 48.3%의 3점슛 성공률을 기록하고 있습니다.",
+    "어머니의 금메달을 36년 만에 이어받은 아들, 이제 그의 시선은 NBA를 향해 있습니다."
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "장신 저격수",
+      "value": "201",
+      "unit": "㎝",
+      "lines": [
+        "일본 B리그 공식 등록 신장",
+        "체중 95㎏"
+      ],
+      "source_ids": [
+        "l1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "슈터의 꿈의 기록",
+      "value": "50-40-90",
+      "unit": "",
+      "lines": [
+        "2020~21시즌 데이비슨대 최초",
+        "야투 50.8%·3점 44.2%·자유투 90%"
+      ],
+      "source_ids": [
+        "l2",
+        "l3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "돈보다 꿈",
+      "value": "20",
+      "unit": "억원",
+      "lines": [
+        "일본 구단의 연봉 제안을 거절",
+        "NBA 비보장 계약 선택"
+      ],
+      "source_ids": [
+        "l4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "NBA 투웨이 확률은?",
+      "value": "31.53",
+      "unit": "%",
+      "lines": [
+        "databrew 자체 예측 모형",
+        "12월 4일 제공 수치 기준"
+      ],
+      "source_ids": [
+        "l5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "미국에서도 통하는 외곽포",
+      "value": "48.3",
+      "unit": "%",
+      "lines": [
+        "2026~27시즌 G리그 3점슛 성공률",
+        "12월 4일까지 8경기 기준"
+      ],
+      "source_ids": [
+        "l6"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "어머니와 아들의 금빛 계보",
+      "value": "36",
+      "unit": "년",
+      "lines": [
+        "어머니 성정아 1990년 금메달",
+        "아들 이현중 2026년 아시안게임 금메달"
+      ],
+      "source_ids": [
+        "l4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/lee-hyunjung-20261205.jpg",
+    "cutout": "portraits/cutouts/lee-hyunjung-20261205.png",
+    "credit": "사진 대한민국농구협회",
+    "source_url": "https://www.koreabasketball.or.kr/function/image.php?path=gallery&attach_path=&filename=69afa85d9399f",
+    "usage_rights": "대한민국농구협회 갤러리(ALL RIGHTS RESERVED). 별도 이용 허락 미확보 — 출처 표기 후 사용, 권리자 요청 시 즉시 삭제(이현중 WATCH 와 같은 기준, 숫자로 보는 사용은 사용자 확인 필요). 변경: 자르기·배경 제거",
+    "layout": {
+      "scale": 0.94,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "l1",
+      "name": "일본 B리그 공식 선수 기록",
+      "url": "https://www.bleague.jp/en/roster_detail/?PlayerID=51000379",
+      "as_of": "2025~26 시즌 종료"
+    },
+    {
+      "id": "l2",
+      "name": "데이비슨대 공식 발표",
+      "url": "https://davidsonwildcats.com/news/2021/5/11/mens-basketball-hyunjung-lee-selected-to-senior-national-team",
+      "as_of": "2021-05-11"
+    },
+    {
+      "id": "l3",
+      "name": "NBA 인디애나 페이서스 선수 기사",
+      "url": "https://www.nba.com/pacers/news/davidson-hyunjung-lee-hoping-carry-korean-banner-nba",
+      "as_of": "2020~21 시즌"
+    },
+    {
+      "id": "l4",
+      "name": "뉴스1 유 퀴즈 방송 보도",
+      "url": "https://www.news1.kr/entertain/broadcast-tv/6327738",
+      "as_of": "2026-10-21"
+    },
+    {
+      "id": "l5",
+      "name": "databrew 이현중 WATCH",
+      "url": "https://lee.databrew.co.kr/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "id": "l6",
+      "name": "NBA G리그 공식 선수 기록",
+      "url": "https://gleague.nba.com/player/1631253/hyunjung-lee",
+      "as_of": "2026-12-04"
+    }
+  ],
+  "featured": false,
+  "status": "published",
+  "source_line": "B리그, NBA·G리그, 뉴스1, databrew 이현중 WATCH",
+  "image": "images/lee-hyunjung-20261205.png",
+  "seq": 4
+}

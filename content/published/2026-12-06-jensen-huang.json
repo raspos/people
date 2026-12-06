@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "name": "젠슨 황",
+  "slug": "jensen-huang",
+  "published_at": "2026-12-06",
+  "category": "economy",
+  "subtitle": "260번의 모른다는 대답",
+  "article_title": "260번의 모른다는 대답",
+  "description": [
+    "열다섯 살에 식당에서 설거지를 하던 소년은 세계적인 AI 반도체 기업의 창업자가 됐습니다.",
+    "CEO 자리에서 물러난 지 얼마 지나지 않아 복귀했지만, 미국 의회 조사에서는 모른다거나 기억나지 않는다는 답변을 260차례 내놓았습니다.",
+    "성공 신화의 또 다른 페이지를 쓰고 있는 젠슨 황입니다."
+  ],
+  "keywords": [
+    "젠슨 황",
+    "엔비디아",
+    "Jensen Huang",
+    "NVIDIA"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "모릅니다, 기억 안 납니다",
+      "value": "260",
+      "unit": "회",
+      "lines": [
+        "12월 1일 미 하원 비공개 조사(위원회 집계)",
+        "모른다 122회, 기억나지 않는다 138회"
+      ],
+      "source_ids": [
+        "j1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "돌아온 CEO",
+      "value": "11",
+      "unit": "일",
+      "lines": [
+        "CEO 사임부터 복귀 결정까지"
+      ],
+      "source_ids": [
+        "j2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "그래픽카드에서 AI 제국까지",
+      "value": "33",
+      "unit": "년",
+      "lines": [
+        "1993년 엔비디아 공동 창업"
+      ],
+      "source_ids": [
+        "j5"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "설거지하던 소년",
+      "value": "15",
+      "unit": "세",
+      "lines": [
+        "미국 데니스 식당에서 아르바이트"
+      ],
+      "source_ids": [
+        "j5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "석 달 동안 벌어들인 돈",
+      "value": "1158",
+      "unit": "억 달러",
+      "lines": [
+        "2027회계연도 3분기 매출",
+        "전년 대비 103% 증가"
+      ],
+      "source_ids": [
+        "j3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "CEO의 몸값",
+      "value": "3634",
+      "unit": "만 달러",
+      "lines": [
+        "2026회계연도 총보수",
+        "주식 보상 포함"
+      ],
+      "source_ids": [
+        "j4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/jensen-huang-20261206.jpg",
+    "cutout": "portraits/cutouts/jensen-huang-20261206.png",
+    "credit": "Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg",
+    "usage_rights": "CC BY 4.0(https://creativecommons.org/licenses/by/4.0/) — 저작자 표시 필수. 변경: 자르기·배경 제거. 2026-04-30 스탠퍼드 강연",
+    "layout": {
+      "scale": 0.64,
+      "offset_x": -30,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "j1",
+      "name": "미 하원 외교위원회·중국특위 녹취록 공개 발표",
+      "url": "https://www.einnews.com/pr_news/960850028/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "as_of": "2026-12-04"
+    },
+    {
+      "id": "j2",
+      "name": "엔비디아 SEC 8-K(사임 11월 11일·복귀 11월 22일)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm",
+      "as_of": "2026-11-22"
+    },
+    {
+      "id": "j3",
+      "name": "엔비디아 2027회계연도 3분기 실적 발표",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "as_of": "2026-10-25"
+    },
+    {
+      "id": "j4",
+      "name": "엔비디아 2026 위임장 설명서(DEF 14A) 보수 총괄표",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf",
+      "as_of": "2026-01-25"
+    },
+    {
+      "id": "j5",
+      "name": "엔비디아 공식 블로그(데니스·창업 이야기)",
+      "url": "https://blogs.nvidia.com/blog/nvidia-dennys-trillion/",
+      "as_of": "2023-09-26"
+    }
+  ],
+  "source_line": "미 하원 외교위·중국특위, 엔비디아, 미 SEC",
+  "featured": true,
+  "status": "published",
+  "image": "images/jensen-huang-20261206.png",
+  "seq": 5
+}

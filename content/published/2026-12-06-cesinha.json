@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "name": "세징야",
+  "slug": "cesinha",
+  "published_at": "2026-12-06",
+  "category": "sports",
+  "subtitle": "대구의 왕은 떠나지 않았다",
+  "article_title": "대구의 왕은 떠나지 않았다",
+  "description": [
+    "K리그 연봉왕 세징야는 대구FC가 2부 리그로 떨어졌을 때도 팀을 떠나지 않았습니다.",
+    "등번호도 11번, 딸의 생일도 11월 11일인 그에게 올해는 대구에서 보낸 11번째 시즌입니다.",
+    "대구의 왕은 결국 팀을 다시 1부 리그로 올려놓았습니다."
+  ],
+  "keywords": [
+    "세징야",
+    "대구FC",
+    "Cesinha",
+    "K리그"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "대구에 바친 축구 인생",
+      "value": "11",
+      "unit": "시즌",
+      "lines": [
+        "2016년 입단 이후",
+        "K리그에서 오직 대구 소속"
+      ],
+      "source_ids": [
+        "c4"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "K리그 연봉왕",
+      "value": "21",
+      "unit": "억원",
+      "lines": [
+        "2025시즌 K리그 전체 선수 연봉 1위"
+      ],
+      "source_ids": [
+        "c2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "K리그 역사상 처음",
+      "value": "80-80",
+      "unit": "",
+      "lines": [
+        "통산 80골·80도움 클럽 가입"
+      ],
+      "source_ids": [
+        "c1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "운명의 등번호",
+      "value": "11.11",
+      "unit": "",
+      "lines": [
+        "등번호 11번",
+        "딸도 2024년 11월 11일 출생"
+      ],
+      "source_ids": [
+        "c5",
+        "c3"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "혼자서 구단 연봉의 4분의 1",
+      "value": "23.4",
+      "unit": "%",
+      "lines": [
+        "2025년 대구FC 전체 선수 연봉에서",
+        "세징야가 차지한 비중"
+      ],
+      "source_ids": [
+        "c2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "대구를 두 번 구하다",
+      "value": "2",
+      "unit": "회",
+      "lines": [
+        "2016년과 2026년 K리그1 승격"
+      ],
+      "source_ids": [
+        "c4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/cesinha-20261206.jpg",
+    "cutout": "portraits/cutouts/cesinha-20261206.png",
+    "credit": "Explicit / Wikimedia Commons (CC BY-SA 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:250329_FC_%EC%84%9C%EC%9A%B8_vs_%EB%8C%80%EA%B5%AC_(Cesinha)_3.jpg",
+    "usage_rights": "CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/) — 저작자 표시·동일조건 변경허락. 변경: 배경 제거. 2025-03-29 FC서울-대구FC",
+    "layout": {
+      "scale": 0.7,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "c1",
+      "name": "대구신문 — K리그 최초 80-80(116골·80도움, 연맹 집계 K리그1·2 합산)",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=548463",
+      "as_of": "2026-05-17"
+    },
+    {
+      "id": "c2",
+      "name": "한국프로축구연맹 2025 연봉 공개(대구신문 보도, 대구 총액 89억6391만9천원)",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=534423",
+      "as_of": "2025-12-30"
+    },
+    {
+      "id": "c3",
+      "name": "MK스포츠 세징야 인터뷰",
+      "url": "https://www.mksports.co.kr/news/sports/11247285",
+      "as_of": "2025-02-22"
+    },
+    {
+      "id": "c4",
+      "name": "스포츠경향 — 대구FC K리그1 승격(K리그2 플레이오프)",
+      "url": "https://sports.khan.co.kr/article/202612051925003/",
+      "as_of": "2026-12-05"
+    },
+    {
+      "id": "c5",
+      "name": "머니투데이 — 대구FC 2026시즌 등번호",
+      "url": "https://www.mt.co.kr/sports/2026/02/03/2026020315012095067",
+      "as_of": "2026-02-03"
+    }
+  ],
+  "source_line": "한국프로축구연맹 발표, 대구신문·MK스포츠·스포츠경향·머니투데이",
+  "featured": false,
+  "status": "published",
+  "image": "images/cesinha-20261206.png",
+  "seq": 6
+}

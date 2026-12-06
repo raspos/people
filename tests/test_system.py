@@ -173,7 +173,8 @@ class Pipeline(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
             r = self.run_py("scripts/publish.py", key, "--dry-run")          # 확인한 PNG 그대로 발행
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-            self.assertIn("인물 3건", r.stdout)
+            n = len(list((ROOT / "content/published").glob("*.json"))) + 1
+            self.assertIn(f"인물 {n}건", r.stdout)
             d["metrics"][3]["value"] = "155"                                  # 미리보기 뒤 수정 → 거부
             (folder / "draft.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
             r = self.run_py("scripts/publish.py", key, "--dry-run")
@@ -201,7 +202,7 @@ class Build(unittest.TestCase):
     def test_featured_ordering(self):
         with tempfile.TemporaryDirectory() as tmp:
             src = Path(tmp) / "pub"; src.mkdir()
-            for f in (ROOT / "content/published").glob("*.json"):
+            for f in (ROOT / "content/published").glob("2026-12-04-*.json"):   # 같은 날짜 두 사람으로 순서만 시험
                 d = read_json(f); d["featured"] = d["slug"] == "koo-jawook"
                 (src / f.name).write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
             out = Path(tmp) / "site"

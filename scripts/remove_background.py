@@ -6,7 +6,7 @@
 
 - JPG·PNG·WebP. 로컬 rembg(u2net 계열 모델, 무료) 사용. 처음 한 번 모델을 내려받는다.
 - 원본은 그대로 두고 결과만 따로 저장한다(원본/배경 제거본 분리 보관).
-- 결과 인물 영역 비율을 검사해 전신이 아닌 듯하면 경고한다(신체를 만들어 붙이지 않는다).
+- 전신이 아니어도 된다(허리·허벅지 위 사진 허용, 2026-12-06). 잘린 몸을 만들어 붙이지 않는다.
 """
 from __future__ import annotations
 
@@ -76,11 +76,11 @@ def cut(src: Path, out: Path, model: str = MODEL) -> dict:
     w, h = res.size
     info = {"out": str(out), "size": [w, h], "source_size": [w0, h0], "bbox": [x0, y0, x1, y1],
             "aspect": round(w / h, 3), "floor_removed_px": floor_px, "warnings": []}
-    # 전신 사진이면 세로가 가로의 2배 이상인 경우가 대부분
-    if h < w * 1.6:
-        info["warnings"].append("인물 영역이 가로로 넓습니다. 전신 사진이 아닐 수 있습니다(상반신만이면 다른 사진을 구하세요).")
-    if h < 700:
-        info["warnings"].append(f"인물 높이 {h}px — 1080 인포그래픽에서 690px 로 키우면 흐려질 수 있습니다.")
+    # 반신 사진은 허용. 너무 넓으면 숫자·설명을 가리기 쉬우니 렌더 결과를 보고 scale 을 줄인다
+    if h < w * 1.2:
+        info["warnings"].append("인물 영역이 가로로 넓습니다 — 숫자·설명을 가리지 않는지 렌더에서 확인하고 필요하면 portrait.layout.scale 을 줄이세요.")
+    if h < 800:
+        info["warnings"].append(f"인물 높이 {h}px — 1080 인포그래픽에서 828px 로 키우면 흐려질 수 있습니다.")
     if y1 >= h0 - 2:
         info["warnings"].append("인물 영역이 사진 아래 끝까지 닿습니다 — 발이 잘렸거나 바닥이 함께 남았는지 확인하세요.")
     if floor_px:

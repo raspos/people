@@ -232,7 +232,7 @@ def descs(it):
 
 
 def script(rel):
-    return f'<script src="{rel}assets/app.js?v={file_hash(ROOT / "assets/app.js")}" defer></script>'
+    return f'<script src="{rel}assets/app.js?v={file_hash(ROOT / "assets/app.js")}" defer></script><script src="{rel}assets/databrew-analytics.js" defer></script>'
 
 
 # ---------------------------------------------------------------- 페이지 ----

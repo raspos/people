@@ -232,7 +232,8 @@ def descs(it):
 
 
 def script(rel):
-    return f'<script src="{rel}assets/app.js?v={file_hash(ROOT / "assets/app.js")}" defer></script><script src="{rel}assets/databrew-analytics.js" defer></script>'
+    sdk_version = hashlib.sha256((ROOT / "assets/databrew-analytics.js").read_bytes()).hexdigest()[:12]
+    return f'<script src="{rel}assets/app.js?v={file_hash(ROOT / "assets/app.js")}" defer></script><script src="{rel}assets/databrew-analytics.js?v={sdk_version}" defer></script>'
 
 
 # ---------------------------------------------------------------- 페이지 ----

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "name": "원태인",
+  "slug": "won-tae-in",
+  "published_at": "2026-12-07",
+  "category": "sports",
+  "subtitle": "195억원, 삼성에 남은 푸른 피의 에이스",
+  "article_title": "195억원, 삼성에 남은 푸른 피의 에이스",
+  "description": [
+    "여섯 살 때 짠 ‘미래의 삼성 라인업’에 자기 이름을 넣었던 소년이 있었습니다.",
+    "구자욱이 떠난 겨울, 원태인은 KBO 투수 역대 최고액에 삼성 잔류를 택했습니다.",
+    "어릴 때부터 삼성 선수가 꿈이었던 그는 다른 유니폼은 생각해 본 적이 없다고 말합니다."
+  ],
+  "keywords": [
+    "원태인",
+    "삼성 라이온즈",
+    "FA",
+    "KBO"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "푸른 피의 에이스",
+      "value": "195",
+      "unit": "억원",
+      "lines": [
+        "KBO 역대 투수 최고액 FA 계약",
+        "4년 최대 총액(2027~2030)"
+      ],
+      "source_ids": [
+        "w1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "연평균 몸값",
+      "value": "48.75",
+      "unit": "억원",
+      "lines": [
+        "계약 총액 기준 연평균 몸값",
+        "인센티브 포함 최대 총액 ÷ 4년"
+      ],
+      "source_ids": [
+        "w1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "첫 FA의 나이",
+      "value": "26",
+      "unit": "세",
+      "lines": [
+        "첫 FA 계약 당시 나이"
+      ],
+      "source_ids": [
+        "w2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "6살이 짠 꿈의 라인업",
+      "value": "21",
+      "unit": "년",
+      "lines": [
+        "2005년 꿈의 삼성 라인업에 넣었던",
+        "구자욱과 8년 한솥밥"
+      ],
+      "source_ids": [
+        "w3"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "꾸준함의 증거",
+      "value": "75",
+      "unit": "승",
+      "lines": [
+        "프로 8시즌 통산 승리"
+      ],
+      "source_ids": [
+        "w2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "다승왕 등극",
+      "value": "15",
+      "unit": "승",
+      "lines": [
+        "2024년 공동 다승왕"
+      ],
+      "source_ids": [
+        "w2"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/won-tae-in-20261207.jpg",
+    "cutout": "portraits/cutouts/won-tae-in-20261207.png",
+    "credit": "삼성 라이온즈 제공",
+    "source_url": "",
+    "usage_rights": "삼성 라이온즈 제공·사용 허락. 변경: 배경 제거",
+    "layout": {
+      "scale": 0.85,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "name": "뉴스1 — 삼성, 원태인과 4년 195억원 계약(계약금 100억·연봉 80억·인센티브 15억)",
+      "url": "https://www.news1.kr/sports/baseball/6377424",
+      "as_of": "2026-12-06"
+    },
+    {
+      "id": "w2",
+      "name": "KBO 공식 선수 기록(통산 213경기 75승 59패)",
+      "url": "https://www.koreabaseball.com/record/Player/PitcherDetail/Total.aspx?playerId=69446",
+      "as_of": "2026 시즌 종료"
+    },
+    {
+      "id": "w3",
+      "name": "일간스포츠 신년 인터뷰(2005년 방송 ‘미래의 삼성 라인업’)",
+      "url": "https://isplus.com/article/view/isp202501030002",
+      "as_of": "2025-01-03"
+    },
+    {
+      "id": "w4",
+      "name": "OSEN 원태인 인터뷰",
+      "url": "https://www.osen.co.kr/article/G1112919801",
+      "as_of": "2026-12-06"
+    }
+  ],
+  "source_line": "KBO, 삼성 라이온즈 발표(뉴스1), 일간스포츠·OSEN",
+  "featured": false,
+  "status": "published",
+  "image": "images/won-tae-in-20261207.png",
+  "seq": 7
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "name": "하워드 러트닉",
+  "slug": "howard-lutnick",
+  "published_at": "2026-12-07",
+  "category": "international",
+  "subtitle": "월가의 거물에서 트럼프의 관세 사령탑으로",
+  "article_title": "월가의 거물에서 트럼프의 관세 사령탑으로",
+  "description": [
+    "스물아홉 살에 월가 금융회사의 CEO가 된 하워드 러트닉은 9·11 테러로 동생과 직원 658명을 잃었습니다.",
+    "회사를 다시 일으킨 그는 트럼프의 큰손 후원자를 거쳐 관세 정책을 이끄는 상무장관이 됐습니다.",
+    "이번에는 엔비디아 칩 수출 논란으로 상원 증언대에 섭니다."
+  ],
+  "keywords": [
+    "하워드 러트닉",
+    "Howard Lutnick",
+    "상무장관",
+    "관세"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "최연소 사령탑",
+      "value": "29",
+      "unit": "세",
+      "lines": [
+        "캔터 피츠제럴드 CEO 취임 나이"
+      ],
+      "source_ids": [
+        "h1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "월가에서 내각으로",
+      "value": "42",
+      "unit": "년",
+      "lines": [
+        "금융회사 입사부터 상무장관 인준까지",
+        "1983년 입사, 2025년 2월 인준"
+      ],
+      "source_ids": [
+        "h1",
+        "h2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "9·11의 상처",
+      "value": "658",
+      "unit": "명",
+      "lines": [
+        "9·11 테러로 잃은 회사 직원"
+      ],
+      "source_ids": [
+        "h1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "트럼프를 위한 하룻밤",
+      "value": "1500",
+      "unit": "만 달러",
+      "lines": [
+        "2024년 8월 자신의 저택에서 연",
+        "트럼프 후원 행사 전체 모금액"
+      ],
+      "source_ids": [
+        "h3"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "살아남은 자",
+      "value": "2001",
+      "unit": "년",
+      "lines": [
+        "9·11 테러에서 살아남았지만",
+        "친동생을 잃음"
+      ],
+      "source_ids": [
+        "h1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "다시 증언대로",
+      "value": "12월 17일",
+      "unit": "",
+      "lines": [
+        "미 상원 은행위원회 증언 예정일"
+      ],
+      "source_ids": [
+        "h4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/howard-lutnick-20261207.jpg",
+    "cutout": "portraits/cutouts/howard-lutnick-20261207.png",
+    "credit": "Christophe Licoppe / European Commission Audiovisual Service (CC BY 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Visit_of_Howard_Lutnick,_US_Secretary_of_Commerce,_to_the_EC_(P-068421-00-06).jpg",
+    "usage_rights": "CC BY 4.0 — © European Union, 2025 (2025-11-24 촬영). 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.8,
+      "offset_x": 8,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "h1",
+      "name": "미국 상무부 공식 프로필",
+      "url": "https://www.commerce.gov/about/leadership/howard-lutnick",
+      "as_of": "2026-12-07"
+    },
+    {
+      "id": "h2",
+      "name": "미 상원 인준(2025-02-18, 51대 45)",
+      "url": "https://ballotpedia.org/Howard_Lutnick",
+      "as_of": "2025-02-18"
+    },
+    {
+      "id": "h3",
+      "name": "블룸버그 — 러트닉 저택 트럼프 후원 행사 1500만 달러",
+      "url": "https://www.bloomberg.com/news/articles/2024-08-09/with-lutnick-s-help-trump-raises-15-million-at-hamptons-event",
+      "as_of": "2024-08-09"
+    },
+    {
+      "id": "h4",
+      "name": "로이터(US News) — 12월 17일 상원 은행위원회 증언",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-02/lutnick-to-testify-before-senate-banking-committee-on-december-17",
+      "as_of": "2026-12-02"
+    }
+  ],
+  "source_line": "미 상무부, 미 상원, 블룸버그·로이터",
+  "featured": true,
+  "status": "published",
+  "image": "images/howard-lutnick-20261207.png",
+  "seq": 8
+}

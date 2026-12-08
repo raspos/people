@@ -107,8 +107,8 @@
     "source_url": "https://www.koreabadminton.org/Community/Gallery/Photo/list.asp",
     "usage_rights": "대한배드민턴협회 홈페이지 갤러리(2026 인도오픈) 사진 — 사용 허락 받음. 변경: 배경 제거",
     "layout": {
-      "scale": 0.7,
-      "offset_x": 0,
+      "scale": 0.82,
+      "offset_x": -4,
       "offset_y": 0
     }
   },
@@ -147,6 +147,6 @@
   "source_line": "BWF, SBS·스타뉴스·머니투데이",
   "featured": true,
   "status": "published",
-  "image": "images/an-se-young-20261208.png",
+  "image": "images/an-se-young-20261208-v2.png",
   "seq": 9
 }

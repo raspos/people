@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "name": "안세영",
+  "slug": "an-se-young",
+  "published_at": "2026-12-08",
+  "category": "sports",
+  "subtitle": "72번 싸워 71번 이긴 셔틀콕 여제",
+  "article_title": "72번 싸워 71번 이긴 셔틀콕 여제",
+  "description": [
+    "안세영이 배드민턴 역사상 처음으로 BWF 올해의 선수상을 4년 연속 받았습니다.",
+    "올 시즌 72경기에서 71번 이겼고, 유일한 패배는 3월 전영오픈 결승이었습니다.",
+    "이제 왕중왕전인 월드투어 파이널에서 시즌 12번째 우승에 도전합니다."
+  ],
+  "keywords": [
+    "안세영",
+    "배드민턴",
+    "BWF 올해의 선수",
+    "월드투어 파이널"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "사상 첫 4연패",
+      "value": "4",
+      "unit": "년",
+      "lines": [
+        "BWF 올해의 선수상",
+        "사상 최초 4년 연속 수상"
+      ],
+      "source_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "72전 71승",
+      "value": "98.6",
+      "unit": "%",
+      "lines": [
+        "2026시즌 승률",
+        "71승 1패(71÷72)"
+      ],
+      "source_ids": [
+        "a2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "올해의 우승",
+      "value": "11",
+      "unit": "회",
+      "lines": [
+        "올 시즌 개인전 우승 횟수"
+      ],
+      "source_ids": [
+        "a2",
+        "a3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "유일한 패배",
+      "value": "1",
+      "unit": "패",
+      "lines": [
+        "올 시즌 유일한 패배는",
+        "3월 전영오픈 결승"
+      ],
+      "source_ids": [
+        "a2",
+        "a4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "왕중왕전 도전",
+      "value": "12",
+      "unit": "승",
+      "lines": [
+        "월드투어 파이널에서 도전하는",
+        "시즌 최다 우승 기록"
+      ],
+      "source_ids": [
+        "a2",
+        "a3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "첫 태극마크",
+      "value": "15",
+      "unit": "세",
+      "lines": [
+        "성인 국가대표 최초 발탁 당시 나이"
+      ],
+      "source_ids": [
+        "a5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/an-se-young-20261208.jpg",
+    "cutout": "portraits/cutouts/an-se-young-20261208.png",
+    "credit": "Badminton Photo(Jnanesh Salian) / 대한배드민턴협회 제공",
+    "source_url": "https://www.koreabadminton.org/Community/Gallery/Photo/list.asp",
+    "usage_rights": "대한배드민턴협회 홈페이지 갤러리(2026 인도오픈) 사진 — 사용 허락 받음. 변경: 배경 제거",
+    "layout": {
+      "scale": 0.7,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "BWF — 2026 올해의 선수 시상(항저우, 2026-12-07)",
+      "url": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/12/07/france-make-splash-at-year-end-awards",
+      "as_of": "2026-12-07"
+    },
+    {
+      "id": "a2",
+      "name": "SBS — 안세영, BWF 올해의 선수 사상 첫 4년 연속 수상(시즌 71승 1패, 승률 98.6%)",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881835",
+      "as_of": "2026-12-07"
+    },
+    {
+      "id": "a3",
+      "name": "스타뉴스 — 시즌 11회 우승, 남녀 통틀어 첫 12회 우승 도전",
+      "url": "https://www.starnewskorea.com/en/sports/2026/12/08/2026120723243229594",
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "a4",
+      "name": "머니투데이 — 전영오픈 결승 왕즈이에 0-2 패배, 36연승 마감",
+      "url": "https://www.mt.co.kr/sports/2026/03/09/2026030901593344705",
+      "as_of": "2026-03-09"
+    },
+    {
+      "id": "a5",
+      "name": "위키백과 — 안세영(2017년 중학생으로 성인 국가대표 선발, 15세)",
+      "url": "https://en.wikipedia.org/wiki/An_Se-young",
+      "as_of": "2026-12-08"
+    }
+  ],
+  "source_line": "BWF, SBS·스타뉴스·머니투데이",
+  "featured": true,
+  "status": "published",
+  "image": "images/an-se-young-20261208.png",
+  "seq": 9
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "name": "일론 머스크",
+  "slug": "elon-musk",
+  "published_at": "2026-12-08",
+  "category": "international",
+  "subtitle": "3조4100억 달러, 세기의 합병은 없었다",
+  "article_title": "3조4100억 달러, 세기의 합병은 없었다",
+  "description": [
+    "테슬라와 스페이스X가 12월 7일 합병 협상을 끝냈다고 밝혔습니다.",
+    "성사됐다면 사상 최대 거래가 될 수 있었지만, 두 회사는 기업가치 등 조건에서 합의하지 못했습니다.",
+    "합병이 무산되면서 머스크는 두 회사를 지금처럼 따로 이끌게 됐습니다."
+  ],
+  "keywords": [
+    "일론 머스크",
+    "테슬라",
+    "스페이스X",
+    "합병"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "세기의 합병 무산",
+      "value": "3.41",
+      "unit": "조 달러",
+      "lines": [
+        "합병 무산 직전 테슬라·스페이스X",
+        "시가총액 합계"
+      ],
+      "source_ids": [
+        "m1",
+        "m2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "테슬라 지분",
+      "value": "19",
+      "unit": "%",
+      "lines": [
+        "머스크의 테슬라 지분율"
+      ],
+      "source_ids": [
+        "m1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "스페이스X 의결권",
+      "value": "86",
+      "unit": "%",
+      "lines": [
+        "머스크의 스페이스X 의결권 비중"
+      ],
+      "source_ids": [
+        "m3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "사흘 만의 독학",
+      "value": "3",
+      "unit": "일",
+      "lines": [
+        "6개월 분량 프로그래밍 교재를",
+        "독학했다고 밝힌 기간"
+      ],
+      "source_ids": [
+        "m5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "테슬라 CEO",
+      "value": "18",
+      "unit": "년",
+      "lines": [
+        "테슬라 CEO 재임 기간",
+        "2008년 10월 취임"
+      ],
+      "source_ids": [
+        "m4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "스페이스X 창업",
+      "value": "24",
+      "unit": "년",
+      "lines": [
+        "2002년 스페이스X 창업 이후",
+        "경과 기간"
+      ],
+      "source_ids": [
+        "m4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/elon-musk-20261208.jpg",
+    "cutout": "portraits/cutouts/elon-musk-20261208.png",
+    "credit": "백악관 공식 사진 (퍼블릭 도메인)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Elon_Musk_take_questions_from_the_press_in_the_Oval_Office.jpg",
+    "usage_rights": "미국 연방정부 저작물 — 퍼블릭 도메인(Wikimedia Commons 표기). 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.87,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "m1",
+      "name": "CNBC — SpaceX and Tesla terminate merger talks (SEC 공시, 머스크 테슬라 지분 19%)",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "as_of": "2026-12-07"
+    },
+    {
+      "id": "m2",
+      "name": "NBC News — Tesla and SpaceX end merger talks (시가총액 테슬라 1.6조·스페이스X 1.7조 달러)",
+      "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
+      "as_of": "2026-12-07"
+    },
+    {
+      "id": "m3",
+      "name": "SpaceX SEC 공시(증권신고서·투자설명서)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "as_of": "2026"
+    },
+    {
+      "id": "m4",
+      "name": "위키백과 — 일론 머스크(테슬라 CEO 2008년~, 스페이스X 2002년 창업)",
+      "url": "https://en.wikipedia.org/wiki/Elon_Musk",
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "m5",
+      "name": "애슐리 반스, 『일론 머스크: 미래의 설계자』(2015) — 본인 회고",
+      "url": "https://en.wikipedia.org/wiki/Elon_Musk:_Tesla,_SpaceX,_and_the_Quest_for_a_Fantastic_Future",
+      "as_of": "2015"
+    }
+  ],
+  "source_line": "SEC 공시, CNBC·NBC, 애슐리 반스 『일론 머스크』",
+  "featured": false,
+  "status": "published",
+  "image": "images/elon-musk-20261208.png",
+  "seq": 10
+}

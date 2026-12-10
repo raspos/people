@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "name": "배드 버니",
+  "slug": "bad-bunny",
+  "published_at": "2026-12-10",
+  "category": "culture",
+  "subtitle": "스페인어로 세계 음악시장을 석권하다",
+  "article_title": "스페인어로 세계 음악시장을 석권하다",
+  "description": [
+    "TIME이 12월 8일 배드 버니를 2026년 ‘올해의 아이콘’으로 선정했습니다.",
+    "스페인어로 노래하는 그는 올해 스포티파이에서 195억 회 넘게 재생되며 다섯 번째로 세계에서 가장 많이 들은 아티스트가 됐습니다.",
+    "2월 슈퍼볼 하프타임 무대에서는 한 커플이 실제로 결혼식을 올렸고, 배드 버니는 결혼증명서에 증인으로 서명했습니다."
+  ],
+  "keywords": [
+    "배드 버니",
+    "TIME 올해의 아이콘",
+    "스포티파이",
+    "그래미",
+    "슈퍼볼"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "올해의 재생",
+      "value": "195억",
+      "unit": "회↑",
+      "lines": [
+        "올해 스포티파이 글로벌 스트리밍",
+        "2026 Wrapped 집계(12월 2일 발표)"
+      ],
+      "source_ids": [
+        "b2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "투어 매출",
+      "value": "4억6750만",
+      "unit": "달러",
+      "lines": [
+        "글로벌 콘서트 투어 매출",
+        "(보도 기준)"
+      ],
+      "source_ids": [
+        "b7"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "스페인어 최초",
+      "value": "1",
+      "unit": "",
+      "lines": [
+        "그래미 올해의 앨범상을 받은",
+        "첫 스페인어 앨범"
+      ],
+      "source_ids": [
+        "b3",
+        "b4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "WWE 챔피언",
+      "value": "27",
+      "unit": "일",
+      "lines": [
+        "WWE 24/7 챔피언 타이틀",
+        "보유 기간(2021년)"
+      ],
+      "source_ids": [
+        "b6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "국경 넘은 노래",
+      "value": "약 40",
+      "unit": "%",
+      "lines": [
+        "스페인어가 주 언어가 아닌",
+        "나라에서 나온 스트리밍 비중"
+      ],
+      "source_ids": [
+        "b2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "하프타임 결혼식",
+      "value": "1",
+      "unit": "쌍",
+      "lines": [
+        "슈퍼볼 하프타임 무대에서",
+        "실제로 결혼식을 올린 커플"
+      ],
+      "source_ids": [
+        "b5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/bad-bunny-20261210.jpg",
+    "cutout": "portraits/cutouts/bad-bunny-20261210.png",
+    "credit": "블로그",
+    "source_url": "",
+    "usage_rights": "사용자 제공(블로그 게재 사진). 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.88,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "TIME — 2026 올해의 아이콘 배드 버니",
+      "url": "https://time.com/article/2026/12/08/icon-of-the-year-2026-bad-bunny/",
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "b2",
+      "name": "스포티파이 뉴스룸 — 2026 Wrapped(195억 회, 약 40%)",
+      "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/",
+      "as_of": "2026-12-02"
+    },
+    {
+      "id": "b3",
+      "name": "그래미 공식 수상 기록",
+      "url": "https://www.grammy.com/",
+      "as_of": "2026-02"
+    },
+    {
+      "id": "b4",
+      "name": "기네스 세계기록 — 그래미 올해의 앨범 첫 스페인어 앨범",
+      "url": "https://www.guinnessworldrecords.com/world-records/782166-first-spanish-language-album-to-win-a-grammy-award-for-album-of-the-year",
+      "as_of": "2026"
+    },
+    {
+      "id": "b5",
+      "name": "AP — 슈퍼볼 하프타임 실제 결혼식(배드 버니 증인 서명)",
+      "url": "https://apnews.com/article/2c3e605f21ffc2dd15d71a8322c167b6",
+      "as_of": "2026-02-08"
+    },
+    {
+      "id": "b6",
+      "name": "WWE 공식 24/7 챔피언십 기록(2021-02-15~03-15, 27일)",
+      "url": "https://www.wwe.com/classics/titlehistory/24-7-championship",
+      "as_of": "2021"
+    },
+    {
+      "id": "b7",
+      "name": "iHeart — 월드 투어 총매출 4억6750만 달러",
+      "url": "https://www.iheart.com/content/2026-12-09-bad-bunny-named-times-2026-icon-of-the-year/",
+      "as_of": "2026-12-09"
+    }
+  ],
+  "source_line": "TIME, 스포티파이, 그래미·기네스, AP·WWE",
+  "featured": false,
+  "status": "published",
+  "image": "images/bad-bunny-20261210.png",
+  "seq": 14
+}

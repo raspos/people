@@ -148,5 +148,11 @@
   "featured": false,
   "status": "published",
   "image": "images/kim-do-young-20261209.png",
-  "seq": 12
+  "seq": 12,
+  "links": [
+    {
+      "name": "databrew E-WAR — 기대 대비 성과(자체 모형) 보기",
+      "url": "https://ewar.databrew.co.kr/"
+    }
+  ]
 }

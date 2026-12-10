@@ -79,6 +79,7 @@ def from_record(rec: dict) -> dict:
         "keywords": rec.get("keywords") or [],
         "source": rec.get("source_line") or ", ".join(names),
         "photo_source": portrait.get("credit", ""),
+        "links": [x for x in rec.get("links") or [] if x.get("name") and str(x.get("url", "")).startswith("https://")],
         "featured": bool(rec.get("featured")), "seq": rec.get("seq", 0),
         "status": rec.get("status"),
     }
@@ -360,6 +361,8 @@ def build_person(site, items, idx):
     credits = f'<p class="source">자료: {esc(it["source"])}</p>'
     if it["photo_source"]:
         credits += f'<p class="source">사진: {esc(it["photo_source"])}</p>'
+    for ln in it.get("links") or []:
+        credits += f'<p class="source">관련: <a href="{esc(ln["url"])}">{esc(ln["name"])}</a></p>'
     img = f"{rel}{esc(it['image'])}"
     page = head(site, title=title, desc=desc, url=url, image=image_abs, img_size=it["_size"],
                 rel=rel, article=True, extra=extra)

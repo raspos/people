@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "name": "조희대",
+  "slug": "cho-hee-dae",
+  "published_at": "2026-12-09",
+  "category": "society",
+  "subtitle": "90.4% 찬성으로 임명, 3년 만에 탄핵소추안 발의",
+  "article_title": "90.4% 찬성으로 임명, 3년 만에 탄핵소추안 발의",
+  "description": [
+    "범여권 의원 180명이 12월 9일 조희대 대법원장 탄핵소추안을 발의했고, 같은 날 국회 본회의에 보고됐습니다.",
+    "대법원장 탄핵소추안은 1985년 유태흥 대법원장 이후 41년 만으로, 헌정사상 두 번째입니다.",
+    "12월 9일 현재 국회 표결은 이뤄지지 않았으며, 가결되면 헌법재판소가 파면 여부를 심판합니다."
+  ],
+  "keywords": [
+    "조희대",
+    "대법원장",
+    "탄핵소추안",
+    "국회"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "41년 만의 탄핵안",
+      "value": "41",
+      "unit": "년",
+      "lines": [
+        "1985년 유태흥 대법원장",
+        "탄핵소추안 이후"
+      ],
+      "source_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "임명동의 찬성률",
+      "value": "90.4",
+      "unit": "%",
+      "lines": [
+        "2023년 국회 임명동의안",
+        "출석 292명 중 264명 찬성"
+      ],
+      "source_ids": [
+        "c2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "현재 나이",
+      "value": "69",
+      "unit": "세",
+      "lines": [
+        "탄핵소추안이 발의된",
+        "12월 9일 기준 나이"
+      ],
+      "source_ids": [
+        "c1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "헌정사 두 번째",
+      "value": "2",
+      "unit": "번째",
+      "lines": [
+        "헌정사상 두 번째",
+        "대법원장 탄핵소추안"
+      ],
+      "source_ids": [
+        "c3",
+        "c4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "재판 경력",
+      "value": "33년 6",
+      "unit": "개월",
+      "lines": [
+        "대법원장 취임 전",
+        "재판업무 경력"
+      ],
+      "source_ids": [
+        "c1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "정년까지",
+      "value": "6",
+      "unit": "개월",
+      "lines": [
+        "법정 정년(70세)까지",
+        "남은 기간"
+      ],
+      "source_ids": [
+        "c1",
+        "c5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/cho-hee-dae-20261209.jpg",
+    "cutout": "portraits/cutouts/cho-hee-dae-20261209.png",
+    "credit": "사용자 제공",
+    "source_url": "",
+    "usage_rights": "사용자가 제공한 사진 — 이용 허락은 사용자 확인. 변경: 배경 제거(뒤에 선 인물 제거)",
+    "layout": {
+      "scale": 0.87,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "c1",
+      "name": "대법원 공식 약력(1957년 6월 6일생, 재판업무 약 33년 6개월)",
+      "url": "https://sc.scourt.go.kr/supreme/composition/chief/profile/index.html",
+      "as_of": "2026-12-09"
+    },
+    {
+      "id": "c2",
+      "name": "연합뉴스 — 조희대 대법원장 임명동의안 가결(292명 중 264명 찬성)",
+      "url": "https://www.yna.co.kr/view/AKR20231208086400001",
+      "as_of": "2023-12-08"
+    },
+    {
+      "id": "c3",
+      "name": "연합뉴스 — 조희대 대법원장 탄핵소추안 발의",
+      "url": "https://www.yna.co.kr/view/AKR20261209124900001",
+      "as_of": "2026-12-09"
+    },
+    {
+      "id": "c4",
+      "name": "뉴스1 — 탄핵소추안 본회의 보고, 10~12일 표결 전망",
+      "url": "https://www.news1.kr/politics/assembly/6381168",
+      "as_of": "2026-12-09"
+    },
+    {
+      "id": "c5",
+      "name": "법원조직법 제45조(대법원장 정년 70세)",
+      "url": "https://www.law.go.kr/법령/법원조직법",
+      "as_of": "2026-12-09"
+    }
+  ],
+  "source_line": "대법원, 연합뉴스·뉴스1, 법원조직법",
+  "featured": false,
+  "status": "published",
+  "image": "images/cho-hee-dae-20261209.png",
+  "seq": 13
+}

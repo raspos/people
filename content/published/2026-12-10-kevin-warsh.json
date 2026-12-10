@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "name": "케빈 워시",
+  "slug": "kevin-warsh",
+  "published_at": "2026-12-10",
+  "category": "international",
+  "subtitle": "15년 만에 돌아온 연준, 다시 긴축으로",
+  "article_title": "15년 만에 돌아온 연준, 다시 긴축으로",
+  "description": [
+    "케빈 워시 의장이 이끄는 연준이 12월 9일(미국 현지시간) 기준금리를 0.25%포인트 올렸습니다.",
+    "표결은 12대 0 만장일치였고, 기준금리 범위는 연 4.00~4.25%가 됐습니다.",
+    "워시는 자신은 점도표에 전망을 내지 않았다며, 새해에 점도표 방식이 바뀔 수 있다고 내비쳤습니다."
+  ],
+  "keywords": [
+    "케빈 워시",
+    "연준",
+    "FOMC",
+    "기준금리",
+    "점도표"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "만장일치 인상",
+      "value": "12대 0",
+      "unit": "",
+      "lines": [
+        "12월 9일(현지) FOMC",
+        "기준금리 인상 표결 결과"
+      ],
+      "source_ids": [
+        "k1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "기준금리 상단",
+      "value": "4.25",
+      "unit": "%",
+      "lines": [
+        "이번 인상으로 높아진",
+        "미국 기준금리 상단(4.00~4.25%)"
+      ],
+      "source_ids": [
+        "k1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "내년 말 전망",
+      "value": "4.6",
+      "unit": "%",
+      "lines": [
+        "연준 위원 전망치 중간값",
+        "2027년 말 정책금리"
+      ],
+      "source_ids": [
+        "k2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "에스티로더 가문",
+      "value": "3",
+      "unit": "세",
+      "lines": [
+        "에스티로더 창업 가문 3세",
+        "제인 로더의 남편"
+      ],
+      "source_ids": [
+        "k5",
+        "k6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "최연소 연준 이사",
+      "value": "35",
+      "unit": "세",
+      "lines": [
+        "2006년 역대 최연소",
+        "연준 이사 임명 당시 나이"
+      ],
+      "source_ids": [
+        "k4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "의장의 빈칸",
+      "value": "0",
+      "unit": "개",
+      "lines": [
+        "의장 취임 뒤 직접 제출한",
+        "점도표 전망 수"
+      ],
+      "source_ids": [
+        "k2",
+        "k3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kevin-warsh-20261210.jpg",
+    "cutout": "portraits/cutouts/kevin-warsh-20261210.png",
+    "credit": "The White House (퍼블릭 도메인)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Swearing-in_ceremony_for_Federal_Reserve_Chair_Kevin_Warsh_at_the_White_House,_Friday,_May_22,_2026_-_11.jpg",
+    "usage_rights": "미국 연방정부 저작물 — 퍼블릭 도메인(Wikimedia Commons 표기, 2026-05-22 취임식). 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.85,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "k1",
+      "name": "연준 FOMC 결정문(2026-12-09, 12대 0, 목표 범위 4~4.25%)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "as_of": "2026-12-09"
+    },
+    {
+      "id": "k2",
+      "name": "연준 12월 FOMC 경제전망·기자회견",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+      "as_of": "2026-12-09"
+    },
+    {
+      "id": "k3",
+      "name": "폭스비즈니스 — 워시 '점도표 제출 안 해'",
+      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+      "as_of": "2026-12-09"
+    },
+    {
+      "id": "k4",
+      "name": "연준 역사 기록 — Kevin M. Warsh(2006년 35세 최연소 이사)",
+      "url": "https://www.federalreservehistory.org/people/kevin-m-warsh",
+      "as_of": "2026-12-10"
+    },
+    {
+      "id": "k5",
+      "name": "에스티로더 컴퍼니즈 — 로더 가문",
+      "url": "https://www.elcompanies.com/en/who-we-are/our-heritage/the-lauder-family",
+      "as_of": "2026-12-10"
+    },
+    {
+      "id": "k6",
+      "name": "포브스 — 제인 로더 프로필(에스티로더 창업자 손녀)",
+      "url": "https://www.forbes.com/profile/jane-lauder/",
+      "as_of": "2026-12-10"
+    }
+  ],
+  "source_line": "미 연준, 연준 역사 기록, 폭스비즈니스·포브스",
+  "featured": true,
+  "status": "published",
+  "image": "images/kevin-warsh-20261210.png",
+  "seq": 11
+}

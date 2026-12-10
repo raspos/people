@@ -76,6 +76,7 @@ def from_record(rec: dict) -> dict:
         "title": rec.get("article_title"), "subtitle": rec.get("subtitle", ""),
         "category": CATEGORY_KO.get(rec.get("category"), rec.get("category")),
         "image": rec.get("image"), "descriptions": rec.get("description"),
+        "discover_image": rec.get("discover_image"),
         "keywords": rec.get("keywords") or [],
         "source": rec.get("source_line") or ", ".join(names),
         "photo_source": portrait.get("credit", ""),
@@ -129,6 +130,16 @@ def load() -> tuple[dict, list[dict]]:
             item["_size"] = size or (1080, 1080)
             if size and size[0] != size[1]:
                 errors.append(f"{tag}: 이미지가 1:1 이 아님 {size}")
+        if item.get("discover_image"):
+            candidate = ROOT / item["discover_image"]
+            if not candidate.resolve().is_relative_to((ROOT / "images").resolve()) or not candidate.is_file():
+                errors.append(f"{tag}: discover_image must be a local file under images/")
+            else:
+                ds = image_size(candidate)
+                if not ds or ds[0] < 1200 or ds[0] * ds[1] < 300000 or abs(ds[0] / ds[1] - 16 / 9) > 0.02:
+                    errors.append(f"{tag}: discover_image must be >=1200px and approximately 16:9")
+                else:
+                    item["_discover_size"] = ds
         item.setdefault("keywords", [])
         item.setdefault("photo_source", "")
         item["_order"] = n
@@ -173,7 +184,7 @@ def head(site, *, title, desc, url, image, img_size, rel, article=False, extra="
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="{'article' if article else 'website'}">
 <meta property="og:site_name" content="{esc(site['title'])} | {esc(site['brand'])}">
 <meta property="og:locale" content="ko_KR">
@@ -334,11 +345,14 @@ def build_person(site, items, idx):
     title = share_title(site, it)
     desc = " ".join(it["descriptions"])
     image_abs = f"{site['site_url']}/{it['image']}"
+    preview_abs = f"{site['site_url']}/{it['discover_image']}" if it.get("_discover_size") else image_abs
+    preview_size = it.get("_discover_size", it["_size"])
     alt = f"숫자로 보는 {it['name']} 인포그래픽"
     w, h = it["_size"]
     ld = {
         "@context": "https://schema.org", "@type": "Article",
-        "headline": title, "description": desc, "image": [image_abs],
+        "headline": title, "description": desc, "image": list(dict.fromkeys([preview_abs, image_abs])),
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "datePublished": it["date"], "url": url, "inLanguage": "ko",
         "about": {"@type": "Person", "name": it["name"]},
         "articleSection": it["category"], "keywords": it["keywords"],
@@ -364,7 +378,7 @@ def build_person(site, items, idx):
     for ln in it.get("links") or []:
         credits += f'<p class="source">관련: <a href="{esc(ln["url"])}">{esc(ln["name"])}</a></p>'
     img = f"{rel}{esc(it['image'])}"
-    page = head(site, title=title, desc=desc, url=url, image=image_abs, img_size=it["_size"],
+    page = head(site, title=title, desc=desc, url=url, image=preview_abs, img_size=preview_size,
                 rel=rel, article=True, extra=extra)
     page += f"""<body>
 <div class="wrap">

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "name": "김도영",
+  "slug": "kim-do-young",
+  "published_at": "2026-12-09",
+  "category": "sports",
+  "subtitle": "연봉 반토막에서 KBO 최초 야수 3관왕으로",
+  "article_title": "연봉 반토막에서 KBO 최초 야수 3관왕으로",
+  "description": [
+    "지난해 부상으로 30경기밖에 뛰지 못한 김도영은 올해 연봉이 절반으로 깎였습니다.",
+    "올 시즌에는 45홈런으로 첫 홈런왕에 올랐고, MVP와 수비상, 골든글러브를 모두 차지했습니다.",
+    "databrew E-WAR 기준으로는 시즌 전 기대보다 4.87승을 더 보탠 선수였습니다."
+  ],
+  "keywords": [
+    "김도영",
+    "KIA 타이거즈",
+    "골든글러브",
+    "MVP",
+    "E-WAR"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "올해 최고 득표",
+      "value": "97.0",
+      "unit": "%",
+      "lines": [
+        "2026 골든글러브 3루수",
+        "337표 중 327표, 올해 최고"
+      ],
+      "source_ids": [
+        "d1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "첫 홈런왕",
+      "value": "45",
+      "unit": "개",
+      "lines": [
+        "생애 첫 홈런왕을 차지한",
+        "올 시즌 홈런 수"
+      ],
+      "source_ids": [
+        "d2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "야수 최초",
+      "value": "3",
+      "unit": "관왕",
+      "lines": [
+        "MVP·수비상·골든글러브",
+        "한 시즌 석권한 첫 야수"
+      ],
+      "source_ids": [
+        "d1",
+        "d3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "기대를 넘은 승리",
+      "value": "+4.87",
+      "unit": "",
+      "lines": [
+        "databrew E-WAR 기준",
+        "기대 3.23 → 실제 8.10"
+      ],
+      "source_ids": [
+        "d6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "반토막 연봉",
+      "value": "-50",
+      "unit": "%",
+      "lines": [
+        "지난해 부상 여파로 깎인 올해 연봉",
+        "5억 → 2억5000만원"
+      ],
+      "source_ids": [
+        "d4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "돌아온 출전",
+      "value": "4.5",
+      "unit": "배",
+      "lines": [
+        "출전 경기 수",
+        "30경기 → 135경기"
+      ],
+      "source_ids": [
+        "d2"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-do-young-20261209.jpg",
+    "cutout": "portraits/cutouts/kim-do-young-20261209.png",
+    "credit": "사용자 제공(2026 KBO 시상식)",
+    "source_url": "",
+    "usage_rights": "사용자가 제공한 사진 — 이용 허락은 사용자 확인. 변경: 배경 제거",
+    "layout": {
+      "scale": 0.78,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "d1",
+      "name": "연합뉴스 — 김도영 골든글러브(득표율 97.0%)",
+      "url": "https://www.yna.co.kr/view/AKR20261208178800007",
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "d2",
+      "name": "KBO 공식 선수 기록(2026 135경기 45홈런, 2025 30경기)",
+      "url": "https://www.koreabaseball.com/record/Player/HitterDetail/Basic.aspx?playerId=52605",
+      "as_of": "2026 시즌 종료"
+    },
+    {
+      "id": "d3",
+      "name": "국민일보 — MVP 이어 골든글러브, 국내 선수·야수 최초 3관왕",
+      "url": "https://www.kukinews.com/article/view/kuk202612080221",
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "d4",
+      "name": "연합뉴스 — KIA 연봉 계약, 김도영 5억→2억5000만원",
+      "url": "https://www.yna.co.kr/view/AKR20260115134400007",
+      "as_of": "2026-01-15"
+    },
+    {
+      "id": "d6",
+      "name": "databrew E-WAR(자체 모형, 기대 대비 성과) — 2026 실제 8.10·기대 3.23·E-WAR +4.87",
+      "url": "https://ewar.databrew.co.kr/",
+      "as_of": "2026 시즌 종료"
+    }
+  ],
+  "source_line": "KBO, 연합뉴스·국민일보, databrew E-WAR",
+  "featured": false,
+  "status": "published",
+  "image": "images/kim-do-young-20261209.png",
+  "seq": 12
+}

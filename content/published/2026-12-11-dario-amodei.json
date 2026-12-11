@@ -106,7 +106,7 @@
     "cutout": "portraits/cutouts/dario-amodei-20261211.png",
     "credit": "Cabinet Secretariat(일본 내각관방) / Wikimedia Commons, CC BY 4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_and_Dario_Amodei_in_2025_(1).jpg",
-    "usage_rights": "CC BY 4.0 — 출처 표시 조건. 변경: 인물 부분 자르기·배경 제거",
+    "usage_rights": "CC BY 4.0 — 출처 표시 조건. 변경: 인물 부분 자르기·배경 제거, 옆 사람 팔에 가려진 왼쪽 소매 가장자리를 같은 소매 픽셀로 보정",
     "layout": {
       "scale": 0.88,
       "offset_x": 0,
@@ -148,6 +148,6 @@
   "source_line": "TIME, 앤트로픽·SEC, 뉴욕타임스",
   "featured": true,
   "status": "published",
-  "image": "images/dario-amodei-20261211-v2.png",
+  "image": "images/dario-amodei-20261211-v3.png",
   "seq": 16
 }

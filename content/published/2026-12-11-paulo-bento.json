@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "name": "파울루 벤투",
+  "slug": "paulo-bento",
+  "published_at": "2026-12-11",
+  "category": "sports",
+  "subtitle": "16강의 기억, 4년 만에 돌아온 벤버지",
+  "article_title": "16강의 기억, 4년 만에 돌아온 벤버지",
+  "description": [
+    "전북 현대가 12월 10일 파울루 벤투 전 한국 축구대표팀 감독을 제11대 사령탑으로 선임했습니다.",
+    "벤투 감독은 2018년 8월부터 4년 4개월간 대표팀을 이끌며 카타르 월드컵에서 12년 만의 원정 16강을 이뤘습니다.",
+    "계약 기간은 2028년까지 2년이며, 내년 1월 입국해 행정 절차를 마친 뒤 해외 전지훈련에서 팀을 지휘할 예정입니다."
+  ],
+  "keywords": [
+    "파울루 벤투",
+    "전북 현대",
+    "벤투호",
+    "카타르 월드컵",
+    "김영권"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "4년 만의 귀환",
+      "value": "4",
+      "unit": "년",
+      "lines": [
+        "카타르 월드컵 이후",
+        "한국 축구 복귀까지"
+      ],
+      "source_ids": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "역대 최장 재임",
+      "value": "4년 4",
+      "unit": "개월",
+      "lines": [
+        "한국 대표팀 감독 단일 임기",
+        "2018년 8월~2022년 12월"
+      ],
+      "source_ids": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "벤투호 35승",
+      "value": "35",
+      "unit": "승",
+      "lines": [
+        "한국 대표팀 57경기 지휘",
+        "35승 13무 9패"
+      ],
+      "source_ids": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "벤투의 페르소나",
+      "value": "44",
+      "unit": "경기",
+      "lines": [
+        "‘벤투의 페르소나’ 김영권의",
+        "벤투호 최다 출전 기록"
+      ],
+      "source_ids": [
+        "p2",
+        "p3"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "전북과 2년",
+      "value": "2",
+      "unit": "년",
+      "lines": [
+        "2028년까지 전북 현대 지휘",
+        "세부 조건·연봉은 비공개"
+      ],
+      "source_ids": [
+        "p1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "원정 16강",
+      "value": "12",
+      "unit": "년",
+      "lines": [
+        "카타르 월드컵에서 끝낸",
+        "원정 16강 진출 공백"
+      ],
+      "source_ids": [
+        "p2",
+        "p3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/paulo-bento-20261211.jpg",
+    "cutout": "portraits/cutouts/paulo-bento-20261211.png",
+    "credit": "Meghdad Madadi / Tasnim News Agency, CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Iran,_S._Korea_Closer_to_Securing_Spot_in_World_Cup_Tournament_after_Draw_2021-37.jpg",
+    "usage_rights": "CC BY 4.0 — 출처 표시 조건. 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.82,
+      "offset_x": 30,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "p1",
+      "name": "현대자동차그룹 — 전북현대 제11대 사령탑 파울루 벤투 선임(2028년까지 2년, 내년 1월 입국 예정)",
+      "url": "https://www.hyundaimotorgroup.co.kr/ko/news/jeonbuk-hyundai-paulo-bento-11th-head-coach",
+      "as_of": "2026-12-10"
+    },
+    {
+      "id": "p2",
+      "name": "인터풋볼 — 대한축구협회 벤투호 기록 결산(57전 35승 13무 9패, 김영권 44경기, 12년 만의 16강)",
+      "url": "https://v.daum.net/v/20221219164046708",
+      "as_of": "2022-12-19"
+    },
+    {
+      "id": "p3",
+      "name": "뉴시스 — 벤투호 결산(2018.8.22~2022.12.6, 단일 임기 최장 4년 4개월)",
+      "url": "https://www.newsis.com/view/NISX20221221_0002131034",
+      "as_of": "2022-12-21"
+    }
+  ],
+  "source_line": "전북 현대, 대한축구협회(인터풋볼·뉴시스)",
+  "featured": false,
+  "status": "published",
+  "image": "images/paulo-bento-20261211.png",
+  "seq": 15
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "name": "연준",
+  "slug": "yeonjun",
+  "published_at": "2026-12-12",
+  "category": "culture",
+  "subtitle": "K팝 무대에서 유엔 연단까지",
+  "article_title": "K팝 무대에서 유엔 연단까지",
+  "description": [
+    "투모로우바이투게더(TXT) 연준이 12월 11일(현지시간) 뉴욕 유엔본부에서 열린 유니세프 창립 80주년 행사에 멤버들과 함께 오프닝 연사로 나섰습니다.",
+    "TXT는 2023년 미국 빌보드 200 1위에 올랐고, 같은 해 K팝 그룹 최초로 롤라팔루자 헤드라이너 무대에 섰습니다.",
+    "연준은 데뷔 6년 8개월 만인 2025년 11월 첫 솔로 앨범 ‘NO LABELS: PART 01’을 냈습니다."
+  ],
+  "keywords": [
+    "연준",
+    "TXT",
+    "투모로우바이투게더",
+    "유니세프",
+    "유엔"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "유엔 연단에",
+      "value": "80",
+      "unit": "주년",
+      "lines": [
+        "12월 11일 유니세프 창립 기념행사",
+        "TXT로 오프닝 연설(뉴욕 유엔본부)"
+      ],
+      "source_ids": [
+        "y1",
+        "y2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "1999년생",
+      "value": "27",
+      "unit": "세",
+      "lines": [
+        "1999년 9월 13일생",
+        "(12월 12일 기준 만 나이)"
+      ],
+      "source_ids": [
+        "y3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "빌보드 200",
+      "value": "1",
+      "unit": "위",
+      "lines": [
+        "TXT가 2023년 기록한",
+        "미국 빌보드 200 최고 순위"
+      ],
+      "source_ids": [
+        "y4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "전설의 연습생",
+      "value": "1",
+      "unit": "위",
+      "lines": [
+        "‘빅히트 전설의 연습생’",
+        "월말평가 1위를 놓치지 않았다"
+      ],
+      "source_ids": [
+        "y7"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "첫 솔로 앨범",
+      "value": "6년 8",
+      "unit": "개월",
+      "lines": [
+        "데뷔부터 첫 솔로 앨범",
+        "‘NO LABELS: PART 01’까지"
+      ],
+      "source_ids": [
+        "y5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "MSG 연속 매진",
+      "value": "2",
+      "unit": "회",
+      "lines": [
+        "2024년 6월 뉴욕 매디슨스퀘어가든",
+        "연속 매진(K팝 그룹 최초)"
+      ],
+      "source_ids": [
+        "y6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/yeonjun-20261212.jpg",
+    "cutout": "portraits/cutouts/yeonjun-20261212.png",
+    "credit": "K-POPIT 케이팝잇 / Wikimedia Commons, CC BY 3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tomorrow_X_Together_at_a_Dior_event_in_2025_01.jpg",
+    "usage_rights": "CC BY 3.0 — 출처 표시 조건. 변경: 단체 사진에서 연준 부분 자르기·배경 제거(2025 디올 행사)",
+    "layout": {
+      "scale": 0.86,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "y1",
+      "name": "빌보드 — TXT 유엔 유니세프 80주년 행사 연설",
+      "url": "https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/",
+      "as_of": "2026-12-11"
+    },
+    {
+      "id": "y2",
+      "name": "스포츠경향 — TXT, 유니세프 80주년 유엔본부 행사 오프닝 연사",
+      "url": "https://sports.khan.co.kr/en/article/202612081009007",
+      "as_of": "2026-12-08"
+    },
+    {
+      "id": "y3",
+      "name": "빌보드 계열 프로필(연준 1999년 9월 13일생)",
+      "url": "https://money.yahoo.com/tomorrow-x-together-k-pop-010042094.html",
+      "as_of": "2026-12-12"
+    },
+    {
+      "id": "y4",
+      "name": "코리아타임스 — TXT ‘TEMPTATION’ 빌보드 200 첫 1위(2023-02-11자 차트)",
+      "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20230206/txt-secures-first-no-1-on-billboard-200-for-temptation",
+      "as_of": "2023-02-06"
+    },
+    {
+      "id": "y5",
+      "name": "머니투데이 — 연준 첫 솔로 앨범 ‘NO LABELS: PART 01’ 11월 7일 발매(데뷔 2019-03-04)",
+      "url": "https://www.mt.co.kr/entertainment/2025/11/10/2025111011417221277",
+      "as_of": "2025-11-10"
+    },
+    {
+      "id": "y6",
+      "name": "BroadwayWorld — TXT, K팝 그룹 최초 매디슨스퀘어가든 2회 매진(2024-06-01~02)",
+      "url": "https://broadwayworld.com/article/Concert-Review-TOMORROW-X-TOGETHER-Becomes-First-K-Pop-Group-to-Sell-Out-Two-Shows-at-Madison-Square-Garden-20240603",
+      "as_of": "2024-06-03"
+    },
+    {
+      "id": "y7",
+      "name": "스포츠경향 — 연준 ‘빅히트 전설의 연습생’, 월말평가 1위 놓치지 않아",
+      "url": "https://sports.khan.co.kr/article/202607171513003",
+      "as_of": "2026-07-17"
+    },
+    {
+      "id": "y8",
+      "name": "코리아타임스 — TXT 롤라팔루자 헤드라이너(K팝 그룹 최초)",
+      "url": "https://www.koreatimes.co.kr/entertainment/20230802/txt-to-headline-lollapalooza-2023",
+      "as_of": "2023-08-02"
+    }
+  ],
+  "source_line": "유니세프·빌보드, 머니투데이·스포츠경향, BroadwayWorld",
+  "featured": false,
+  "status": "published",
+  "image": "images/yeonjun-20261212.png",
+  "seq": 17
+}

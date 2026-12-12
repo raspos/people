@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "name": "왕즈이",
+  "slug": "wang-zhiyi",
+  "published_at": "2026-12-12",
+  "category": "sports",
+  "subtitle": "안세영의 57연승을 멈춰 세운 라이벌",
+  "article_title": "안세영의 57연승을 멈춰 세운 라이벌",
+  "description": [
+    "중국의 왕즈이가 12월 11일 항저우에서 열린 BWF 월드투어 파이널스 조별리그에서 안세영을 2-0으로 꺾었습니다.",
+    "이 패배로 안세영의 연승 기록은 57에서 멈췄고, 안세영은 승자승에서 밀려 4강에 오르지 못했습니다.",
+    "올해 안세영이 당한 2패는 모두 왕즈이에게 진 것으로, 첫 패배는 3월 전영오픈 결승이었습니다."
+  ],
+  "keywords": [
+    "왕즈이",
+    "王祉怡",
+    "안세영",
+    "BWF 월드투어 파이널스",
+    "배드민턴"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "올해 안세영의 2패",
+      "value": "2",
+      "unit": "패",
+      "lines": [
+        "올해 안세영이 당한 두 번의 패배",
+        "모두 왕즈이에게 졌다"
+      ],
+      "source_ids": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "멈춰 세운 연승",
+      "value": "57",
+      "unit": "연승",
+      "lines": [
+        "12월 11일 파이널스에서 끊은",
+        "안세영의 연승 기록"
+      ],
+      "source_ids": [
+        "w1",
+        "w3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "세계랭킹",
+      "value": "3",
+      "unit": "위",
+      "lines": [
+        "BWF 여자 단식 세계랭킹",
+        "(12월 11일 보도 기준)"
+      ],
+      "source_ids": [
+        "w1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "배드민턴과의 인연",
+      "value": "10",
+      "unit": "살",
+      "lines": [
+        "2010년 고향 징저우에서",
+        "배드민턴과 인연을 맺은 나이"
+      ],
+      "source_ids": [
+        "w5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "끊어낸 10연패",
+      "value": "10",
+      "unit": "연패",
+      "lines": [
+        "올해 3월 전영오픈 결승에서 끊은",
+        "안세영 상대 연패 기록"
+      ],
+      "source_ids": [
+        "w4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "첫 게임 점수",
+      "value": "21-11",
+      "unit": "",
+      "lines": [
+        "파이널스 안세영전 1게임",
+        "최종 2-0(21-11, 21-15)"
+      ],
+      "source_ids": [
+        "w1",
+        "w3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/wang-zhiyi-20261212.jpg",
+    "cutout": "portraits/cutouts/wang-zhiyi-20261212.png",
+    "credit": "Sandro Halank / Wikimedia Commons, CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2018-10-12_Badminton_Girls_Singles_Final_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93081.jpg",
+    "usage_rights": "CC BY-SA 4.0 — 출처 표시·동일조건 변경허락. 변경: 인물 부분 자르기·배경 제거(2018 유스올림픽 결승)",
+    "layout": {
+      "scale": 0.86,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "name": "톱스타뉴스 — 안세영, 왕즈이에 0-2(11-21, 15-21) 패배·세계랭킹 3위 왕즈이",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16298995",
+      "as_of": "2026-12-11"
+    },
+    {
+      "id": "w2",
+      "name": "뉴스1 — 안세영 57연승 마감, 승자승에서 밀려 조 3위",
+      "url": "https://www.news1.kr/sports/general-sport/6384239",
+      "as_of": "2026-12-11"
+    },
+    {
+      "id": "w3",
+      "name": "BWF — An Se Young's Epic Quest Ends(21-11, 21-15, 연승 57에서 멈춤)",
+      "url": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/12/11/ans-epic-quest-ends",
+      "as_of": "2026-12-11"
+    },
+    {
+      "id": "w4",
+      "name": "신화통신 — 왕즈이, 전영오픈 결승서 안세영 상대 10연패 끊어",
+      "url": "https://english.news.cn/20260309/6fba5c04490840aa8267ff2828d06eb8/c.html",
+      "as_of": "2026-03-08"
+    },
+    {
+      "id": "w5",
+      "name": "网易 — 징저우 출신 왕즈이, 2010년 배드민턴과 인연(2000년 4월 29일생)",
+      "url": "https://www.163.com/dy/article/JJH9O3JV051495RL.html",
+      "as_of": "2024-12-16"
+    }
+  ],
+  "source_line": "BWF, 톱스타뉴스·뉴스1, 신화통신, 网易",
+  "featured": true,
+  "status": "published",
+  "image": "images/wang-zhiyi-20261212.png",
+  "seq": 18
+}

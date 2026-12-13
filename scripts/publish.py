@@ -83,6 +83,13 @@ def verify_live(site_url: str, data: dict) -> list[str]:
         print(f"  허브 대표 콘텐츠(items[0]): {first['name']} — {first['title']}")
     except Exception as e:
         problems.append(f"api/people.json 확인 실패 ({e})")
+    if data.get("discover_image"):
+        try:
+            st, body = fetch(f"{site_url}/{data['discover_image']}")
+            if st != 200 or body != (ROOT / data["discover_image"]).read_bytes():
+                problems.append("승인된 가로 사진과 실제 응답이 일치하지 않습니다")
+        except Exception:
+            problems.append("가로 사진 HTTP 확인 실패")
     return problems
 
 
@@ -178,6 +185,8 @@ def main(argv=None):
         print("  발행 파일은 만들어 두었습니다(images/, content/published/). 사용자 확인 뒤 push 하세요.")
         return 5
     git("add", str(img_path.relative_to(ROOT)), str(rec_path.relative_to(ROOT)))
+    if rec.get("discover_image"):
+        git("add", "--", rec["discover_image"])
     git("commit", "-m", f"발행: {data['name']} — {data['article_title']} ({data['published_at']})")
     git("push", "origin", "main")
     sha = git("rev-parse", "HEAD")

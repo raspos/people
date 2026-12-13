@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import editorial
 from peoplelib import IMAGES, POSITIONS, PUBLISHED, ROOT, SCHEMA, image_name, key_of, read_json  # noqa: E402
 
 POLITE_RE = re.compile(r"(니다|세요|까요|어요|아요|이에요|예요|요)[.?!…]*[\"'’”)]*$")
@@ -42,6 +43,8 @@ def check(data: dict, *, for_publish: bool = False, allow_existing: bool = False
         dt.date.fromisoformat(data["published_at"])
     except ValueError:
         errors.append(f"published_at 이 실제 날짜가 아님: {data['published_at']}")
+
+    errors.extend(editorial.review_errors(data, ROOT))
 
     # 3) 숫자 위치: 여섯 자리 모두 한 번씩, TMI 는 오른쪽 위 하나뿐
     pos = [m["position"] for m in data["metrics"]]

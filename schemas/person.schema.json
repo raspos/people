@@ -59,6 +59,23 @@
       }
     },
     "source_line": { "type": "string", "description": "인포그래픽 아래 '자료:' 줄을 직접 지정할 때. 없으면 sources 이름을 쉼표로 잇는다." },
+    "modified_at": { "type": "string", "format": "date" },
+    "ai_usage": { "type": "string", "minLength": 1 },
+    "verification": { "type": "string", "minLength": 1 },
+    "discover_image": { "type": "string", "description": "검토한 별도 16:9 사진. 기본 1600×900, 최소 가로 1200px" },
+    "discover_review": {
+      "type": "object",
+      "required": ["source_url", "credit", "rights", "rights_evidence", "sha256", "relevant", "minimal_text", "approved", "alt"],
+      "properties": {
+        "source_url": {"type": "string", "format": "uri"},
+        "credit": {"type": "string", "minLength": 1},
+        "rights": {"enum": ["owned", "permission", "licensed", "public-domain"]},
+        "rights_evidence": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "alt": {"type": "string", "minLength": 1},
+        "relevant": {"const": true}, "minimal_text": {"const": true}, "approved": {"const": true}
+      }
+    },
     "featured": { "type": "boolean" },
     "status": { "enum": ["draft", "approved", "published"] }
   },

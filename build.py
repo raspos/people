@@ -21,6 +21,8 @@ import struct
 import sys
 from pathlib import Path
 
+from scripts import editorial
+
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 WEEKDAYS = "월화수목금토일"
@@ -76,6 +78,11 @@ def from_record(rec: dict) -> dict:
         "title": rec.get("article_title"), "subtitle": rec.get("subtitle", ""),
         "category": CATEGORY_KO.get(rec.get("category"), rec.get("category")),
         "image": rec.get("image"), "descriptions": rec.get("description"),
+        "discover_image": rec.get("discover_image"),
+        "discover_review": rec.get("discover_review"),
+        "sources": rec.get("sources") or [],
+        "modified": editorial.modified(rec),
+        "ai_usage": rec.get("ai_usage"), "verification": rec.get("verification"),
         "keywords": rec.get("keywords") or [],
         "source": rec.get("source_line") or ", ".join(names),
         "photo_source": portrait.get("credit", ""),
@@ -89,8 +96,14 @@ def load() -> tuple[dict, list[dict]]:
     site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
     site["site_url"] = site["site_url"].rstrip("/")
     files = sorted(content_dir().glob("*.json"))
-    raw = [from_record(json.loads(f.read_text(encoding="utf-8"))) for f in files]
-    errors, warnings, seen = [], [], set()
+    raw, errors, warnings, seen = [], [], [], set()
+    for f in files:
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        problems = editorial.review_errors(rec, ROOT)
+        if problems:
+            errors.extend(f"{f.name} · {msg}" for msg in problems)
+            rec.pop("discover_image", None)
+        raw.append(from_record(rec))
     for n, item in enumerate(raw):
         tag = f"[{files[n].name}] {item.get('name', '?')}"
         if item.get("status") != "published":
@@ -129,6 +142,16 @@ def load() -> tuple[dict, list[dict]]:
             item["_size"] = size or (1080, 1080)
             if size and size[0] != size[1]:
                 errors.append(f"{tag}: 이미지가 1:1 이 아님 {size}")
+        if item.get("discover_image"):
+            candidate = ROOT / item["discover_image"]
+            if not candidate.resolve().is_relative_to((ROOT / "images").resolve()) or not candidate.is_file():
+                errors.append(f"{tag}: discover_image must be a local file under images/")
+            else:
+                ds = image_size(candidate)
+                if not editorial.valid_size(ds):
+                    errors.append(f"{tag}: discover_image must be >=1200px and approximately 16:9")
+                else:
+                    item["_discover_size"] = ds
         item.setdefault("keywords", [])
         item.setdefault("photo_source", "")
         item["_order"] = n
@@ -173,7 +196,7 @@ def head(site, *, title, desc, url, image, img_size, rel, article=False, extra="
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="{'article' if article else 'website'}">
 <meta property="og:site_name" content="{esc(site['title'])} | {esc(site['brand'])}">
 <meta property="og:locale" content="ko_KR">
@@ -204,7 +227,7 @@ def masthead(site, rel, issue_date, tag="h1"):
     inner = f'<a href="{rel}">{esc(site["title"])}</a>' if rel else esc(site["title"])
     return f"""<header class="masthead">
   {issue}
-  <a class="logo" href="{esc(site['hub_url'])}" aria-label="DataBrew 메인으로"><span class="l1">data</span><span class="l2">BREW</span></a>
+  <a class="logo" href="{esc(site['hub_url'])}" aria-label="databrew 메인으로"><span class="l1">data</span><span class="l2">brew</span></a>
   <{tag} class="title">{inner}</{tag}>
   <p class="tagline">{esc(site['subtitle'])}</p>
 </header>"""
@@ -213,6 +236,7 @@ def masthead(site, rel, issue_date, tag="h1"):
 def footer(site):
     return f"""<footer>
   <span>{esc(site['title'])} — {esc(site['subtitle'])}</span>
+  {editorial.policies(site)}
   <span>© {dt.date.today().year} <a href="{esc(site['hub_url'])}">{esc(site['brand'])}</a></span>
 </footer>"""
 
@@ -284,17 +308,19 @@ def build_index(site, items):
         opts.append("</optgroup>")
 
     names = ", ".join(i["name"] for i in items[:6])
-    desc = f"{site['subtitle']}. DataBrew 인물 인포그래픽 연재" + (f" — {names}" if names else "")
+    desc = f"{site['subtitle']}. databrew 인물 인포그래픽 연재" + (f" — {names}" if names else "")
     # 공유 미리보기는 전용 1200×630 이미지(templates/og.html → assets/og.png)
     og = f"{site['site_url']}/assets/og.png?v={file_hash(ROOT / 'assets/og.png')}"
     ld = {
         "@context": "https://schema.org", "@type": "CollectionPage",
         "name": site["title"], "description": desc, "url": site["site_url"] + "/",
+        "author": {"@type": "Organization", "name": site["brand"], "url": site["hub_url"].rstrip("/") + "/author/"},
         "publisher": {"@type": "Organization", "name": site["brand"], "url": site["hub_url"]},
         "hasPart": [{"@type": "Article", "headline": share_title(site, i),
                      "url": abs_url(site, i), "datePublished": i["date"]} for i in items[:50]],
     }
-    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    ld_text = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
+    extra = f'<script type="application/ld+json">{ld_text}</script>\n'
     page = head(site, title=f"{site['title']} | {site['subtitle']}", desc=desc, url=site["site_url"] + "/",
                 image=og, img_size=(1200, 630), rel="", extra=extra)
     more_hidden = "" if len(items) > PAGE_SIZE else " hidden"
@@ -334,20 +360,35 @@ def build_person(site, items, idx):
     title = share_title(site, it)
     desc = " ".join(it["descriptions"])
     image_abs = f"{site['site_url']}/{it['image']}"
+    preview_abs = f"{site['site_url']}/{it['discover_image']}" if it.get("_discover_size") else image_abs
+    preview_size = it.get("_discover_size", it["_size"])
     alt = f"숫자로 보는 {it['name']} 인포그래픽"
     w, h = it["_size"]
     ld = {
         "@context": "https://schema.org", "@type": "Article",
-        "headline": title, "description": desc, "image": [image_abs],
+        "headline": title, "description": desc, "image": list(dict.fromkeys([preview_abs, image_abs])),
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "datePublished": it["date"], "url": url, "inLanguage": "ko",
         "about": {"@type": "Person", "name": it["name"]},
         "articleSection": it["category"], "keywords": it["keywords"],
+        "author": {"@type": "Organization", "name": site["brand"], "url": site["hub_url"].rstrip("/") + "/author/"},
         "publisher": {"@type": "Organization", "name": site["brand"], "url": site["hub_url"]},
         "isPartOf": {"@type": "CollectionPage", "name": site["title"], "url": site["site_url"] + "/"},
     }
-    extra = (f'<meta property="article:published_time" content="{it["date"]}">\n'
+    revised = ""
+    if it["modified"]:
+        ld["dateModified"] = it["modified"]
+        revised = f'<meta property="article:modified_time" content="{it["modified"]}">\n'
+    citations = [s["url"] for s in it["sources"] if editorial.web_link(s.get("url"))]
+    if citations:
+        ld["citation"] = citations
+    image_alt = it["discover_review"]["alt"] if it.get("_discover_size") else alt
+    ld_text = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
+    extra = (revised + f'<meta name="author" content="{esc(site["brand"])}">\n'
+             f'<meta property="og:image:alt" content="{esc(image_alt)}">\n'
+             f'<meta property="article:published_time" content="{it["date"]}">\n'
              f'<meta property="article:section" content="{esc(it["category"])}">\n'
-             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+             f'<script type="application/ld+json">{ld_text}</script>\n')
     newer = items[idx - 1] if idx > 0 else None
     older = items[idx + 1] if idx + 1 < len(items) else None
     pager = '<nav class="pager" aria-label="다른 인물">'
@@ -364,7 +405,7 @@ def build_person(site, items, idx):
     for ln in it.get("links") or []:
         credits += f'<p class="source">관련: <a href="{esc(ln["url"])}">{esc(ln["name"])}</a></p>'
     img = f"{rel}{esc(it['image'])}"
-    page = head(site, title=title, desc=desc, url=url, image=image_abs, img_size=it["_size"],
+    page = head(site, title=title, desc=desc, url=url, image=preview_abs, img_size=preview_size,
                 rel=rel, article=True, extra=extra)
     page += f"""<body>
 <div class="wrap">
@@ -380,6 +421,7 @@ def build_person(site, items, idx):
     <p class="sub">{esc(it['title'])}</p>
     <p class="desc">{descs(it)}</p>
     {credits}
+    {editorial.details(site, it)}
     {share(site, it, save_href=img)}
     {pager}
   </div>
@@ -402,7 +444,7 @@ def build_404(site):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
 <link rel="stylesheet" href="{base}assets/style.css"></head>
 <body><div class="wrap">
-<header class="masthead"><a class="logo" href="{esc(site['hub_url'])}"><span class="l1">data</span><span class="l2">BREW</span></a>
+<header class="masthead"><a class="logo" href="{esc(site['hub_url'])}"><span class="l1">data</span><span class="l2">brew</span></a>
 <p class="title"><a href="{base}">{esc(site['title'])}</a></p>
 <p class="tagline">{esc(site['subtitle'])}</p></header>
 <p class="empty on">찾는 페이지가 없습니다. <a href="{base}">전체 목록 보기</a></p>
@@ -415,7 +457,7 @@ def build_sitemap(site, items):
     rows = [f"  <url><loc>{esc(site['site_url'])}/</loc><lastmod>{latest}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     for it in items:
         rows.append(
-            f"  <url><loc>{esc(abs_url(site, it))}</loc><lastmod>{it['date']}</lastmod>"
+            f"  <url><loc>{esc(abs_url(site, it))}</loc><lastmod>{it["modified"] or it["date"]}</lastmod>"
             f"<image:image><image:loc>{esc(site['site_url'])}/{esc(it['image'])}</image:loc>"
             f"<image:title>{esc(share_title(site, it))}</image:title></image:image></url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -458,7 +500,7 @@ def build_rss(site, items):
 
 
 def build_api(site, items):
-    """DataBrew 메인 페이지 연동용: 최신순, 절대 주소."""
+    """databrew 메인 페이지 연동용: 최신순, 절대 주소."""
     return json.dumps({
         "title": site["title"], "subtitle": site["subtitle"], "url": site["site_url"] + "/",
         "updated": items[0]["date"] if items else None,
@@ -469,6 +511,8 @@ def build_api(site, items):
             "category": i["category"], "descriptions": i["descriptions"], "keywords": i["keywords"],
             "featured": i["featured"],
             "source": i["source"], "photo_source": i["photo_source"],
+            "modified_at": i["modified"],
+            "discover_image": f"{site['site_url']}/{i['discover_image']}" if i.get("_discover_size") else None,
             "url": abs_url(site, i), "image": f"{site['site_url']}/{i['image']}",
         } for i in items],
     }, ensure_ascii=False, indent=2)

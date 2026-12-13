@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "name": "김창섭",
+  "slug": "kim-chang-seop",
+  "published_at": "2026-12-13",
+  "category": "economy",
+  "subtitle": "조롱에서 환호로…‘신창섭’이 된 게임 개발자",
+  "article_title": "조롱에서 환호로…‘신창섭’이 된 게임 개발자",
+  "description": [
+    "운영 정책을 꼬집던 AI 풍자곡 속 ‘신창섭’은 이제 쇼케이스 객석의 응원 구호가 됐습니다.",
+    "김창섭 넥슨 메이플본부장이 12월 12일 겨울 쇼케이스 ‘SELECTION’에서 최고 레벨 350 확장 계획을 발표했습니다.",
+    "기획자로 입사한 지 12년, 그는 이제 메이플스토리 IP 사업 전체를 이끕니다."
+  ],
+  "keywords": [
+    "김창섭",
+    "신창섭",
+    "메이플스토리",
+    "넥슨",
+    "SELECTION 쇼케이스"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "입사부터 본부장까지",
+      "value": "12",
+      "unit": "년",
+      "lines": [
+        "2014년 넥슨 입사,",
+        "2026년 12월 메이플본부장 승진"
+      ],
+      "source_ids": [
+        "k1",
+        "k2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "총괄 디렉터",
+      "value": "8",
+      "unit": "대",
+      "lines": [
+        "2023년부터 맡은",
+        "메이플스토리 8대 총괄 디렉터"
+      ],
+      "source_ids": [
+        "k3",
+        "k2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "프랜차이즈 매출 증가율",
+      "value": "72",
+      "unit": "%",
+      "lines": [
+        "2026년 3분기 메이플스토리 프랜차이즈",
+        "매출, 전년 동기 대비(넥슨 실적)"
+      ],
+      "source_ids": [
+        "k4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "‘신창섭’ 밈 확산",
+      "value": "2024",
+      "unit": "년 7월",
+      "lines": [
+        "AI 풍자곡 ‘다 해줬잖아’·",
+        "‘바로 리부트 정상화’가 올라온 달"
+      ],
+      "source_ids": [
+        "k7",
+        "k8"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "최고 레벨 확장",
+      "value": "350",
+      "unit": "레벨",
+      "lines": [
+        "12월 12일 겨울 쇼케이스에서 발표한",
+        "캐릭터 최고 레벨(기존 300)"
+      ],
+      "source_ids": [
+        "k5",
+        "k6"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "현장 티켓 매진",
+      "value": "1",
+      "unit": "분",
+      "lines": [
+        "겨울 쇼케이스 ‘SELECTION’",
+        "현장 관람 티켓이 매진되기까지"
+      ],
+      "source_ids": [
+        "k9"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-chang-seop-20261213.jpg",
+    "cutout": "portraits/cutouts/kim-chang-seop-20261213.png",
+    "credit": "사진=넥슨",
+    "source_url": "https://theviewers.co.kr/View.aspx?No=4355554",
+    "usage_rights": "넥슨 보도사진(2026-12-12 메이플스토리 겨울 쇼케이스 'SELECTION', 언론 배포·뷰어스 게재 '사진=넥슨'). 별도 이용 허락 미확보 — 사용자 승인(2026-12-13)으로 출처 표기 후 사용, 권리자 요청 시 즉시 삭제. 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.76,
+      "offset_x": -15,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "k1",
+      "name": "위키트리 — 김창섭, 넥슨 메이플본부장 올랐다(12월 1일 승진, 2014년 기획 업무 시작, 3분기 72%)",
+      "url": "https://www.wikitree.co.kr/articles/1179772",
+      "as_of": "2026-12-02"
+    },
+    {
+      "id": "k2",
+      "name": "한국국제문화교류진흥원(KOFICE) — 2026 발표자 소개(2014년 넥슨 입사)",
+      "url": "https://kofice.or.kr/pic-hub/archive-forum-presentations/?lang=ko&year=2026",
+      "as_of": "2026"
+    },
+    {
+      "id": "k3",
+      "name": "연세춘추 — ‘메이플스토리’ 8대 총괄 디렉터 김창섭 동문",
+      "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=32555",
+      "as_of": "2025-09-28"
+    },
+    {
+      "id": "k4",
+      "name": "넥슨 2026년 3분기 실적 발표(MapleStory franchise +72% YoY)",
+      "url": "https://pdf.irpocket.com/C3659/xoA3/DnNg/FEEm/XfmV.pdf",
+      "as_of": "2026-11-10"
+    },
+    {
+      "id": "k5",
+      "name": "메이플스토리 테스트월드 업데이트 안내(최고 레벨 300→350, SELECTION 쇼케이스 안내)",
+      "url": "https://maplestory.nexon.com/testworld/news/update/210",
+      "as_of": "2026-12-12"
+    },
+    {
+      "id": "k6",
+      "name": "메이플스토리 공식 유튜브 — 2026 MapleStory WINTER SHOWCASE - SELECTION",
+      "url": "https://www.youtube.com/watch?v=c007WfNpeUw",
+      "as_of": "2026-12-12"
+    },
+    {
+      "id": "k7",
+      "name": "유튜브 — [메이플] 신창섭 - 다 해줬잖아 MV(2024-07-16 게시)",
+      "url": "https://www.youtube.com/watch?v=DYbt8rmJT40",
+      "as_of": "2024-07-16"
+    },
+    {
+      "id": "k8",
+      "name": "유튜브 — God Chang-seop(신창섭) '바로 리부트 정상화' MV(2024-07-25 게시)",
+      "url": "https://www.youtube.com/watch?v=cYRkZmBuDqI",
+      "as_of": "2024-07-25"
+    },
+    {
+      "id": "k9",
+      "name": "Inven Global — MapleStory SELECTION Showcase Tickets Sell Out in One Minute",
+      "url": "https://www.invenglobal.com/articles/29435/maplestory-selection-showcase-tickets-sell-out-in-one-minute",
+      "as_of": "2026-12-02"
+    }
+  ],
+  "source_line": "넥슨, 메이플스토리, KOFICE, 연세춘추, 위키트리, Inven Global",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-chang-seop-20261213.png",
+  "seq": 20
+}

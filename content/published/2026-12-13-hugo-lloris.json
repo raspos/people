@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "name": "위고 요리스",
+  "slug": "hugo-lloris",
+  "published_at": "2026-12-13",
+  "category": "sports",
+  "subtitle": "손흥민과 두 번 만난 주장, 21년의 선수 생활을 마치다",
+  "article_title": "손흥민과 두 번 만난 주장, 21년의 선수 생활을 마치다",
+  "description": [
+    "월드컵 우승 주장도 어린 시절 방에는 테니스 선수 피트 샘프러스의 포스터를 붙여 두었습니다.",
+    "LAFC 골키퍼 위고 요리스가 12월 11일 현역 은퇴를 발표했습니다.",
+    "토트넘에서 8년을 함께한 손흥민과 LA에서 다시 같은 유니폼을 입었던 그가 21년 만에 장갑을 벗습니다."
+  ],
+  "keywords": [
+    "위고 요리스",
+    "Hugo Lloris",
+    "LAFC",
+    "토트넘",
+    "손흥민",
+    "프랑스 대표팀"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "프로 선수 생활",
+      "value": "21",
+      "unit": "년",
+      "lines": [
+        "2005년 니스에서 프로 데뷔,",
+        "2026년 12월 현역 은퇴 발표"
+      ],
+      "source_ids": [
+        "h1",
+        "h7",
+        "h2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "A매치 최다 출전",
+      "value": "145",
+      "unit": "경기",
+      "lines": [
+        "프랑스 대표팀 역대 최다 출전",
+        "(2008~2022년)"
+      ],
+      "source_ids": [
+        "h3",
+        "h4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "대표팀 주장",
+      "value": "121",
+      "unit": "경기",
+      "lines": [
+        "주장 완장을 차고 뛴 경기",
+        "프랑스 대표팀 역대 최다"
+      ],
+      "source_ids": [
+        "h4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "테니스 대신 축구",
+      "value": "10",
+      "unit": "살",
+      "lines": [
+        "테니스 대신 축구를 택한 나이",
+        "어린 시절 우상은 피트 샘프러스"
+      ],
+      "source_ids": [
+        "h5",
+        "h6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "토트넘 공식전",
+      "value": "447",
+      "unit": "경기",
+      "lines": [
+        "2012~2023년 토트넘 소속으로",
+        "뛴 공식전 출전 수"
+      ],
+      "source_ids": [
+        "h2",
+        "h1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "월드컵 우승",
+      "value": "2018",
+      "unit": "년",
+      "lines": [
+        "프랑스 대표팀 주장으로",
+        "러시아 월드컵 우승"
+      ],
+      "source_ids": [
+        "h2",
+        "h1",
+        "h4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/hugo-lloris-20261213.jpg",
+    "cutout": "portraits/cutouts/hugo-lloris-20261213.png",
+    "credit": "Bryan Berlin / Wikimedia Commons, CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hugo_Lloris_NYCFC_v_LAFC_17_October_2026-073.jpg",
+    "usage_rights": "CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/) — 저작자 표시·동일조건 변경허락. 촬영 2026-10-17 NYCFC-LAFC 경기, 작가 자작물(Own work). 변경: 배경 제거",
+    "layout": {
+      "scale": 0.86,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "h1",
+      "name": "MLS — LAFC goalkeeper Hugo Lloris announces retirement(2005년 10월 니스 데뷔, 145경기, 토트넘 447경기)",
+      "url": "https://www.mlssoccer.com/news/lafc-goalkeeper-hugo-lloris-announces-retirement",
+      "as_of": "2026-12-11"
+    },
+    {
+      "id": "h2",
+      "name": "토트넘 홋스퍼 — Hugo Lloris announces retirement(447경기, 2018 월드컵 우승 주장, 145경기)",
+      "url": "https://www.tottenhamhotspur.com/news/1270922/hugo-lloris-announces-retirement",
+      "as_of": "2026-12-11"
+    },
+    {
+      "id": "h3",
+      "name": "프랑스축구협회(FFF) — 선수 정보(대표팀 145경기, 첫 출전 2008-11-19)",
+      "url": "https://www.fff.fr/equipe-nationale/joueur/9696-lloris-hugo/fiche.html",
+      "as_of": "2026-12-13"
+    },
+    {
+      "id": "h4",
+      "name": "프랑스축구협회(FFF) — Lloris tire sa révérence(주장 121경기 역대 최다, 145경기)",
+      "url": "https://www.fff.fr/article/9254-lloris-tire-sa-reverence.html",
+      "as_of": "2023-01-09"
+    },
+    {
+      "id": "h5",
+      "name": "Europe 1 — EXCLUSIF Hugo Lloris : «C'est important de marquer son passage»(열 살에 선택, 샘프러스)",
+      "url": "https://www.europe1.fr/sport/exclusivite-hugo-lloris-cest-important-de-marquer-son-passage-4101947",
+      "as_of": "2022-03-26"
+    },
+    {
+      "id": "h6",
+      "name": "LAFC — 6 Things to Know About Hugo Lloris(Europe 1 인터뷰 인용, 샘프러스)",
+      "url": "https://www.lafc.com/news/6-things-to-know-about-hugo-lloris",
+      "as_of": "2024-01"
+    },
+    {
+      "id": "h7",
+      "name": "LAFC — Hugo Lloris announces retirement from professional football",
+      "url": "https://www.lafc.com/news/hugo-lloris-announces-retirement-from-professional-football",
+      "as_of": "2026-12-11"
+    }
+  ],
+  "source_line": "LAFC·MLS, 토트넘 홋스퍼, 프랑스축구협회, Europe 1",
+  "featured": true,
+  "status": "published",
+  "image": "images/hugo-lloris-20261213.png",
+  "seq": 19
+}

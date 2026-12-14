@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "name": "이원주",
+  "slug": "lee-won-ju",
+  "published_at": "2026-12-14",
+  "category": "economy",
+  "subtitle": "오빠는 해군, 동생은 구글…각자의 길 걷는 삼성가 4세",
+  "article_title": "오빠는 해군, 동생은 구글…각자의 길 걷는 삼성가 4세",
+  "description": [
+    "삼성가 4세 이원주 씨가 미국 구글 본사에서 데이터 사이언티스트로 일을 시작했다고 보도됐습니다.",
+    "오빠 이지호 해군 중위는 내년 중동 파병을 자원했습니다.",
+    "남매가 각자 삼성 밖에서 첫 경력을 쌓고 있습니다."
+  ],
+  "keywords": [
+    "이원주",
+    "Madison Lee",
+    "삼성",
+    "이재용",
+    "구글",
+    "이지호"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "구글 입사",
+      "value": "22",
+      "unit": "세",
+      "lines": [
+        "구글 본사 데이터 사이언티스트로",
+        "근무 시작(2004년생, 언론 보도)"
+      ],
+      "source_ids": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "경영권 승계 포기 선언",
+      "value": "6",
+      "unit": "년",
+      "lines": [
+        "2020년 5월 이재용 회장",
+        "“아이들에게 경영권 안 물려줄 것”"
+      ],
+      "source_ids": [
+        "w3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "인턴십 단체 규모",
+      "value": "7",
+      "unit": "명",
+      "lines": [
+        "2024년 인턴으로 일한 시카고 비영리단체",
+        "당시 인력(직원 3명·인턴 4명)"
+      ],
+      "source_ids": [
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "두 매디슨",
+      "value": "2",
+      "unit": "명",
+      "lines": [
+        "영어 이름 매디슨 리·매디슨 황,",
+        "2026년 9월 뉴욕 갈라서 나란히"
+      ],
+      "source_ids": [
+        "w8"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "오빠의 파병 예정",
+      "value": "8",
+      "unit": "개월",
+      "lines": [
+        "이지호 해군 중위, 2027년 3~11월",
+        "중동(UAE 아크부대) 파병 예정"
+      ],
+      "source_ids": [
+        "w1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "발레 무대",
+      "value": "7",
+      "unit": "살",
+      "lines": [
+        "2011년 국립발레단 ‘호두까기 인형’",
+        "호두 인형 역으로 출연(당시 보도)"
+      ],
+      "source_ids": [
+        "w6",
+        "w7"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/lee-won-ju-20261214.jpg",
+    "cutout": "portraits/cutouts/lee-won-ju-20261214.png",
+    "credit": "사용자 제공",
+    "source_url": "",
+    "usage_rights": "사용자가 제공한 사진(2026-12-14) — 이용 허락은 사용자 확인, 권리자 요청 시 즉시 삭제. 변경: 배경 제거(u2net)",
+    "layout": {
+      "scale": 0.55,
+      "offset_x": 4,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "name": "전자신문 — 이원주 구글 데이터 사이언티스트 근무 시작·이지호 중위 2027년 3~11월 파병",
+      "url": "https://www.etnews.com/20261213000059",
+      "as_of": "2026-12-13"
+    },
+    {
+      "id": "w2",
+      "name": "이데일리 — 이원주, 이번 주부터 구글 근무(재계 전언)",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01853206645677864&mediaCodeNo=257",
+      "as_of": "2026-12-12"
+    },
+    {
+      "id": "w3",
+      "name": "지디넷코리아 — 이재용 대국민 사과(“아이들에게 경영권을 물려주지 않을 생각”)",
+      "url": "https://zdnet.co.kr/view/?no=20200506150110",
+      "as_of": "2020-05-06"
+    },
+    {
+      "id": "w4",
+      "name": "YTN — 이원주, 시카고 비영리단체 인턴(정직원 3명·인턴 4명)",
+      "url": "https://www.ytn.co.kr/_ln/0103_202402071340017157",
+      "as_of": "2024-02-07"
+    },
+    {
+      "id": "w5",
+      "name": "이데일리 — 이원주 시카고 시몬스 센터 인턴",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03296406638788224",
+      "as_of": "2024-02-07"
+    },
+    {
+      "id": "w6",
+      "name": "조선일보 — 이재용 사장 일곱 살 딸, 국립발레단 무대에(호두 인형)",
+      "url": "https://www.chosun.com/site/data/html_dir/2011/12/25/2011122501593.html",
+      "as_of": "2011-12-25"
+    },
+    {
+      "id": "w7",
+      "name": "예술의전당 — 국립발레단 호두까기 인형(2011.12.16~25)",
+      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=10368",
+      "as_of": "2011-12"
+    },
+    {
+      "id": "w8",
+      "name": "한국경제 — 코리아소사이어티 갈라 ‘매디슨 리’·‘매디슨 황’ 나란히",
+      "url": "https://www.hankyung.com/article/202609292183i",
+      "as_of": "2026-09-29"
+    }
+  ],
+  "source_line": "전자신문, 이데일리, YTN, 지디넷코리아, 조선일보, 한국경제",
+  "featured": true,
+  "status": "published",
+  "image": "images/lee-won-ju-20261214.png",
+  "seq": 22
+}

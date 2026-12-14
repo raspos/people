@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "name": "하정우",
+  "slug": "ha-jung-woo",
+  "published_at": "2026-12-14",
+  "category": "culture",
+  "subtitle": "열 번째 겨울, 인생의 새로운 장을 열다",
+  "article_title": "열 번째 겨울, 인생의 새로운 장을 열다",
+  "description": [
+    "하루 3만 보를 걷는 배우는 하루 10만 보까지 걸어 본 적도 있습니다.",
+    "그 걸음으로 함께한 열 번째 겨울, 하정우가 12월 13일 배우 차정원과 결혼했습니다.",
+    "1억 관객 배우이자 장편 네 편을 연출한 감독이 인생의 새 장을 엽니다."
+  ],
+  "keywords": [
+    "하정우",
+    "차정원",
+    "결혼",
+    "걷는 사람, 하정우",
+    "윗집 사람들",
+    "대한민국에서 건물주 되는 법"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "결혼 당시 나이",
+      "value": "48",
+      "unit": "세",
+      "lines": [
+        "2026년 12월 13일 결혼",
+        "(1978년생, 보도 기준)"
+      ],
+      "source_ids": [
+        "j1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "함께 맞이한 겨울",
+      "value": "10",
+      "unit": "번째",
+      "lines": [
+        "청첩장 속 “열 번째 함께 맞이하는",
+        "겨울”, 배우 차정원과 결혼"
+      ],
+      "source_ids": [
+        "j1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "누적 관객",
+      "value": "1",
+      "unit": "억 명",
+      "lines": [
+        "2018년 출연 영화 누적 관객",
+        "1억 명 돌파, 국내 최연소"
+      ],
+      "source_ids": [
+        "j2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "하루 걸음 수",
+      "value": "10만",
+      "unit": "보",
+      "lines": [
+        "하루 10만 보까지 걸어 본 기록",
+        "에세이 『걷는 사람, 하정우』"
+      ],
+      "source_ids": [
+        "j6",
+        "j7"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "연출한 장편영화",
+      "value": "4",
+      "unit": "편",
+      "lines": [
+        "롤러코스터·허삼관·",
+        "로비·윗집 사람들"
+      ],
+      "source_ids": [
+        "j3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "방송 드라마 복귀",
+      "value": "19",
+      "unit": "년",
+      "lines": [
+        "2007년 MBC ‘히트’ 이후",
+        "2026년 tvN ‘건물주’로 복귀"
+      ],
+      "source_ids": [
+        "j4",
+        "j5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/ha-jung-woo-20261214.jpg",
+    "cutout": "portraits/cutouts/ha-jung-woo-20261214.png",
+    "credit": "sisaprime / Wikimedia Commons, CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%EC%98%81%ED%99%94_%27%EC%8B%A0%EA%B3%BC_%ED%95%A8%EA%BB%98%27_%EC%A3%84_%EC%99%80_%EB%B2%8C_20%EC%9D%BC_%EA%B0%9C%EB%B4%89_(21).jpg",
+    "usage_rights": "CC BY 4.0(https://creativecommons.org/licenses/by/4.0/) — 저작자 표시 조건, 편집·게시 허용. 2017-12-12 영화 '신과 함께-죄와 벌' 언론시사회. 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.84,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "j1",
+      "name": "한국경제 — 열 번째 겨울, 평생을 약속…하정우·차정원 오늘 결혼(하정우 48, 1978년생, 청첩장 문구)",
+      "url": "https://www.hankyung.com/article/2026121364617",
+      "as_of": "2026-12-13"
+    },
+    {
+      "id": "j2",
+      "name": "국민일보 — 하정우, 1억 관객 안고 또 한발짝(국내 최연소 ‘1억 배우’)",
+      "url": "https://www.kmib.co.kr/article/20180821500051",
+      "as_of": "2018-08-21"
+    },
+    {
+      "id": "j3",
+      "name": "영화진흥위원회 KOBIS — 감독 하정우 검색(롤러코스터 2013·허삼관 2014·로비 2023·윗집 사람들 2025)",
+      "url": "https://www.kobis.or.kr/kobis/business/mast/peop/searchPeopleDtl.do?code=10087253",
+      "as_of": "2026-12-14"
+    },
+    {
+      "id": "j4",
+      "name": "한국경제 — ‘19년 만의 안방 복귀’ 하정우(2007년 MBC ‘히트’ 이후 19년 만)",
+      "url": "https://www.hankyung.com/article/202603098418H",
+      "as_of": "2026-03-09"
+    },
+    {
+      "id": "j5",
+      "name": "tvN — 대한민국에서 건물주 되는 법(2026.03.14~04.19)",
+      "url": "https://tvn.cjenm.com/ko/Mad-Concrete-Dreams/",
+      "as_of": "2026-04-19"
+    },
+    {
+      "id": "j6",
+      "name": "예스24 — 걷는 사람, 하정우(문학동네, 2018, “하루 10만 보까지도 찍은 적이 있는”)",
+      "url": "https://www.yes24.com/product/goods/67018988",
+      "as_of": "2018-11-23"
+    },
+    {
+      "id": "j7",
+      "name": "문화체육관광부 작은도서관 추천도서 — 걷는 사람, 하정우",
+      "url": "https://www.mcst.go.kr/slibrary/program/books/1045",
+      "as_of": "2019-11-07"
+    }
+  ],
+  "source_line": "한국경제, 국민일보, 영화진흥위원회, tvN, 문학동네",
+  "featured": true,
+  "status": "published",
+  "image": "images/ha-jung-woo-20261214.png",
+  "seq": 21
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "name": "최동원",
+  "slug": "choi-dong-won",
+  "published_at": "2026-12-15",
+  "category": "sports",
+  "subtitle": "떠난 지 15년, 한국 야구 최초의 대한민국 스포츠영웅",
+  "article_title": "떠난 지 15년, 한국 야구 최초의 대한민국 스포츠영웅",
+  "description": [
+    "한국시리즈 일곱 경기 가운데 다섯 경기에 나와 혼자 4승을 따낸 투수가 있었습니다.",
+    "고 최동원이 야구인으로는 처음 ‘대한민국 스포츠영웅’에 올라 12월 헌액식을 맞습니다.",
+    "떠난 지 15년, 그의 이름은 해마다 최고 투수에게 주는 상으로 남아 있습니다."
+  ],
+  "keywords": [
+    "최동원",
+    "대한민국 스포츠영웅",
+    "롯데 자이언츠",
+    "1984 한국시리즈",
+    "최동원상",
+    "무쇠팔"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "1984 한국시리즈",
+      "value": "4",
+      "unit": "승",
+      "lines": [
+        "롯데의 4승을 혼자 책임진 무쇠팔",
+        "(5경기 40이닝 4승 1패)"
+      ],
+      "source_ids": [
+        "d1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "1984년 정규시즌",
+      "value": "284⅔",
+      "unit": "이닝",
+      "lines": [
+        "팀당 100경기 체제에서",
+        "소화한 정규시즌 투구 이닝"
+      ],
+      "source_ids": [
+        "d1",
+        "d2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "선수협의회",
+      "value": "1988",
+      "unit": "년",
+      "lines": [
+        "동료 선수들의 권익을 위한",
+        "선수협의회 결성 주도"
+      ],
+      "source_ids": [
+        "d3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "최동원상",
+      "value": "2014",
+      "unit": "년",
+      "lines": [
+        "자신의 이름을 딴 ‘한국판 사이영상’",
+        "최동원상 첫 시상"
+      ],
+      "source_ids": [
+        "d6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "대한민국 스포츠영웅",
+      "value": "1",
+      "unit": "호",
+      "lines": [
+        "대한민국 스포츠영웅에 오른",
+        "첫 야구 선수(2026년 선정)"
+      ],
+      "source_ids": [
+        "d4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "롯데 첫 영구결번",
+      "value": "11",
+      "unit": "번",
+      "lines": [
+        "롯데 자이언츠 최초의 영구결번",
+        "(2011년 9월 30일)"
+      ],
+      "source_ids": [
+        "d5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/choi-dong-won-20261215.jpg",
+    "cutout": "portraits/cutouts/choi-dong-won-20261215.png",
+    "credit": "사용자 제공",
+    "source_url": "",
+    "usage_rights": "사용자가 제공한 사진(2026-12-15) — 이용 허락은 사용자 확인, 원 촬영자·권리자 미상, 권리자 요청 시 즉시 삭제. 변경: 배경 제거(u2net)·발밑 흙 조각 지움",
+    "layout": {
+      "scale": 0.6,
+      "offset_x": 30,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "d1",
+      "name": "OSEN — 최동원 별세(1984 한국시리즈 5경기 40이닝 4승1패, 284⅔이닝)",
+      "url": "https://osen.co.kr/article/G1109140121",
+      "as_of": "2011-09-14"
+    },
+    {
+      "id": "d2",
+      "name": "경향신문 — 1984년 롯데 50승2무48패",
+      "url": "https://www.khan.co.kr/article/202102032207005",
+      "as_of": "2021-02-03"
+    },
+    {
+      "id": "d3",
+      "name": "데일리안 — 선수협 결성의 역사는 1988년으로(최동원 주도)",
+      "url": "https://m.dailian.co.kr/news/view/942135",
+      "as_of": "2020-12-02"
+    },
+    {
+      "id": "d4",
+      "name": "서울신문 — 대한민국 스포츠영웅에 야구전설 최동원(대한체육회 발표)",
+      "url": "https://m.seoul.co.kr/news/peoples/2026/11/05/20261105023003",
+      "as_of": "2026-11-04"
+    },
+    {
+      "id": "d5",
+      "name": "스포츠경향 — 롯데 구단 역사상 영구결번 선수는 최동원이 최초",
+      "url": "https://sports.khan.co.kr/article/201109282204483",
+      "as_of": "2011-09-28"
+    },
+    {
+      "id": "d6",
+      "name": "뉴스토마토 — 양현종, ‘무쇠팔 최동원상’ 첫 수상",
+      "url": "https://newstomato.com/ReadNews.aspx?no=512106",
+      "as_of": "2014-11-11"
+    }
+  ],
+  "source_line": "대한체육회(서울신문), OSEN, 스포츠경향, 데일리안, 뉴스토마토",
+  "featured": true,
+  "status": "published",
+  "image": "images/choi-dong-won-20261215.png",
+  "seq": 24
+}

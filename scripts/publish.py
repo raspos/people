@@ -63,34 +63,22 @@ def wait_deploy(sha: str, limit=900) -> str:
 
 
 def verify_live(site_url: str, data: dict) -> list[str]:
-    problems = []
-    page = f"{site_url}/{data['published_at'].replace('-', '/')}/{data['slug']}/"
+    from check_articles import build, check_sitemap, read, verify_article
+    site, items = build.load()
+    stamp = int(time.time())
+    def get(path):
+        return read(f"{site_url}/{path}?v={stamp}")
     try:
-        st, body = fetch(page + f"?v={int(time.time())}")
-        if st != 200 or data["name"].encode() not in body:
-            problems.append(f"상세 페이지 응답 이상: {page} ({st})")
+        item = next(i for i in items if i["slug"] == data["slug"] and i["date"] == data["published_at"])
+        verify_article(site, item, get)
+        check_sitemap(site, [item], get("sitemap.xml"))
+        entries = json.loads(get("api/people.json"))["items"]
+        if not any(e.get("url") == build.abs_url(site, item) for e in entries):
+            raise ValueError("발행된 인물이 허브 API에 없습니다")
+        print(f"  허브 대표 콘텐츠(items[0]): {entries[0]['name']} — {entries[0]['title']}")
     except Exception as e:
-        problems.append(f"상세 페이지 접속 실패: {page} ({e})")
-    try:
-        st, body = fetch(f"{site_url}/images/{image_name(data)}")
-        if st != 200 or body[:8] != b"\x89PNG\r\n\x1a\n":
-            problems.append("이미지 응답 이상")
-    except Exception as e:
-        problems.append(f"이미지 접속 실패 ({e})")
-    try:
-        _, body = fetch(f"{site_url}/api/people.json?v={int(time.time())}")
-        first = json.loads(body)["items"][0]
-        print(f"  허브 대표 콘텐츠(items[0]): {first['name']} — {first['title']}")
-    except Exception as e:
-        problems.append(f"api/people.json 확인 실패 ({e})")
-    if data.get("discover_image"):
-        try:
-            st, body = fetch(f"{site_url}/{data['discover_image']}")
-            if st != 200 or body != (ROOT / data["discover_image"]).read_bytes():
-                problems.append("승인된 가로 사진과 실제 응답이 일치하지 않습니다")
-        except Exception:
-            problems.append("가로 사진 HTTP 확인 실패")
-    return problems
+        return [f"운영 발행본 검증 실패 ({e})"]
+    return []
 
 
 def dry_run(draft_arg: str) -> int:

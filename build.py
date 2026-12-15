@@ -353,20 +353,28 @@ def build_index(site, items):
     return page
 
 
+def article_images(site, it):
+    """Keep the infographic in the article and add the approved landscape preview first."""
+    paths = [it["image"]]
+    if it.get("_discover_size"):
+        paths.insert(0, it["discover_image"])
+    return [f"{site['site_url']}/{path}" for path in paths]
+
+
 def build_person(site, items, idx):
     it = items[idx]
     rel = DETAIL_REL
     url = abs_url(site, it)
     title = share_title(site, it)
     desc = " ".join(it["descriptions"])
-    image_abs = f"{site['site_url']}/{it['image']}"
-    preview_abs = f"{site['site_url']}/{it['discover_image']}" if it.get("_discover_size") else image_abs
+    images = article_images(site, it)
+    preview_abs = images[0]
     preview_size = it.get("_discover_size", it["_size"])
     alt = f"숫자로 보는 {it['name']} 인포그래픽"
     w, h = it["_size"]
     ld = {
         "@context": "https://schema.org", "@type": "Article",
-        "headline": title, "description": desc, "image": list(dict.fromkeys([preview_abs, image_abs])),
+        "headline": title, "description": desc, "image": images,
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "datePublished": it["date"], "url": url, "inLanguage": "ko",
         "about": {"@type": "Person", "name": it["name"]},
@@ -386,6 +394,7 @@ def build_person(site, items, idx):
     ld_text = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
     extra = (revised + f'<meta name="author" content="{esc(site["brand"])}">\n'
              f'<meta property="og:image:alt" content="{esc(image_alt)}">\n'
+             f'<meta name="twitter:image:alt" content="{esc(image_alt)}">\n'
              f'<meta property="article:published_time" content="{it["date"]}">\n'
              f'<meta property="article:section" content="{esc(it["category"])}">\n'
              f'<script type="application/ld+json">{ld_text}</script>\n')
@@ -453,13 +462,14 @@ def build_404(site):
 
 
 def build_sitemap(site, items):
-    latest = items[0]["date"] if items else dt.date.today().isoformat()
-    rows = [f"  <url><loc>{esc(site['site_url'])}/</loc><lastmod>{latest}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    latest = max((it["date"] for it in items), default=None)
+    lastmod = f"<lastmod>{latest}</lastmod>" if latest else ""
+    rows = [f"  <url><loc>{esc(site['site_url'])}/</loc>{lastmod}</url>"]
     for it in items:
-        rows.append(
-            f"  <url><loc>{esc(abs_url(site, it))}</loc><lastmod>{it["modified"] or it["date"]}</lastmod>"
-            f"<image:image><image:loc>{esc(site['site_url'])}/{esc(it['image'])}</image:loc>"
-            f"<image:title>{esc(share_title(site, it))}</image:title></image:image></url>")
+        images = "".join(f"<image:image><image:loc>{esc(url)}</image:loc></image:image>"
+                         for url in article_images(site, it))
+        rows.append(f"  <url><loc>{esc(abs_url(site, it))}</loc>"
+                    f"<lastmod>{it['modified'] or it['date']}</lastmod>{images}</url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
@@ -549,6 +559,9 @@ def main():
     w(".nojekyll", "")
     if site.get("cname"):
         w("CNAME", site["cname"].strip() + "\n")
+    if "--content" not in sys.argv:
+        from scripts.check_articles import verify_output
+        verify_output(site, items, OUT)
     print(f"_site/ 생성: 인물 {len(items)}건, 최신 {items[0]['date'] if items else '-'}")
 
 

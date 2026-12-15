@@ -54,3 +54,28 @@ class EditorialTest(unittest.TestCase):
         self.assertIn('property="og:image:width" content="1600"',page)
         self.assertIn('src="../../../../'+item["image"]+'"',page)
         self.assertIn('"image": "'+site["site_url"]+"/"+item["image"]+'"',build.build_api(site,[item]))
+        self.assertIn('name="twitter:image:alt" content="test"', page)
+        xml = build.build_sitemap(site, [item])
+        self.assertLess(xml.index("/approved.jpg"), xml.index(item["image"]))
+        check_articles.check_sitemap(site, [item], xml)
+        with self.assertRaisesRegex(ValueError, "images"):
+            check_articles.check_sitemap(site, [item], xml.replace("approved.jpg", "unapproved.jpg"))
+
+    def test_release_rejects_stale_or_incomplete_metadata(self):
+        site, items = build.load()
+        item = items[0]
+        xml = build.build_sitemap(site, [item])
+        path = item["image"]
+        self.assertEqual(xml.count(path), 1)
+        self.assertNotIn("<lastmod>", build.build_sitemap(site, []))
+        with self.assertRaisesRegex(ValueError, "date"):
+            check_articles.check_sitemap(site,[item],xml.replace("<lastmod>", "<lastmod>wrong"))
+        page = build.build_person(site, [item], 0)
+        for broken in (page.replace("width=device-width", "width=960"),
+                       page.replace("og:image:width", "missing"),
+                       page.replace("<title>", "<title>wrong"),
+                       page.replace("<head>", '<head><link rel="canonical" href="/">')):
+            with self.assertRaises(ValueError):
+                check_articles.check(site, item, broken)
+        with self.assertRaisesRegex(ValueError, "image bytes"):
+            check_articles.verify_article(site, item, {item["_path"]: page.encode(), path: b"stale"}.__getitem__)

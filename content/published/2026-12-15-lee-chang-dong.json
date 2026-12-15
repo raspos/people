@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "name": "이창동",
+  "slug": "lee-chang-dong",
+  "published_at": "2026-12-15",
+  "category": "culture",
+  "subtitle": "국어교사에서 세계적 거장으로, 할리우드가 주목한 감독",
+  "article_title": "국어교사에서 세계적 거장으로, 할리우드가 주목한 감독",
+  "description": [
+    "국어를 가르치던 교사는 소설가를 거쳐 마흔이 넘어 영화감독이 됐습니다.",
+    "이창동 감독이 현지시간 12월 13일 할리우드 한인 리더 모임(KALH)의 ‘비저너리 영화제작자상’을 받았습니다.",
+    "8년 만의 신작으로 베네치아 은사자상까지 받은 한 해입니다."
+  ],
+  "keywords": [
+    "이창동",
+    "가능한 사랑",
+    "베네치아영화제",
+    "KALH",
+    "오아시스",
+    "버닝"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "소설가 등단",
+      "value": "1983",
+      "unit": "년",
+      "lines": [
+        "동아일보 신춘문예 중편 부문",
+        "소설 ‘전리’로 등단"
+      ],
+      "source_ids": [
+        "c1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "첫 장편 연출",
+      "value": "1997",
+      "unit": "년",
+      "lines": [
+        "첫 장편 연출작 ‘초록물고기’",
+        "1997년 2월 개봉"
+      ],
+      "source_ids": [
+        "c2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "문화관광부 장관",
+      "value": "16",
+      "unit": "개월",
+      "lines": [
+        "노무현 정부 첫 문화관광부 장관",
+        "(2003.2.27~2004.6.30 재임)"
+      ],
+      "source_ids": [
+        "c3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "국어교사",
+      "value": "1981",
+      "unit": "년",
+      "lines": [
+        "영화감독이 되기 전 고등학교",
+        "국어교사로 사회생활 시작"
+      ],
+      "source_ids": [
+        "c4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "8년 만의 신작",
+      "value": "8",
+      "unit": "년",
+      "lines": [
+        "‘버닝’(2018) 이후",
+        "신작 ‘가능한 사랑’(2026)까지"
+      ],
+      "source_ids": [
+        "c5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "베네치아 본상 재수상",
+      "value": "24",
+      "unit": "년",
+      "lines": [
+        "‘오아시스’(2002) 감독상 이후",
+        "2026년 은사자상-심사위원대상"
+      ],
+      "source_ids": [
+        "c6",
+        "c7"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/lee-chang-dong-20261215.jpg",
+    "cutout": "portraits/cutouts/lee-chang-dong-20261215.png",
+    "credit": "Marlene Landu / Wikimedia Commons, CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chang-dong_Lee_02.jpg",
+    "usage_rights": "CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/) — 저작자 표시·동일조건 변경허락, 편집·게시 허용. 2026-10-11 제70회 BFI 런던영화제 ‘가능한 사랑’ 프리미어, 작가 자작물. 변경: 인물 부분 자르기·배경 제거·배경 조각 1곳 지움",
+    "layout": {
+      "scale": 0.86,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "c1",
+      "name": "서울신문 — 1983년 동아일보 신춘문예 중편 ‘전리’ 당선",
+      "url": "https://m.seoul.co.kr/news/2010/05/24/20100524800004",
+      "as_of": "2010-05-24"
+    },
+    {
+      "id": "c2",
+      "name": "HanCinema — Green Fish(초록물고기), 1997-02-07 개봉",
+      "url": "https://www.hancinema.net/korean_movie_Green_Fish.php",
+      "as_of": "1997-02-07"
+    },
+    {
+      "id": "c3",
+      "name": "문화체육관광부 역대 장관 — 제40대 이창동(2003.02.27~2004.06.30)",
+      "url": "https://www.mcst.go.kr/usr/minister/intro/minHistory.jsp?pOrgNm=02",
+      "as_of": "2004-06-30"
+    },
+    {
+      "id": "c4",
+      "name": "한국문학번역원 — 1981~1987년 고등학교 국어교사",
+      "url": "https://library.ltikorea.or.kr/node/311",
+      "as_of": "2026-12-15"
+    },
+    {
+      "id": "c5",
+      "name": "다음뉴스 — ‘버닝’(2018) 이후 8년 만의 신작 ‘가능한 사랑’",
+      "url": "https://v.daum.net/v/5GrrLqFYCI",
+      "as_of": "2026-09-13"
+    },
+    {
+      "id": "c6",
+      "name": "La Biennale di Venezia — 제83회 공식 수상(Silver Lion – Grand Jury Prize: Possible Love)",
+      "url": "https://www.labiennale.org/en/news/official-awards-83rd-venice-international-film-festival",
+      "as_of": "2026-09-12"
+    },
+    {
+      "id": "c7",
+      "name": "SBS — 이창동, KALH Honors ‘Visionary Filmmaker Award’ 수상",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008891886",
+      "as_of": "2026-12-14"
+    }
+  ],
+  "source_line": "베네치아영화제, 문화체육관광부, 한국문학번역원, SBS·서울신문",
+  "featured": true,
+  "status": "published",
+  "image": "images/lee-chang-dong-20261215.png",
+  "seq": 23
+}

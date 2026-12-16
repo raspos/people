@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "name": "정경선",
+  "slug": "chung-kyung-sun",
+  "published_at": "2026-12-16",
+  "category": "economy",
+  "subtitle": "사회적 기업가에서 40세 보험사 사장으로",
+  "article_title": "사회적 기업가에서 40세 보험사 사장으로",
+  "description": [
+    "체인지메이커를 돕는 비영리단체를 세웠던 정주영 창업주의 손자가 보험사 사장이 됩니다.",
+    "현대해상은 14일 정경선 CSO를 내년 1월 1일자로 사장으로 승진시킨다고 밝혔습니다.",
+    "지난달에는 아버지 정몽윤 회장에게서 지분 6%를 증여받았습니다."
+  ],
+  "keywords": [
+    "정경선",
+    "현대해상",
+    "루트임팩트",
+    "정몽윤",
+    "사장 승진",
+    "임팩트 투자"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "현대가 3세",
+      "value": "3",
+      "unit": "세",
+      "lines": [
+        "정주영 현대그룹 창업주의 손자",
+        "(정몽윤 현대해상 회장 장남)"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "루트임팩트 설립",
+      "value": "26",
+      "unit": "세",
+      "lines": [
+        "2012년 비영리 사단법인",
+        "루트임팩트 설립(연 나이 기준)"
+      ],
+      "source_ids": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "사장 승진",
+      "value": "40",
+      "unit": "세",
+      "lines": [
+        "2026년 12월 14일 승진 발표",
+        "2027년 1월 1일자 사장(1986년생)"
+      ],
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "록펠러 자선자문그룹",
+      "value": "2015",
+      "unit": "년",
+      "lines": [
+        "미국 록펠러 자선자문그룹(RPA)",
+        "이사회 합류"
+      ],
+      "source_ids": [
+        "s5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "입사 3년 만에",
+      "value": "3",
+      "unit": "년",
+      "lines": [
+        "2024년 1월 CSO(전무)로 합류,",
+        "2027년 1월 사장"
+      ],
+      "source_ids": [
+        "s3",
+        "s6"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "현대해상 지분",
+      "value": "6.48",
+      "unit": "%",
+      "lines": [
+        "부친에게 511만여 주 증여받아",
+        "0.48%→6.48%(2026.11.9 공시)"
+      ],
+      "source_ids": [
+        "s4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/chung-kyung-sun-20261216.jpg",
+    "cutout": "portraits/cutouts/chung-kyung-sun-20261216.png",
+    "credit": "사진=루트임팩트",
+    "source_url": "https://brunch.co.kr/@rootimpact/89",
+    "usage_rights": "루트임팩트 공식 브런치(brunch.co.kr/@rootimpact/89) 게시 사진 — 사용자가 루트임팩트·현대해상 사진 사용을 승인(2026-12-16). 권리자 루트임팩트, 권리자 요청 시 즉시 삭제. 변경: 인물 부분 자르기·배경 제거(u2net)",
+    "layout": {
+      "scale": 0.52,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "이투데이 — 현대해상 정경선 CSO 사장 승진(내년 1월 1일자)",
+      "url": "https://www.etoday.co.kr/news/view/2660659",
+      "as_of": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "name": "더나은미래 — 2012년 루트임팩트 설립, 2014년 HGI 설립",
+      "url": "https://futurechosun.com/?p=53754",
+      "as_of": "2021-02-02"
+    },
+    {
+      "id": "s3",
+      "name": "EBN — 정경선, 입사 3년 만에 사장(2024년 1월 CSO 전무 합류)",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734536",
+      "as_of": "2026-12-14"
+    },
+    {
+      "id": "s4",
+      "name": "DART — 현대해상 최대주주등소유주식변동신고서(정경선 5,114,895주 수증, 6.48%)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800682",
+      "as_of": "2026-11-09"
+    },
+    {
+      "id": "s5",
+      "name": "Financial Advisor — Rockefeller Philanthropy Advisors adds three to its board",
+      "url": "https://www.fa-mag.com/news/rockefeller-philanthropy-advisors-adds-three-to-its-board-20428.html",
+      "as_of": "2015-01-12"
+    },
+    {
+      "id": "s6",
+      "name": "딜사이트 — 현대해상, 정경선 CSO 선임",
+      "url": "https://dealsite.co.kr/articles/114864",
+      "as_of": "2023-12-15"
+    }
+  ],
+  "source_line": "금융감독원 전자공시, 현대해상(이투데이·EBN), 더나은미래, Financial Advisor",
+  "featured": true,
+  "status": "published",
+  "image": "images/chung-kyung-sun-20261216.png",
+  "seq": 26
+}

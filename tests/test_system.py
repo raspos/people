@@ -171,7 +171,19 @@ class Pipeline(unittest.TestCase):
             self.assertIn("미리보기", r.stdout)
             r = self.run_py("scripts/preview.py", key, "--no-site")
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-            r = self.run_py("scripts/publish.py", key, "--dry-run")          # 확인한 PNG 그대로 발행
+            r = self.run_py("scripts/publish.py", key, "--dry-run")          # 가로 승인 누락 거부
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("가로 이미지", r.stdout)
+            review = {"credit":"databrew", "rights":"owned", "rights_evidence":"test fixture",
+                      "source_url":"https://people.databrew.co.kr/", "alt":"test fixture"}
+            source = folder / "review.json"
+            source.write_text(json.dumps(review), encoding="utf-8")
+            r = self.run_py("scripts/discover.py", key, "--image", "images/discover-lee-hyunjung-20261205.png",
+                            "--review", source)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            digest = r.stdout.strip().split()[-1]
+            self.assertRegex(digest, r"^[a-f0-9]{64}$")
+            r = self.run_py("scripts/publish.py", key, "--dry-run", "--approve-discover", digest)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
             n = len(list((ROOT / "content/published").glob("*.json"))) + 1
             self.assertIn(f"인물 {n}건", r.stdout)

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """발행 — 사용자가 '승인. 발행해줘' 라고 명시한 뒤에만 --approve 를 붙여 실행한다.
 
-    python scripts/publish.py content/drafts/<key> --approve
-    python scripts/publish.py <key> --approve --local-only   # 커밋·push·운영 확인 생략(시험용)
-    python scripts/publish.py <key> --dry-run                # 임시 복사본에서 전 과정 시험(저장소 무변경)
+    python scripts/publish.py content/drafts/<key> --approve --approve-discover <SHA256>
+    python scripts/publish.py <key> --approve --approve-discover <SHA256> --local-only   # 커밋·push·운영 확인 생략(시험용)
+    python scripts/publish.py <key> --dry-run --approve-discover <SHA256>                # 임시 복사본에서 전 과정 시험(저장소 무변경)
 
 순서: 승인 확인 → 발행 기준 검사 → 승인한 미리보기 PNG → images/ → 발행 파일(content/published/) →
       사이트 생성(상세·아카이브·검색·사이트맵·RSS·OG·허브용 api) → git 커밋·push →
@@ -25,6 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from peoplelib import IMAGES, PUBLISHED, ROOT, image_name, key_of, read_json, stamp_problem, write_json  # noqa: E402
+import discover
 import validate as validate_mod  # noqa: E402
 from preview import resolve_draft  # noqa: E402
 
@@ -73,22 +74,23 @@ def verify_live(site_url: str, data: dict) -> list[str]:
         verify_article(site, item, get)
         check_sitemap(site, [item], get("sitemap.xml"))
         entries = json.loads(get("api/people.json"))["items"]
-        if not any(e.get("url") == build.abs_url(site, item) for e in entries):
-            raise ValueError("발행된 인물이 허브 API에 없습니다")
+        expected = json.loads(build.build_api(site, [item]))["items"][0]
+        if [e for e in entries if e.get("url") == expected["url"]] != [expected]:
+            raise ValueError("발행된 인물과 허브 API의 본문 또는 가로 이미지가 다릅니다")
         print(f"  허브 대표 콘텐츠(items[0]): {entries[0]['name']} — {entries[0]['title']}")
     except Exception as e:
         return [f"운영 발행본 검증 실패 ({e})"]
     return []
 
 
-def dry_run(draft_arg: str) -> int:
+def dry_run(draft_arg: str, approval: list[str]) -> int:
     """저장소를 임시 폴더에 복사해 거기서 --local-only 로 전 과정을 돌린다."""
     draft = resolve_draft(draft_arg).resolve()
     with tempfile.TemporaryDirectory() as tmp:
         dst = Path(tmp) / "people"
         shutil.copytree(ROOT, dst, ignore=shutil.ignore_patterns(".git", "_site", "_preview", "__pycache__", "tests"))
         rel = draft.relative_to(ROOT)
-        r = subprocess.run([sys.executable, str(dst / "scripts" / "publish.py"), str(dst / rel), "--approve", "--local-only"],
+        r = subprocess.run([sys.executable, str(dst / "scripts" / "publish.py"), str(dst / rel), "--approve", "--local-only", *approval],
                            text=True, encoding="utf-8")
         print(f"(시험 실행 — 임시 폴더에서만 진행했고 저장소는 그대로입니다: 종료 코드 {r.returncode})")
         return r.returncode
@@ -102,9 +104,14 @@ def main(argv=None):
     ap.add_argument("--approve", action="store_true", help="사용자가 '승인. 발행해줘' 라고 했을 때만")
     ap.add_argument("--local-only", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    decision = ap.add_mutually_exclusive_group()
+    decision.add_argument("--approve-discover", metavar="SHA256", help="사용자가 가로 시안·출처·권리를 승인한 지문")
+    decision.add_argument("--approve-missing", metavar="SHA256", help="사용자가 명시적으로 승인한 미확보 예외 지문")
     a = ap.parse_args(argv)
     if a.dry_run:
-        return dry_run(a.draft)
+        args = (["--approve-discover", a.approve_discover] if a.approve_discover else
+                ["--approve-missing", a.approve_missing] if a.approve_missing else [])
+        return dry_run(a.draft, args)
     if not a.approve:
         print("발행하지 않았습니다: 사용자 승인('승인. 발행해줘') 확인 표시 --approve 가 없습니다.")
         return 3
@@ -139,22 +146,37 @@ def main(argv=None):
         if im.size != (1080, 1080):
             print("  오류: 크기가 1080×1080 이 아님", im.size)
             return 1
-    shutil.copy2(preview_png, img_path)
-    print(f"  images/{name}")
+    try:
+        fields, wide, square = discover.approved(path, data, a.approve_discover or a.approve_missing,
+                                                 exception=bool(a.approve_missing))
+    except (OSError, ValueError, KeyError) as exc:
+        print(f"  발행 보류 — {exc}")
+        return 1
 
     print("3) 발행 파일")
     seqs = [read_json(f).get("seq", 0) for f in PUBLISHED.glob("*.json")]
     rec = {k: v for k, v in data.items() if not k.startswith("_")}
     rec.update({"image": f"images/{name}", "seq": max(seqs, default=0) + 1, "status": "published"})
-    write_json(rec_path, rec)
-    print(f"  content/published/{rec_path.name}")
-
-    print("4) 사이트 생성")
-    r = subprocess.run([sys.executable, str(ROOT / "build.py")], capture_output=True, text=True, encoding="utf-8")
-    if r.returncode:
-        rec_path.unlink(missing_ok=True)
-        img_path.unlink(missing_ok=True)
-        print("  오류: 사이트 생성 실패 — 발행 파일을 되돌렸습니다\n" + r.stdout + r.stderr)
+    rec.update(fields)
+    outputs = {img_path: square}
+    if wide is not None:
+        outputs[ROOT / rec["discover_image"]] = wide
+    outputs[rec_path] = (json.dumps(rec, ensure_ascii=False, indent=2) + "\n").encode()
+    created = []
+    try:
+        for target, body in outputs.items():
+            with target.open("xb") as stream:
+                created.append(target)
+                stream.write(body)
+            print(" ", target.relative_to(ROOT))
+        print("4) 사이트 생성 및 기사·이미지·사이트맵 검사")
+        r = subprocess.run([sys.executable, str(ROOT / "build.py")], capture_output=True, text=True, encoding="utf-8")
+        if r.returncode:
+            raise ValueError(r.stdout + r.stderr)
+    except (OSError, ValueError) as exc:
+        for target in reversed(created):
+            target.unlink(missing_ok=True)
+        print(f"  오류: 이번 발행에서 만든 파일만 되돌렸습니다. {exc}")
         return 1
     print("  " + r.stdout.strip().splitlines()[-1])
     data["status"] = "published"
@@ -172,10 +194,9 @@ def main(argv=None):
         print(f"  멈춤: 발행과 무관한 미반영 커밋 {ahead}개 / 스테이징된 파일이 있어 함께 공개되지 않도록 커밋·push 하지 않았습니다.")
         print("  발행 파일은 만들어 두었습니다(images/, content/published/). 사용자 확인 뒤 push 하세요.")
         return 5
-    git("add", str(img_path.relative_to(ROOT)), str(rec_path.relative_to(ROOT)))
-    if rec.get("discover_image"):
-        git("add", "--", rec["discover_image"])
-    git("commit", "-m", f"발행: {data['name']} — {data['article_title']} ({data['published_at']})")
+    paths = [target.relative_to(ROOT).as_posix() for target in outputs]
+    git("add", "--", *paths)
+    git("commit", "-m", f"발행: {data['name']} — {data['article_title']} ({data['published_at']})", "--", *paths)
     git("push", "origin", "main")
     sha = git("rev-parse", "HEAD")
     print(f"  {sha[:7]} push 완료")

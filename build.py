@@ -111,6 +111,8 @@ def load() -> tuple[dict, list[dict]]:
                 raise ValueError(f"{key} · 발행 파일과 가로 이미지 등록부 충돌")
             rec.update(extra)
         problems = editorial.review_errors(rec, ROOT)
+        if "--content" not in sys.argv and key not in approved:
+            problems.extend(editorial.publication_errors(rec, ROOT))
         if problems:
             errors.extend(f"{f.name} · {msg}" for msg in problems)
             rec.pop("discover_image", None)

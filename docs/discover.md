@@ -25,3 +25,27 @@
 ## 별도 배포용 가로 이미지
 
 기존 기사에 추가하는 공유용 파일은 편집 승인 후 `content/discover.json`에 `YYYY-MM-DD-slug`별로 기록한다. 각 항목은 `discover_image`와 `discover_review`만 허용한다. 본문 인포그래픽과 허브 대표 이미지, 기사 작성일·수정일은 원본을 유지한다. 사진의 원문과 출처, 변경 사항, 적용 라이선스를 본문 제작 정보에 표시한다. 공개 사진을 재사용할 수 없는 경우 해당 기사의 수치에 맞춰 새 도해를 제작한다. 도해와 배포용 배치는 자동화 도구를 사용해 구성하며 얼굴이나 신체를 새로 만들지 않는다. 검토 전 시안과 개인 자료는 공개 저장소에 두지 않는다.
+
+## 신규 발행 전 검수
+
+1. 기존 `python scripts/preview.py <key>` 또는 제작 화면으로 인포그래픽 미리보기를 만든다. 원본과 허브 이미지는 정사각형을 유지한다.
+2. 권리와 출처를 확인한 뒤 공개할 정보만 `content/drafts/<key>/credit.json`에 작성한다. 필수 항목은 `source_url`(원문 웹 주소), `credit`(저작자 및 변경 표기), `rights`(`owned`, `permission`, `licensed`, `public-domain` 중 하나), `rights_evidence`(허용 범위와 근거), `alt`(이미지 설명)다. 해당하면 `license_url`에 CC BY 또는 BY-SA 라이선스 원문을 넣는다. 공개에 부적절한 인증 값이나 허가서 원본, 연락처를 넣지 않는다.
+3. 기사에 맞는 다음 방법 중 하나를 선택한다. 아래 명령의 `<key>`와 `<SHA256>`은 실제 값으로 바꾼다.
+
+```text
+python scripts/discover.py <key> --image 공유용.png --review content/drafts/<key>/credit.json
+python scripts/discover.py <key> --metric left-middle --review content/drafts/<key>/credit.json
+```
+
+첫 명령은 별도 JPEG 또는 PNG를 확대하거나 자르지 않고 그대로 쓴다. 둘째 명령은 가로 재편집·배포가 허용된 기존 배경 제거 사진과 지정한 칸의 원문 수치를 1600×900으로 배치한다. 사진 원본에 없던 얼굴이나 신체를 생성하지 않는다. 수치·단위·제목이 길어 넘치면 다른 수치나 별도 이미지를 사용한다.
+
+4. 초안 폴더의 `discover.png` 또는 `discover.jpg`, `discover-preview.json`과 기존 인포그래픽 및 사이트 미리보기를 사용자에게 함께 보여 준다. 기사 관련성, 인물 잘림, 과도한 텍스트·로고, 출처와 이용 조건을 검토하고 함께 발행한다는 명시적인 승인을 받은 경우에만 해당 검수 때 출력된 지문으로 진행한다. 지문은 전자 서명이 아니며 승인 의사를 대신하지 않는다.
+
+```text
+python scripts/publish.py <key> --dry-run --approve-discover <SHA256>
+python scripts/publish.py <key> --approve --approve-discover <SHA256>
+```
+
+발행 권리 미확인 또는 적합한 이미지 부재 시 `python scripts/discover.py <key> --missing rights-unconfirmed` 또는 `--missing no-suitable-image`로 예외안을 준비할 수 있다. 사용자가 미확보 상태로 발행할 것을 명시적으로 승인한 경우에만 `python scripts/publish.py <key> --approve --approve-missing <SHA256>`을 사용한다. 이때 가로 이미지 미확보로 표시하고 기존 정사각형을 유지한다.
+
+초안·인포그래픽·가로 이미지·출처가 달라지면 다시 검수하고 승인을 받는다. 직접 수정할 때도 같은 검수 절차를 거친다. 기본 빌드가 기사 구조화 데이터, canonical, 이미지 사이트맵 및 승인 지문을 대조한다. 실제 배포 후 상세 HTML과 이미지 원본, 사이트맵, 허브 API를 확인한다. 검수 도입 전 발행된 2026년 12월 16일 전길남·정경선 두 건은 이전 미확보 상태를 보존한다.

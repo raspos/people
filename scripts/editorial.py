@@ -46,6 +46,55 @@ def valid_size(size):
     return bool(size and size[0] >= 1200 and size[1] > 0 and abs(size[0] * 9 - size[1] * 16) <= 8)
 
 
+
+# These two were already public before mandatory review. No retrospective approvals.
+PREVIOUSLY_MISSING = {"2026-12-16-chon-kil-nam", "2026-12-16-chung-kyung-sun"}
+MISSING_REASONS = ("rights-unconfirmed", "no-suitable-image")
+
+
+def approval_digest(rec: dict, square: bytes) -> str:
+    """One review covers the exact article, infographic, landscape hash, alt text and rights."""
+    import json
+    payload = {k: v for k, v in rec.items() if not k.startswith("_") and k not in
+               {"status", "seq", "image", "discover_approval"}}
+    if isinstance(payload.get("discover_review"), dict):
+        payload["discover_review"] = {k: v for k, v in payload["discover_review"].items()
+                                      if k not in {"approved", "relevant", "minimal_text"}}
+    payload["_square_sha256"] = hashlib.sha256(square).hexdigest()
+    return hashlib.sha256(json.dumps(payload, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def publication_errors(rec: dict, root: Path) -> list[str]:
+    """New public files must retain either the reviewed image or an explicit exception."""
+    key = f"{rec.get('published_at')}-{rec.get('slug')}"
+    if key in PREVIOUSLY_MISSING and not any(k.startswith("discover_") for k in rec):
+        return []
+    exception = rec.get("discover_missing")
+    if (exception is not None and (exception not in MISSING_REASONS or
+                                  "discover_image" in rec or "discover_review" in rec)):
+        return ["가로 이미지 미확보 예외 사유와 승인 대상을 확인하세요"]
+    if exception is None and not (rec.get("discover_image") and rec.get("discover_review")):
+        return ["가로 이미지 검수 및 승인 또는 명시적인 미확보 예외 승인이 필요합니다"]
+    square = root / str(rec.get("image", ""))
+    if (not square.is_file() or square.resolve().parent != (root / "images").resolve() or
+            rec.get("discover_approval") != approval_digest(rec, square.read_bytes())):
+        return ["승인한 초안·인포그래픽·가로 이미지·권리 기록과 다릅니다"]
+    return []
+
+
+def credit_errors(review):
+    errors = []
+    if not web_link(review.get("source_url")) or not all(
+            isinstance(review.get(k), str) and review[k].strip() for k in ("credit", "rights_evidence", "alt")):
+        errors.append("가로 사진 출처, 표기, 권리 근거 및 대체 텍스트가 필요합니다")
+    if review.get("rights") not in ("owned", "licensed", "permission", "public-domain"):
+        errors.append("가로 사진 이용 권한 미확인")
+    if review.get("license_url") and not re.fullmatch(
+            r"https://creativecommons\.org/licenses/by(?:-sa)?/[234]\.0/", str(review["license_url"])):
+        errors.append("가로 이미지 라이선스 URL을 확인하세요")
+    return errors
+
+
 def review_errors(rec: dict, root: Path) -> list[str]:
     errors = []
     changed = modified(rec)
@@ -66,14 +115,7 @@ def review_errors(rec: dict, root: Path) -> list[str]:
         return errors + ["가로 이미지 파일 또는 경로를 확인하세요"]
     if not isinstance(review, dict):
         return errors + ["discover_review 누락"]
-    if not web_link(review.get("source_url")) or not all(
-            isinstance(review.get(k), str) and review[k].strip() for k in ("credit", "rights_evidence", "alt")):
-        errors.append("가로 사진 출처, 표기, 권리 근거 및 대체 텍스트가 필요합니다")
-    if review.get("rights") not in ("owned", "licensed", "permission", "public-domain"):
-        errors.append("가로 사진 이용 권한 미확인")
-    if review.get("license_url") and not re.fullmatch(
-            r"https://creativecommons\.org/licenses/by(?:-sa)?/[234]\.0/", str(review["license_url"])):
-        errors.append("가로 이미지 라이선스 URL을 확인하세요")
+    errors.extend(credit_errors(review))
     if not all(review.get(k) is True for k in ("approved", "relevant", "minimal_text")):
         errors.append("기사 관련성과 과도한 글자·로고 여부를 확인하고 승인하세요")
     if hashlib.sha256(path.read_bytes()).hexdigest() != review.get("sha256"):

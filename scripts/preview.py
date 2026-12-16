@@ -105,7 +105,7 @@ def main(argv=None):
     print("\n제목:", data["article_title"])
     for s in data["description"]:
         print("  ", s)
-    print("\n발행하지 않았습니다. 승인하시면 '승인. 발행해줘'.")
+    print("\n비공개 초안입니다. scripts/discover.py로 가로 이미지와 공개 출처를 준비한 뒤 함께 검토하세요.")
     return 2 if report.get("overflow") else 0
 
 

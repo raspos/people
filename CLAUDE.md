@@ -1,6 +1,6 @@
 # 숫자로 보는 (people.databrew.co.kr) — 작업 원칙
 
-이 프로젝트는 DataBrew 의 인물 인포그래픽 제작·발행 시스템이다.
+이 프로젝트는 databrew 의 인물 인포그래픽 제작·발행 시스템이다.
 사용자와 ChatGPT 가 기획·조사·팩트체크·문구를 맡고, Claude Code 는 제작·기술·발행을 맡는다.
 
 ## 절대 원칙
@@ -18,9 +18,9 @@
 ## 하루 작업 순서 (스킬: `people-daily`)
 1. 입력 JSON(ChatGPT 확정본)과 사진을 받는다 → `python scripts/new_draft.py 입력.json --photo 사진.jpg --credit "…" --rights "…"`
 2. `python scripts/preview.py <YYYY-MM-DD-slug>` → 검사·배경 제거·PNG 렌더·`_preview/` 사이트
-3. PNG 를 열어 사용자에게 보여 주고 수정·승인을 기다린다.
+3. `docs/discover.md`에 따라 `scripts/discover.py`로 별도 가로 이미지와 출처를 준비한다. 정사각형과 가로 이미지, 사이트 미리보기를 사용자에게 함께 보여 주고 수정·승인을 기다린다.
 4. 수정 요청은 `content/drafts/<key>/draft.json` 의 해당 필드만 고친 뒤 2 를 다시 돌린다.
-5. 승인 후에만 `python scripts/publish.py <key> --approve` (최종 PNG → 발행 파일 → 사이트 → 커밋·push → 배포 대기 → 운영 URL 확인).
+5. 두 이미지와 출처 승인 후에만 `python scripts/publish.py <key> --approve --approve-discover <SHA256>` (최종 PNG → 발행 파일 → 사이트 → 커밋·push → 배포 대기 → 운영 URL 확인).
    운영 확인이 실패하면 "발행 완료"라고 보고하지 않는다.
 
 ## 구조

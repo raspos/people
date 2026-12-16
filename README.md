@@ -1,4 +1,4 @@
-# 숫자로 보는 — DataBrew 인물 인포그래픽 연재
+# 숫자로 보는 — databrew 인물 인포그래픽 연재
 
 숫자 여섯 개로 읽는 오늘의 인물. GitHub Pages 에서 도는 정적 사이트(서버·DB 없음).
 
@@ -17,10 +17,13 @@ Claude Code 에 이렇게 말하면 된다(작업 원칙은 `CLAUDE.md`, 순서�
 ```
 python scripts/new_draft.py 입력.json --photo 사진.jpg --credit "사진 출처" --rights "이용 조건"
 python scripts/preview.py 2026-12-05-hong-gildong
-python scripts/publish.py 2026-12-05-hong-gildong --approve      # 승인 후에만
+python scripts/discover.py 2026-12-05-hong-gildong --image 공유용.png --review 공개출처.json
+python scripts/publish.py 2026-12-05-hong-gildong --approve --approve-discover <SHA256>  # 두 이미지 승인 후에만
 python studio/server.py                                           # 제작 화면 http://127.0.0.1:8792/
 python -m unittest discover tests                                 # 시험
 ```
+
+가로 이미지의 출처·권리 기록, 기존 사진 활용 및 미확보 시 별도 승인 방법은 [Discover 검수](docs/discover.md#신규-발행-전-검수)를 따른다.
 
 입력 형식은 `schemas/person.schema.json`, 편집 원칙은 `docs/editorial.md`.
 

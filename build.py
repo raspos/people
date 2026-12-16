@@ -96,9 +96,20 @@ def load() -> tuple[dict, list[dict]]:
     site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
     site["site_url"] = site["site_url"].rstrip("/")
     files = sorted(content_dir().glob("*.json"))
+    # A separate approval register preserves the original publication records and dates.
+    register = ROOT / "content" / "discover.json"
+    approved = json.loads(register.read_text(encoding="utf-8")) if register.exists() else {}
     raw, errors, warnings, seen = [], [], [], set()
     for f in files:
         rec = json.loads(f.read_text(encoding="utf-8"))
+        key = f"{rec.get('published_at')}-{rec.get('slug')}"
+        if key in approved:
+            extra = approved[key]
+            if not isinstance(extra, dict) or set(extra) != {"discover_image", "discover_review"}:
+                raise ValueError(f"{key} · 가로 이미지 등록부 형식 오류")
+            if any(rec.get(k) and rec[k] != extra[k] for k in extra):
+                raise ValueError(f"{key} · 발행 파일과 가로 이미지 등록부 충돌")
+            rec.update(extra)
         problems = editorial.review_errors(rec, ROOT)
         if problems:
             errors.extend(f"{f.name} · {msg}" for msg in problems)

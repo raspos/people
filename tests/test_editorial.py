@@ -77,5 +77,21 @@ class EditorialTest(unittest.TestCase):
                        page.replace("<head>", '<head><link rel="canonical" href="/">')):
             with self.assertRaises(ValueError):
                 check_articles.check(site, item, broken)
+        files = {item["_path"]: page.encode(), path: b"stale"}
+        if item.get("_discover_size"):
+            wide = item["discover_image"]
+            files[wide] = (build.ROOT / wide).read_bytes()
         with self.assertRaisesRegex(ValueError, "image bytes"):
-            check_articles.verify_article(site, item, {item["_path"]: page.encode(), path: b"stale"}.__getitem__)
+            check_articles.verify_article(site, item, files.__getitem__)
+
+    def test_approved_wide_previews_keep_public_image_and_credit(self):
+        site, items = build.load()
+        for i, item in enumerate(items):
+            if not item.get("_discover_size"):
+                continue
+            page = build.build_person(site, items, i)
+            review = item["discover_review"]
+            self.assertIn('src="../../../../' + item["image"] + '"', page)
+            if review.get("license_url"):
+                self.assertIn('href="' + review["license_url"] + '" rel="license noreferrer"', page)
+            self.assertEqual(build.article_images(site, item)[0], site["site_url"] + "/" + item["discover_image"])

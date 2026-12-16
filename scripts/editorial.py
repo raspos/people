@@ -71,6 +71,9 @@ def review_errors(rec: dict, root: Path) -> list[str]:
         errors.append("가로 사진 출처, 표기, 권리 근거 및 대체 텍스트가 필요합니다")
     if review.get("rights") not in ("owned", "licensed", "permission", "public-domain"):
         errors.append("가로 사진 이용 권한 미확인")
+    if review.get("license_url") and not re.fullmatch(
+            r"https://creativecommons\.org/licenses/by(?:-sa)?/[234]\.0/", str(review["license_url"])):
+        errors.append("가로 이미지 라이선스 URL을 확인하세요")
     if not all(review.get(k) is True for k in ("approved", "relevant", "minimal_text")):
         errors.append("기사 관련성과 과도한 글자·로고 여부를 확인하고 승인하세요")
     if hashlib.sha256(path.read_bytes()).hexdigest() != review.get("sha256"):
@@ -92,7 +95,13 @@ def details(site, it):
         lines.append("<li>초기 발행본으로 개별 원문 링크와 기준일 기록이 없습니다.</li>")
     if it.get("_discover_size"):
         review = it["discover_review"]
-        lines.append(f'<li>가로 사진 <a href="{esc(review["source_url"])}" rel="noreferrer">{esc(review["credit"])}</a></li>')
+        terms = ""
+        if review.get("license_url"):
+            terms = f' · <a href="{esc(review["license_url"])}" rel="license noreferrer">라이선스</a>'
+        credit = esc(review["credit"])
+        if review["source_url"] != site["site_url"] + "/" + it["_path"]:
+            credit = f'<a href="{esc(review["source_url"])}" rel="noreferrer">{credit}</a>'
+        lines.append(f'<li>가로 이미지 · {credit}{terms} · {esc(review.get("rights_evidence", ""))}</li>')
     else:
         lines.append("<li>Discover·SNS 가로 이미지 미확보</li>")
     verification = it.get("verification") or "별도 검증 기록 없음"

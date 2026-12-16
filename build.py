@@ -333,7 +333,8 @@ def build_index(site, items):
                      "url": abs_url(site, i), "datePublished": i["date"]} for i in items[:50]],
     }
     ld_text = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
-    extra = f'<script type="application/ld+json">{ld_text}</script>\n'
+    extra = '<meta name="naver-site-verification" content="ee0a7b3e9cfeb947d589ad63db5437712b10835c" />\n'
+    extra += f'<script type="application/ld+json">{ld_text}</script>\n'
     page = head(site, title=f"{site['title']} | {site['subtitle']}", desc=desc, url=site["site_url"] + "/",
                 image=og, img_size=(1200, 630), rel="", extra=extra)
     more_hidden = "" if len(items) > PAGE_SIZE else " hidden"

@@ -24,6 +24,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: python build.py
+      - name: Add site-specific IndexNow proof to Pages artifact
+        env:
+          NAVER_INDEXNOW_KEY: ${{ secrets.NAVER_INDEXNOW_KEY }}
+        run: |
+          if [ -n "$NAVER_INDEXNOW_KEY" ]; then
+            python scripts/indexnow.py --proof
+          else
+            echo "::warning::IndexNow ownership proof not configured"
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -36,3 +45,27 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: deploy
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    # A submission error must not turn a successful publication into a failed release.
+    continue-on-error: true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_indexnow.py
+      - name: Verify public release, then notify Naver only of changed content
+        env:
+          BEFORE: ${{ github.event.before }}
+          NAVER_INDEXNOW_KEY: ${{ secrets.NAVER_INDEXNOW_KEY }}
+        run: python scripts/indexnow.py --notify

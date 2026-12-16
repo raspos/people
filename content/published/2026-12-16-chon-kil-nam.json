@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "name": "전길남",
+  "slug": "chon-kil-nam",
+  "published_at": "2026-12-16",
+  "category": "society",
+  "subtitle": "대한민국을 인터넷으로 연결한 남자, 44년 만의 국가 예우",
+  "article_title": "대한민국을 인터넷으로 연결한 남자, 44년 만의 국가 예우",
+  "description": [
+    "1982년 5월, 서울대와 구미 전자기술연구소의 컴퓨터가 처음 인터넷 방식으로 연결됐습니다.",
+    "그 연결을 이끈 전길남 박사가 15일 과학기술유공자로 새로 지정됐습니다.",
+    "넥슨 김정주 등 그의 연구실 제자들은 한국 IT 산업의 1세대가 됐습니다."
+  ],
+  "keywords": [
+    "전길남",
+    "한국 인터넷의 아버지",
+    "SDN",
+    "과학기술유공자",
+    "인터넷 명예의 전당",
+    "KAIST"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "한국 최초 인터넷",
+      "value": "1982",
+      "unit": "년",
+      "lines": [
+        "서울대–구미 전자기술연구소",
+        "TCP/IP 연결(SDN) 개통"
+      ],
+      "source_ids": [
+        "k1",
+        "k2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "첫 연결 속도",
+      "value": "1.2",
+      "unit": "kbps",
+      "lines": [
+        "1982년 첫 연결 속도",
+        "1초에 약 150자를 보내는 수준"
+      ],
+      "source_ids": [
+        "k1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "인터넷 명예의 전당",
+      "value": "2012",
+      "unit": "년",
+      "lines": [
+        "명예의 전당 출범 첫해 헌액",
+        "(아시아 최초 인터넷 구축 공로)"
+      ],
+      "source_ids": [
+        "k2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "NASA 연구원",
+      "value": "3년 6개월",
+      "unit": "",
+      "lines": [
+        "박사 학위 뒤 NASA 제트추진연구소",
+        "근무하다 1979년 귀국"
+      ],
+      "source_ids": [
+        "k1"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "국가 예우",
+      "value": "44",
+      "unit": "년",
+      "lines": [
+        "1982년 인터넷 개통부터",
+        "2026년 과학기술유공자 지정까지"
+      ],
+      "source_ids": [
+        "k1",
+        "k3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "과학기술유공자",
+      "value": "101",
+      "unit": "명",
+      "lines": [
+        "역대 대한민국 과학기술유공자",
+        "(2026년 신규 6명 포함)"
+      ],
+      "source_ids": [
+        "k3",
+        "k4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/chon-kil-nam-20261216.jpg",
+    "cutout": "portraits/cutouts/chon-kil-nam-20261216.png",
+    "credit": "daumdna / Wikimedia Commons, CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chon_Kil-Nam_and_Song_Jae-Kyung.jpg",
+    "usage_rights": "CC BY 2.0(https://creativecommons.org/licenses/by/2.0/) — 저작자 표시 시 편집·게시 허용. 2012-10-12 Daum DevOn 2012 대담(Flickr daumdna 원본). 변경: 인물 부분 자르기·배경 제거·발밑 배경 조각 지움",
+    "layout": {
+      "scale": 0.8,
+      "offset_x": -45,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "k1",
+      "name": "전자신문 — 1982년 5월 SDN 개통·1.2kbps·NASA JPL 3년 6개월·1979년 귀국",
+      "url": "https://www.etnews.com/20230509000178",
+      "as_of": "2023-05-09"
+    },
+    {
+      "id": "k2",
+      "name": "Internet Hall of Fame — Kilnam Chon, 2012 Inductee(first Internet in Asia, SDN 1982)",
+      "url": "https://www.internethalloffame.org/inductee/kilnam-chon/",
+      "as_of": "2012-04-23"
+    },
+    {
+      "id": "k3",
+      "name": "지디넷코리아 — 과기정통부, 과학기술유공자 6명 신규 지정(누적 101명)",
+      "url": "https://zdnet.co.kr/view/?no=20261215133639",
+      "as_of": "2026-12-15"
+    },
+    {
+      "id": "k4",
+      "name": "헤럴드경제 — 2026 과학기술유공자 신규 지정",
+      "url": "https://biz.heraldcorp.com/article/10969731",
+      "as_of": "2026-12-15"
+    }
+  ],
+  "source_line": "과학기술정보통신부(지디넷코리아), 인터넷 명예의 전당, 전자신문",
+  "featured": true,
+  "status": "published",
+  "image": "images/chon-kil-nam-20261216.png",
+  "seq": 25
+}

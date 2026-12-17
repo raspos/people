@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "name": "조원태",
+  "slug": "cho-won-tae",
+  "published_at": "2026-12-17",
+  "category": "economy",
+  "subtitle": "할아버지 8대에서 손자 230대로…통합 대한항공 시대를 연 조원태",
+  "article_title": "할아버지 8대에서 손자 230대로…통합 대한항공 시대를 연 조원태",
+  "description": [
+    "아시아나항공을 품은 통합 대한항공이 17일 출범했습니다.",
+    "인수를 결의한 지 6년 1개월, 할아버지가 항공기 8대로 시작한 회사를 손자가 약 230대 규모로 키웠습니다.",
+    "코로나19 위기와 경영권 분쟁을 넘어 온 결과입니다. 193㎝로 알려진 장신으로, 9년간 한국배구연맹 총재를 맡기도 했습니다."
+  ],
+  "keywords": [
+    "조원태",
+    "대한항공",
+    "아시아나항공",
+    "통합 대한항공",
+    "한진그룹",
+    "한진칼"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "인수 결의부터 통합까지",
+      "value": "6년 1개월",
+      "unit": "",
+      "lines": [
+        "2020.11.16 아시아나 인수 결의 →",
+        "2026.12.17 통합 대한항공 출범"
+      ],
+      "source_ids": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "할아버지의 항공기",
+      "value": "8",
+      "unit": "대",
+      "lines": [
+        "1969년 조중훈 창업주 인수 당시",
+        "(제트기 1대) → 통합 후 약 230대"
+      ],
+      "source_ids": [
+        "w3",
+        "w2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "경영권 분쟁",
+      "value": "56.67",
+      "unit": "%",
+      "lines": [
+        "2020.3.27 한진칼 주총",
+        "조원태 사내이사 재선임 찬성률"
+      ],
+      "source_ids": [
+        "w4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "배구 총재",
+      "value": "9",
+      "unit": "년",
+      "lines": [
+        "한국배구연맹 총재(2017.7~2026.6)",
+        "재임 중 대한항공 첫 우승(2018)"
+      ],
+      "source_ids": [
+        "w8",
+        "w9"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "여객기에 화물만",
+      "value": "1만",
+      "unit": "회",
+      "lines": [
+        "화물 전용 여객기 운항(2021.8.1 달성)",
+        "1년 5개월간 65개 노선 40만t"
+      ],
+      "source_ids": [
+        "w5",
+        "w6"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "아시아나 인수 대금",
+      "value": "1조5000억",
+      "unit": "원",
+      "lines": [
+        "2024.12.12 아시아나 신주 인수",
+        "지분 63.88% 확보"
+      ],
+      "source_ids": [
+        "w7"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/cho-won-tae-20261217.jpg",
+    "cutout": "portraits/cutouts/cho-won-tae-20261217.png",
+    "credit": "jae joon lee / Korean Air, Wikimedia Commons, CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Walter_Cho_photo.jpg",
+    "usage_rights": "CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/) — 저작자 표시·동일조건, 편집·게시 허용. 대한항공 제공 사진, 위키미디어 공용 VRT 허가 확인 파일(2019-11-28). 변경: 배경 제거",
+    "layout": {
+      "scale": 0.62,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "name": "더팩트 — 대한항공·한진칼 이사회, 아시아나 인수 결의",
+      "url": "https://news.tf.co.kr/read/economy/1824874.htm",
+      "as_of": "2020-11-16"
+    },
+    {
+      "id": "w2",
+      "name": "아시아경제 — 통합 대한항공 출범(6년1개월·약 230대·2만8100명·41개국 126개 도시·14개 경쟁당국)",
+      "url": "https://view.asiae.co.kr/article/2026121614524405611",
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "w3",
+      "name": "한국민족문화대백과 — 대한항공(1969년 제트기 1대·프로펠러기 7대)",
+      "url": "https://encykorea.aks.ac.kr/Article/E0015232",
+      "as_of": "1969-03-01"
+    },
+    {
+      "id": "w4",
+      "name": "KPI뉴스 — 한진칼 주총, 조원태 사내이사 재선임 찬성 56.67%",
+      "url": "https://kpinews.kr/newsView/179546087298943",
+      "as_of": "2020-03-27"
+    },
+    {
+      "id": "w5",
+      "name": "대한항공 뉴스룸 — 화물전용 여객기 1만회 운항",
+      "url": "https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%ed%99%94%eb%ac%bc%ec%a0%84%ec%9a%a9-%ec%97%ac%ea%b0%9d%ea%b8%b0-1%eb%a7%8c%ed%9a%8c-%ec%9a%b4%ed%95%ad/",
+      "as_of": "2021-08-02"
+    },
+    {
+      "id": "w6",
+      "name": "데일리안 — 조원태, 여객기를 화물기로 활용하는 역발상",
+      "url": "https://www.dailian.co.kr/news/view/918376/",
+      "as_of": "2020-09-09"
+    },
+    {
+      "id": "w7",
+      "name": "아시아나항공 사업보고서(KIND) — 대한항공 131,578,947주·63.88%",
+      "url": "https://kind.krx.co.kr/external/2025/03/18/000965/20250318004488/11011.htm",
+      "as_of": "2024-12-12"
+    },
+    {
+      "id": "w8",
+      "name": "뉴데일리 — 조원태 KOVO 총재 9년 임기 마무리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/07/03/2026070300069.amp.html",
+      "as_of": "2026-07-03"
+    },
+    {
+      "id": "w9",
+      "name": "서울신문 — 대한항공, V리그 출범 14년 만에 첫 챔프전 우승",
+      "url": "https://m.seoul.co.kr/news/2018/03/30/20180330500122",
+      "as_of": "2018-03-30"
+    }
+  ],
+  "source_line": "대한항공, 아시아나항공 사업보고서, 아시아경제, KPI뉴스, 한국배구연맹(뉴데일리)",
+  "featured": true,
+  "status": "published",
+  "image": "images/cho-won-tae-20261217.png",
+  "seq": 27,
+  "discover_image": "images/discover-cho-won-tae-20261217.png",
+  "discover_review": {
+    "source_url": "https://commons.wikimedia.org/wiki/File:Walter_Cho_photo.jpg",
+    "credit": "jae joon lee / Korean Air, Wikimedia Commons, CC BY-SA 4.0 — 배경 제거·배치 변경",
+    "rights": "licensed",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "위키미디어 공용 CC BY-SA 4.0 파일(대한항공 제공, VRT 허가 확인). 저작자 표시·동일조건으로 편집·게시 허용",
+    "alt": "짙은 정장 차림의 조원태 한진그룹 회장과 '할아버지의 항공기 8대' 문구",
+    "sha256": "a916c6bb2ecbbb34bbd01ff57e424c4a26e0ab5c692de5852c64fbf507837545",
+    "approved": true,
+    "relevant": true,
+    "minimal_text": true
+  },
+  "discover_approval": "94f33a9fd73b5839ca7f2161454a91ec860f1d7f3f4f42aac818681378f03214"
+}

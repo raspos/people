@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "name": "김길리",
+  "slug": "kim-gilli",
+  "published_at": "2026-12-17",
+  "category": "sports",
+  "subtitle": "0.374초, 우상 최민정을 넘어선 김길리",
+  "article_title": "0.374초, 우상 최민정을 넘어선 김길리",
+  "description": [
+    "쇼트트랙 김길리가 16일 제15회 MBN 여성스포츠대상 대상을 받았습니다.",
+    "밀라노 올림픽 1500m 결승에서 어릴 적 우상 최민정을 0.374초 차로 앞섰고, 계주 금메달까지 더해 2관왕에 올랐습니다.",
+    "한 해를 대상으로 마무리했습니다."
+  ],
+  "keywords": [
+    "김길리",
+    "쇼트트랙",
+    "밀라노 코르티나 올림픽",
+    "최민정",
+    "MBN 여성스포츠대상",
+    "1500m"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "우상을 넘어선 차이",
+      "value": "0.374",
+      "unit": "초",
+      "lines": [
+        "2026 올림픽 1500m 결승",
+        "최민정과의 차이(2분32초076, 금)"
+      ],
+      "source_ids": [
+        "g1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "스케이트 시작",
+      "value": "1",
+      "unit": "학년",
+      "lines": [
+        "초등학교 1학년 때 집 근처",
+        "한국체대 쇼트트랙 특강으로 입문"
+      ],
+      "source_ids": [
+        "g2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "세계랭킹 1위",
+      "value": "1211",
+      "unit": "점",
+      "lines": [
+        "2023~24 ISU 월드컵 종합 1위",
+        "(2위와 31점 차) 첫 크리스털 글로브"
+      ],
+      "source_ids": [
+        "g3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "우상과 함께",
+      "value": "12",
+      "unit": "년",
+      "lines": [
+        "2014년 함께 사진 찍은 최민정·심석희와",
+        "2026년 올림픽 계주 금메달"
+      ],
+      "source_ids": [
+        "g4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "계주 역전",
+      "value": "2",
+      "unit": "바퀴",
+      "lines": [
+        "올림픽 3000m 계주 결승, 2바퀴 남기고",
+        "선두 폰타나(이탈리아) 추월해 금"
+      ],
+      "source_ids": [
+        "g4",
+        "g5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "첫 올림픽 메달",
+      "value": "3",
+      "unit": "개",
+      "lines": [
+        "1500m·계주 금, 1000m 동",
+        "한국 선수단 2관왕·MVP"
+      ],
+      "source_ids": [
+        "g1",
+        "g6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-gilli-20261217.jpg",
+    "cutout": "portraits/cutouts/kim-gilli-20261217.png",
+    "credit": "대한민국 정부(Republic of Korea) / Wikimedia Commons, CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_hosts_luncheon_to_celebrate_Olympic_national_team_(55130312407).jpg",
+    "usage_rights": "CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/) — 저작자 표시·동일조건, 편집·게시 허용. 2026-03-05 이재명 대통령 올림픽 선수단 오찬(정부 Flickr). 변경: 인물 부분 자르기·배경 제거",
+    "layout": {
+      "scale": 0.54,
+      "offset_x": 8,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "g1",
+      "name": "뉴시스 — 김길리 1500m 금(2분32초076), 최민정 은(2분32초450)",
+      "url": "https://www.newsis.com/view/NISX20260221_0003520886",
+      "as_of": "2026-02-21"
+    },
+    {
+      "id": "g2",
+      "name": "헤럴드경제 — 초등 1학년 때 한국체대 쇼트트랙 특강으로 시작",
+      "url": "https://www.heraldk.com/article/2026021604474121206",
+      "as_of": "2026-02-16"
+    },
+    {
+      "id": "g3",
+      "name": "MHN스포츠 — 2023~24 월드컵 랭킹 총점 1,211점 종합 1위",
+      "url": "https://v.daum.net/v/20240219114719021",
+      "as_of": "2024-02-19"
+    },
+    {
+      "id": "g4",
+      "name": "뉴시스 — 여자 3000m 계주 금(최민정·김길리·노도희·심석희)",
+      "url": "https://www.newsis.com/view/NISX20260219_0003517771",
+      "as_of": "2026-02-19"
+    },
+    {
+      "id": "g5",
+      "name": "뉴시스 — 김길리, 2위에서 배턴 받아 폰타나 추월",
+      "url": "https://www.newsis.com/view/NISX20260219_0003517775",
+      "as_of": "2026-02-19"
+    },
+    {
+      "id": "g6",
+      "name": "뉴시스 — 대한체육회, 김길리 선수단 MVP 선정",
+      "url": "https://www.newsis.com/view/NISX20260222_0003521652",
+      "as_of": "2026-02-22"
+    },
+    {
+      "id": "g7",
+      "name": "뉴스1 — 제15회 MBN여성스포츠대상 김길리 대상",
+      "url": "https://www.news1.kr/sports/general-sport/6388941",
+      "as_of": "2026-12-16"
+    }
+  ],
+  "source_line": "뉴시스, 헤럴드경제, MHN스포츠, 뉴스1",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-gilli-20261217.png",
+  "seq": 28,
+  "discover_image": "images/discover-kim-gilli-20261217.png",
+  "discover_review": {
+    "source_url": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_hosts_luncheon_to_celebrate_Olympic_national_team_(55130312407).jpg",
+    "credit": "대한민국 정부(Republic of Korea) / Wikimedia Commons, CC BY-SA 4.0 — 인물 부분 자르기·배경 제거·배치 변경",
+    "rights": "licensed",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "위키미디어 공용 CC BY-SA 4.0 파일(대한민국 정부 Flickr, 2026-03-05 올림픽 선수단 오찬). 저작자 표시·동일조건으로 편집·게시 허용",
+    "alt": "올림픽 대표팀 흰 단복을 입은 쇼트트랙 김길리 선수와 '우상을 넘어선 차이 0.374초' 문구",
+    "sha256": "0a2747d301d183f83397ef784630ebe62ccfd2eeafd169b8552455a7aa40cdaa",
+    "approved": true,
+    "relevant": true,
+    "minimal_text": true
+  },
+  "discover_approval": "a91c50be6cb83c7eae5aaf8bf50d99eeb7096713f839ab062ca501838e6c8063"
+}

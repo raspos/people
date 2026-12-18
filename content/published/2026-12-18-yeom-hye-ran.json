@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "name": "염혜란",
+  "slug": "yeom-hye-ran",
+  "published_at": "2026-12-18",
+  "category": "culture",
+  "subtitle": "연봉 1000만원 연극배우에서 여우주연상까지, 염혜란의 26년",
+  "article_title": "연봉 1000만원 연극배우에서 여우주연상까지, 염혜란의 26년",
+  "description": [
+    "염혜란이 17일 제13회 한국영화제작가협회상에서 영화 '내 이름은'으로 여우주연상을 받았습니다.",
+    "연극 데뷔 26년, 1년 내내 공연해도 연봉 1000만원이 안 되던 시절을 지나왔습니다.",
+    "'살인의 추억' 소현 엄마로 영화에 데뷔한 지 23년 만입니다."
+  ],
+  "keywords": [
+    "염혜란",
+    "내 이름은",
+    "한국영화제작가협회상",
+    "살인의 추억",
+    "폭싹 속았수다",
+    "백상예술대상"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "연극 데뷔부터 주연상까지",
+      "value": "26",
+      "unit": "년",
+      "lines": [
+        "2000년 연극 '최선생' 데뷔 →",
+        "2026.12.17 제작가협회상 여우주연상"
+      ],
+      "source_ids": [
+        "y1",
+        "y2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "연극배우 시절 연봉",
+      "value": "1000만",
+      "unit": "원",
+      "lines": [
+        "1년 내내 쉬지 않고 공연했지만",
+        "1000만원이 안 됐다(유퀴즈 2026.3.18)"
+      ],
+      "source_ids": [
+        "y3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "영화 데뷔",
+      "value": "2003",
+      "unit": "년",
+      "lines": [
+        "연극 '이'를 본 봉준호 감독 제안으로",
+        "'살인의 추억' 소현 엄마 역"
+      ],
+      "source_ids": [
+        "y4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "충칭 훠궈집 지배인",
+      "value": "400",
+      "unit": "인분",
+      "lines": [
+        "JTBC '가브리엘'(2024)에서 직원들 위해",
+        "2시간 만에 오삼불고기 400인분"
+      ],
+      "source_ids": [
+        "y5",
+        "y6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "백상 여자 조연상",
+      "value": "2",
+      "unit": "년 연속",
+      "lines": [
+        "2024 '마스크걸' 김경자 →",
+        "2025 '폭싹 속았수다' 전광례"
+      ],
+      "source_ids": [
+        "y7",
+        "y8"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "'내 이름은'의 두 시간",
+      "value": "49",
+      "unit": "년",
+      "lines": [
+        "1949년 제주 4·3과 1998년을 잇는",
+        "어머니 정순 역(베를린영화제 초청)"
+      ],
+      "source_ids": [
+        "y9"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/yeom-hye-ran-20261218.jpg",
+    "cutout": "portraits/cutouts/yeom-hye-ran-20261218.png",
+    "credit": "대한민국 정부(문화체육관광부 이정우), Flickr·Wikimedia Commons, CC BY-SA 4.0 — 배경 제거",
+    "source_url": "https://www.flickr.com/photos/koreanet/55183301008/",
+    "usage_rights": "CC BY-SA 4.0",
+    "layout": {
+      "scale": 0.8,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "y1",
+      "name": "한국교육신문 — 국어 교사 꿈꾸다 글로벌 배우 등극한 염혜란",
+      "url": "https://hangyo.com/mobile/article.html?no=107308",
+      "as_of": "2025-04-01"
+    },
+    {
+      "id": "y2",
+      "name": "이투데이 — 한국영화제작가협회상 작품상 '암살자(들)'…유해진·염혜란 주연상",
+      "url": "https://www.etoday.co.kr/news/view/2654622",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "y3",
+      "name": "뉴시스 — 염혜란, 유 퀴즈 온 더 블럭 출연(연극 시절 연봉)",
+      "url": "https://mobile.newsis.com/view/NISX20260319_0003555102",
+      "as_of": "2026-03-18"
+    },
+    {
+      "id": "y4",
+      "name": "더팩트 — '마스크걸' 염혜란 [TF확대경]",
+      "url": "https://news.tf.co.kr/read/ogmeta/2038893.htm",
+      "as_of": "2023-08-23"
+    },
+    {
+      "id": "y5",
+      "name": "뉴시스 — 염혜란, 400인분 요리 도전(가브리엘)",
+      "url": "https://www.newsis.com/view/NISX20240725_0002825479",
+      "as_of": "2024-07-25"
+    },
+    {
+      "id": "y6",
+      "name": "엑스포츠뉴스 — 염혜란, 훠궈 식당 직원 위해 400인분 요리",
+      "url": "https://www.xportsnews.com/article/1886834",
+      "as_of": "2024-07-26"
+    },
+    {
+      "id": "y7",
+      "name": "엘르 — 제61회 백상예술대상 수상자",
+      "url": "https://www.elle.co.kr/article/1881241",
+      "as_of": "2025-05-05"
+    },
+    {
+      "id": "y8",
+      "name": "경향신문 — 제61회 백상예술대상 '폭싹 속았수다' 4관왕",
+      "url": "https://www.khan.co.kr/article/202505060151001",
+      "as_of": "2025-05-06"
+    },
+    {
+      "id": "y9",
+      "name": "머니투데이 — '내 이름은', 염혜란의 열연으로 어루만진 시대의 상흔",
+      "url": "https://www.mt.co.kr/entertainment/2026/04/02/2026040216587269055",
+      "as_of": "2026-04-02"
+    }
+  ],
+  "source_line": "한국영화제작가협회, tvN 유 퀴즈 온 더 블럭, JTBC, 백상예술대상",
+  "featured": true,
+  "status": "published",
+  "image": "images/yeom-hye-ran-20261218.png",
+  "seq": 30,
+  "discover_image": "images/discover-yeom-hye-ran-20261218.png",
+  "discover_review": {
+    "source_url": "https://www.flickr.com/photos/koreanet/55183301008/",
+    "credit": "대한민국 정부(문화체육관광부 이정우), Flickr·Wikimedia Commons, CC BY-SA 4.0 — 배경 제거·배치 변경",
+    "rights": "licensed",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_evidence": "대한민국 정부 공식 플리커(koreanet) 사진, 위키미디어 공용에 CC BY-SA 4.0으로 등록(File:Yeom_Hye-ran.jpg). 저작자 표시·동일조건으로 편집·게시 허용",
+    "alt": "흰 블라우스에 검은 치마 차림으로 손을 흔드는 배우 염혜란과 '연극 데뷔부터 주연상까지 26년' 문구",
+    "sha256": "a5deb0dd011f0508450637e1a1d095d8501a4ba8f176834d15e1024e52ef7c4d",
+    "approved": true,
+    "relevant": true,
+    "minimal_text": true
+  },
+  "discover_approval": "8ed94504d60a037d3cddfad5654ccc5ee1b197c93a9220338ad4eaf5de60d58f"
+}

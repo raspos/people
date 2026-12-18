@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "name": "신현송",
+  "slug": "shin-hyun-song",
+  "published_at": "2026-12-18",
+  "category": "economy",
+  "subtitle": "“심장을 몸에서 분리하는 것” 한국은행 총재 신현송",
+  "article_title": "“심장을 몸에서 분리하는 것” 한국은행 총재 신현송",
+  "description": [
+    "신현송 한국은행 총재가 16일 직원들에게 보낸 글에서 본점 지방 이전을 “심장을 몸에서 분리하는 것”에 빗댔습니다.",
+    "한은은 세종 이전에 1조원 안팎, 신축에만 최소 8년이 든다고 추산했습니다.",
+    "2005년 금융 위험을 짚었던 경제학자는 BIS에서 12년을 보냈습니다."
+  ],
+  "keywords": [
+    "신현송",
+    "한국은행",
+    "한은 지방 이전",
+    "기준금리",
+    "BIS",
+    "한은금융망"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "세종 이전 비용(한은 추산)",
+      "value": "1조",
+      "unit": "원",
+      "lines": [
+        "부지·건설·IT센터·금고 9600억~1조원+",
+        "건물 신축만 최소 8년(2026.12.17)"
+      ],
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "기준금리",
+      "value": "3.25",
+      "unit": "%",
+      "lines": [
+        "취임(2026.4.21) 당시 2.50% →",
+        "7·8·11월 금통위 세 차례 인상"
+      ],
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "위기 경고",
+      "value": "2005",
+      "unit": "년",
+      "lines": [
+        "잭슨홀 회의, 라잔 논문 토론자로",
+        "금융 혁신이 키운 위험 짚어"
+      ],
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "영국으로",
+      "value": "9",
+      "unit": "살",
+      "lines": [
+        "1959년 대구 출생, 아버지 직장 따라",
+        "영국행 → 옥스퍼드 경제학 박사(1988)"
+      ],
+      "source_ids": [
+        "s7"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "하루 결제액(한은금융망)",
+      "value": "723조3000억",
+      "unit": "원",
+      "lines": [
+        "2025년 일평균 원화자금 결제",
+        "전년보다 17.2% 증가"
+      ],
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "국제결제은행(BIS)",
+      "value": "12",
+      "unit": "년",
+      "lines": [
+        "2014.5 경제고문 겸 조사국장 →",
+        "2026.4 한국은행 총재 취임"
+      ],
+      "source_ids": [
+        "s9",
+        "s10"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/shin-hyun-song-20261218.jpg",
+    "cutout": "portraits/cutouts/shin-hyun-song-20261218.png",
+    "credit": "한국은행 제공 — 배경 제거",
+    "source_url": "https://www.bok.or.kr/portal/main/contents.do?menuNo=201160",
+    "usage_rights": "한국은행 제공 사진(사용자 제공·사용 지시)",
+    "layout": {
+      "scale": 0.8,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "뉴데일리 — 한은, 지방 이전에 1조원 이상 필요…신축에만 최소 8년",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750347.html",
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "s2",
+      "name": "한국경제 — “몸에서 심장 떼는 격”…한은 총재, 지방 이전설에 공개 반발",
+      "url": "https://www.hankyung.com/article/2026121642057",
+      "as_of": "2026-12-16"
+    },
+    {
+      "id": "s3",
+      "name": "헤럴드경제 — 한국은행, 기준금리 3.25%로 인상",
+      "url": "https://www.heraldk.com/article/2026112517430818291",
+      "as_of": "2026-11-26"
+    },
+    {
+      "id": "s4",
+      "name": "아이뉴스24 — 기준금리 0.25%p 인상 [통화정책방향 전문]",
+      "url": "https://www.inews24.com/view/2030661",
+      "as_of": "2026-11-26"
+    },
+    {
+      "id": "s5",
+      "name": "Kansas City Fed, Jackson Hole 2005 — Hyun Song Shin, Commentary on Rajan",
+      "url": "https://ideas.repec.org/a/fip/fedkpr/y2005iaugp381-386.html",
+      "as_of": "2005-08-27"
+    },
+    {
+      "id": "s6",
+      "name": "이데일리 — 차기 한은 총재에 신현송 지명…글로벌 금융위기 예측한 석학",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02456726645385944&mediaCodeNo=257",
+      "as_of": "2026-03-22"
+    },
+    {
+      "id": "s7",
+      "name": "비즈니스포스트 — [Who Is ?] 신현송 한국은행 총재",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=445247",
+      "as_of": "2026-04-21"
+    },
+    {
+      "id": "s8",
+      "name": "뉴스핌 — 한은 금융망 결제액 전년比 17.2% 급증…일평균 723조원(2025년도 지급결제보고서)",
+      "url": "https://www.newspim.com/news/view/20260413000437",
+      "as_of": "2026-04-13"
+    },
+    {
+      "id": "s9",
+      "name": "한국은행 — 총재 약력",
+      "url": "https://www.bok.or.kr/portal/main/contents.do?menuNo=201160",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "s10",
+      "name": "SBS Biz — 李대통령, 차기 한은 총재에 신현송 BIS 통화경제국장 지명",
+      "url": "https://biz.sbs.co.kr/amp/article/20000299033",
+      "as_of": "2026-03-22"
+    }
+  ],
+  "source_line": "한국은행, 한국은행 지급결제보고서, 캔자스시티 연준, 뉴데일리, 한국경제",
+  "featured": true,
+  "status": "published",
+  "image": "images/shin-hyun-song-20261218.png",
+  "seq": 29,
+  "discover_image": "images/discover-shin-hyun-song-20261218.png",
+  "discover_review": {
+    "source_url": "https://www.bok.or.kr/portal/main/contents.do?menuNo=201160",
+    "credit": "한국은행 제공 — 배경 제거·배치 변경",
+    "rights": "permission",
+    "rights_evidence": "한국은행 제공 보도사진. 편집자가 직접 제공하고 사용을 지시함(2026-12-18)",
+    "alt": "짙은 남색 정장 차림으로 웃으며 서 있는 신현송 한국은행 총재와 '세종 이전 비용 1조원' 문구",
+    "sha256": "74432533c04b4368ddcf3cf600ba5daab3f862a29cfce0eacbcc6ac002db3aec",
+    "approved": true,
+    "relevant": true,
+    "minimal_text": true
+  },
+  "discover_approval": "4f586ba66e39ef8ffa5381c30a918f7ed03d8e69e893cd9981359a4b8357e262"
+}

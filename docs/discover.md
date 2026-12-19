@@ -46,6 +46,6 @@ python scripts/publish.py <key> --dry-run --approve-discover <SHA256>
 python scripts/publish.py <key> --approve --approve-discover <SHA256>
 ```
 
-발행 권리 미확인 또는 적합한 이미지 부재 시 `python scripts/discover.py <key> --missing rights-unconfirmed` 또는 `--missing no-suitable-image`로 예외안을 준비할 수 있다. 사용자가 미확보 상태로 발행할 것을 명시적으로 승인한 경우에만 `python scripts/publish.py <key> --approve --approve-missing <SHA256>`을 사용한다. 이때 가로 이미지 미확보로 표시하고 기존 정사각형을 유지한다.
+2026-12-18부터 기본 발행은 가로 썸네일 없이 `python scripts/publish.py <key> --approve --skip-discover`로 한다(사유 `editorial-skip`). 발행 권리 미확인 또는 적합한 이미지 부재 시 `python scripts/discover.py <key> --missing rights-unconfirmed` 또는 `--missing no-suitable-image`로 예외안을 준비할 수 있다. 사용자가 미확보 상태로 발행할 것을 명시적으로 승인한 경우에만 `python scripts/publish.py <key> --approve --approve-missing <SHA256>`을 사용한다. 이때 가로 이미지 미확보로 표시하고 기존 정사각형을 유지한다.
 
 초안·인포그래픽·가로 이미지·출처가 달라지면 다시 검수하고 승인을 받는다. 직접 수정할 때도 같은 검수 절차를 거친다. 기본 빌드가 기사 구조화 데이터, canonical, 이미지 사이트맵 및 승인 지문을 대조한다. 실제 배포 후 상세 HTML과 이미지 원본, 사이트맵, 허브 API를 확인한다. 검수 도입 전 발행된 2026년 12월 16일 전길남·정경선 두 건은 이전 미확보 상태를 보존한다.

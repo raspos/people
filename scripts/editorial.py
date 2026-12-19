@@ -49,7 +49,8 @@ def valid_size(size):
 
 # These two were already public before mandatory review. No retrospective approvals.
 PREVIOUSLY_MISSING = {"2026-12-16-chon-kil-nam", "2026-12-16-chung-kyung-sun"}
-MISSING_REASONS = ("rights-unconfirmed", "no-suitable-image")
+# editorial-skip: 2026-12-18 사용자 결정으로 가로 썸네일을 만들지 않는 기본 발행
+MISSING_REASONS = ("rights-unconfirmed", "no-suitable-image", "editorial-skip")
 
 
 def approval_digest(rec: dict, square: bytes) -> str:

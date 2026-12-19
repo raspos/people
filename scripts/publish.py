@@ -107,10 +107,12 @@ def main(argv=None):
     decision = ap.add_mutually_exclusive_group()
     decision.add_argument("--approve-discover", metavar="SHA256", help="사용자가 가로 시안·출처·권리를 승인한 지문")
     decision.add_argument("--approve-missing", metavar="SHA256", help="사용자가 명시적으로 승인한 미확보 예외 지문")
+    decision.add_argument("--skip-discover", action="store_true", help="가로 썸네일 없이 정사각형만 발행(2026-12-18 기본 방식)")
     a = ap.parse_args(argv)
     if a.dry_run:
         args = (["--approve-discover", a.approve_discover] if a.approve_discover else
-                ["--approve-missing", a.approve_missing] if a.approve_missing else [])
+                ["--approve-missing", a.approve_missing] if a.approve_missing else
+                ["--skip-discover"] if a.skip_discover else [])
         return dry_run(a.draft, args)
     if not a.approve:
         print("발행하지 않았습니다: 사용자 승인('승인. 발행해줘') 확인 표시 --approve 가 없습니다.")
@@ -147,6 +149,8 @@ def main(argv=None):
             print("  오류: 크기가 1080×1080 이 아님", im.size)
             return 1
     try:
+        if a.skip_discover:
+            a.approve_missing = discover.prepare(path, data, missing="editorial-skip")
         fields, wide, square = discover.approved(path, data, a.approve_discover or a.approve_missing,
                                                  exception=bool(a.approve_missing))
     except (OSError, ValueError, KeyError) as exc:

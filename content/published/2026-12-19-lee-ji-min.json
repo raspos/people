@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "name": "이지민",
+  "slug": "lee-ji-min",
+  "published_at": "2026-12-19",
+  "category": "society",
+  "subtitle": "새벽 1시 4분, 마침내 학생총회를 열다…고려대 비대위원장 이지민",
+  "article_title": "새벽 1시 4분, 마침내 학생총회를 열다…고려대 비대위원장 이지민",
+  "description": [
+    "이지민 고려대 총학생회 중앙비상대책위원장이 18일 새벽 1시 4분 중앙광장에서 학생총회 개의를 선언했습니다.",
+    "소집 6시간 34분 만에 정족수 2000명을 넘긴 총회는 대법원장 탄핵소추 규탄 결의안을 가결했습니다.",
+    "그는 대학생들의 목소리가 진영 논리로 폄훼되지 않기를 바란다고 했습니다."
+  ],
+  "keywords": [
+    "이지민",
+    "고려대",
+    "학생총회",
+    "고려대 총학생회",
+    "대법원장 탄핵소추",
+    "KUTV"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "개의 선언",
+      "value": "1시 4분",
+      "unit": "",
+      "lines": [
+        "2026.12.18 새벽, 학생증 확인 출석",
+        "2151명으로 정족수 2000명 충족"
+      ],
+      "source_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "소집을 요청한 연서",
+      "value": "748",
+      "unit": "명",
+      "lines": [
+        "학우 748명 연서로 소집 요청",
+        "총학생회가 받아 총회 추진"
+      ],
+      "source_ids": [
+        "a3",
+        "a4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "정족수를 기다린 시간",
+      "value": "6시간 34분",
+      "unit": "",
+      "lines": [
+        "17일 오후 6시 30분 소집 →",
+        "18일 오전 1시 4분 개의"
+      ],
+      "source_ids": [
+        "a1",
+        "a2",
+        "a5"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "KUTV 생중계",
+      "value": "9",
+      "unit": "시간",
+      "lines": [
+        "학생총회 전 과정 생중계",
+        "영상 길이 9시간 7분 40초"
+      ],
+      "source_ids": [
+        "a6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "규탄 결의안 찬성률",
+      "value": "98.4",
+      "unit": "%",
+      "lines": [
+        "표결 참여 2201명 중 찬성 2166명",
+        "(반대 9·기권 26, 18일 오전 2시 58분께)"
+      ],
+      "source_ids": [
+        "a1",
+        "a7"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "다시 열린 학생총회",
+      "value": "2",
+      "unit": "년",
+      "lines": [
+        "2024.12.6 비상계엄 규탄 총회 →",
+        "2026.12.17 대법원장 탄핵 규탄 총회"
+      ],
+      "source_ids": [
+        "a8",
+        "a4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/lee-ji-min-20261219.jpg",
+    "cutout": "portraits/cutouts/lee-ji-min-20261219.png",
+    "credit": "본인 제공(연합뉴스 인터뷰)",
+    "source_url": "https://www.yna.co.kr/view/AKR20261218176500004",
+    "usage_rights": "본인 제공 사진(연합뉴스 인터뷰 게재)",
+    "layout": {
+      "scale": 0.5,
+      "offset_x": -40,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "아시아경제 — 고려대 학생총회 2년 만에 성사…새벽까지 토론 끝 '조희대 탄핵 규탄' 채택",
+      "url": "https://view.asiae.co.kr/article/2026121807480591002",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "a2",
+      "name": "경향신문 — 8시30분→10시30분→자정→될 때까지···우여곡절끝 열린 고려대 학생총회",
+      "url": "https://www.khan.co.kr/article/202612181617001/",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "a3",
+      "name": "연합뉴스 — [인터뷰] 학생총회 이끈 고대 비대위원장 \"진영논리 휩싸여 폄훼 말라\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218176500004",
+      "as_of": "2026-12-19"
+    },
+    {
+      "id": "a4",
+      "name": "TV조선 — [인터뷰] 이지민 고려대 총학생회 비대위원장",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890274.html",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "a5",
+      "name": "한국경제 — 6시간 만에 성사된 고려대 학생총회…대법원장 탄핵 규탄 결의",
+      "url": "https://www.hankyung.com/article/202612187804i",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "a6",
+      "name": "KUTV — [KUTV LIVE] 2026 고려대학교 학생총회(전체 생중계)",
+      "url": "https://www.youtube.com/watch?v=y66tYxay3q0",
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "a7",
+      "name": "KUTV NEWS — 고려대 2년 만의 학생총회서 '대법원장 탄핵소추안 가결 규탄 결의' 채택",
+      "url": "https://www.youtube.com/watch?v=MWGJNT8adfk",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "a8",
+      "name": "고대신문 — 두 번의 학생총회…계엄 규탄하려 집결",
+      "url": "http://www.kunews.ac.kr/news/articleView.html?idxno=43330",
+      "as_of": "2025-01-19"
+    },
+    {
+      "id": "a9",
+      "name": "압제를 불살라라 — 2026 고려대 학생총회 기록",
+      "url": "https://ku.databrew.co.kr/assembly.html",
+      "as_of": "2026-12-19"
+    }
+  ],
+  "source_line": "KUTV, 연합뉴스, TV조선, 아시아경제, 경향신문, 고대신문",
+  "featured": true,
+  "status": "published",
+  "image": "images/lee-ji-min-20261219.png",
+  "seq": 32,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "1c0410314bf8163100ad410f7c372b39dddf4b3ca78571658dffdfcf0a0b6c9f"
+}

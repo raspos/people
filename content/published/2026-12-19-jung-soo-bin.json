@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "name": "정수빈",
+  "slug": "jung-soo-bin",
+  "published_at": "2026-12-19",
+  "category": "sports",
+  "subtitle": "39순위에서 39도루까지…100억원의 원클럽맨 정수빈",
+  "article_title": "39순위에서 39도루까지…100억원의 원클럽맨 정수빈",
+  "description": [
+    "두산 베어스가 18일 외야수 정수빈과 4년 최대 44억원에 FA 계약을 맺었습니다.",
+    "2020년 6년 최대 56억원에 이은 두 번째 FA로, 두 계약의 최대 총액은 100억원입니다.",
+    "2009년 2차 39순위로 입단해 출장·안타·득점 모두 구단 역대 1위에 올랐습니다."
+  ],
+  "keywords": [
+    "정수빈",
+    "두산 베어스",
+    "FA",
+    "잠실 아이돌",
+    "도루왕",
+    "한국시리즈 MVP"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "두 번의 FA 최대 총액",
+      "value": "100억",
+      "unit": "원",
+      "lines": [
+        "2020년 6년 56억원 +",
+        "2026년 4년 44억원(계약금 20억원)"
+      ],
+      "source_ids": [
+        "b1",
+        "b2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "2009 신인 드래프트",
+      "value": "39",
+      "unit": "순위",
+      "lines": [
+        "두산 2차 5라운드 39순위 지명",
+        "입단 계약금 6000만원"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "2015 한국시리즈 MVP",
+      "value": "6",
+      "unit": "바늘",
+      "lines": [
+        "1차전 번트 때 공 맞은 왼손 검지 6바늘",
+        "3차전 복귀, MVP(66표 중 41표)"
+      ],
+      "source_ids": [
+        "b4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "잠실 아이돌",
+      "value": "31",
+      "unit": "번",
+      "lines": [
+        "두산 정수빈의 등번호",
+        "별명은 '잠실 아이돌'"
+      ],
+      "source_ids": [
+        "b3",
+        "b6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "첫 도루왕",
+      "value": "39",
+      "unit": "개",
+      "lines": [
+        "2023년 137경기 39도루(실패 8)",
+        "데뷔 15년 차 첫 공식 타이틀"
+      ],
+      "source_ids": [
+        "b5",
+        "b7"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "통산 출장(구단 역대 1위)",
+      "value": "1953",
+      "unit": "경기",
+      "lines": [
+        "1714안타·1068득점·373도루",
+        "출장·안타·득점 두산 역대 1위"
+      ],
+      "source_ids": [
+        "b1",
+        "b7"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/jung-soo-bin-20261219.jpg",
+    "cutout": "portraits/cutouts/jung-soo-bin-20261219.png",
+    "credit": "두산 베어스 제공",
+    "source_url": "https://www.yna.co.kr/view/AKR20261218103200007",
+    "usage_rights": "두산 베어스 제공 보도사진(FA 계약 발표)",
+    "layout": {
+      "scale": 0.8,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "연합뉴스 — 프로야구 두산, 프랜차이즈 스타 정수빈과 4년 최대 44억원 계약",
+      "url": "https://www.yna.co.kr/view/AKR20261218103200007",
+      "as_of": "2026-12-18"
+    },
+    {
+      "id": "b2",
+      "name": "스포츠경향 — 허경민 7년·정수빈 6년…장기계약은 왜 두산에 유리할까(6년 56억원)",
+      "url": "https://sports.khan.co.kr/article/202012171809003",
+      "as_of": "2020-12-17"
+    },
+    {
+      "id": "b3",
+      "name": "KBO — 정수빈 선수 정보(2009 두산 2차 5라운드 39순위·No.31)",
+      "url": "https://www.koreabaseball.com/record/player/hitterdetail/Basic.aspx?playerId=79231",
+      "as_of": "2026-12-19"
+    },
+    {
+      "id": "b4",
+      "name": "서울신문 — MVP 정수빈 \"삼성처럼 4연패에 도전해보고 싶다\"",
+      "url": "https://m.seoul.co.kr/news/2015/10/31/20151031800072",
+      "as_of": "2015-10-31"
+    },
+    {
+      "id": "b5",
+      "name": "일간스포츠 — 서른 세 살에 첫 타이틀…도루왕으로 돌아온 정수빈",
+      "url": "https://isplus.com/article/view/isp202310190083",
+      "as_of": "2023-10-19"
+    },
+    {
+      "id": "b6",
+      "name": "OSEN — '잠실 아이돌' 두산 정수빈",
+      "url": "https://osen.co.kr/article/G1112731040",
+      "as_of": "2026-11-01"
+    },
+    {
+      "id": "b7",
+      "name": "KBO — 정수빈 통산 기록",
+      "url": "https://www.koreabaseball.com/record/player/hitterdetail/Total.aspx?playerId=79231",
+      "as_of": "2026-12-19"
+    }
+  ],
+  "source_line": "KBO, 두산 베어스(연합뉴스), 서울신문, 일간스포츠",
+  "featured": true,
+  "status": "published",
+  "image": "images/jung-soo-bin-20261219.png",
+  "seq": 31,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "f8b1f3d6cbcd7632f35438447897e3776a9d555a041091860d4fc173d8d678b0"
+}

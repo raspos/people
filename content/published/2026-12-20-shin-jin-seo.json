@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "name": "신진서",
+  "slug": "shin-jin-seo",
+  "published_at": "2026-12-20",
+  "category": "sports",
+  "subtitle": "84개월 연속 1위, 110억원의 상금…신진서",
+  "article_title": "84개월 연속 1위, 110억원 상금…기록을 다시 쓰는 신진서",
+  "description": [
+    "신진서 9단이 19일 신한은행 세계 기선전 32강에서 강유택 9단에게 144수 만에 불계승했습니다.",
+    "12월 랭킹에서 84개월 연속 국내 1위를 지켰고, 지난달 25일엔 누적 상금 역대 1위에 올랐습니다.",
+    "16강에서는 안성준 9단과 맞붙습니다."
+  ],
+  "keywords": [
+    "신진서",
+    "바둑",
+    "한국기원",
+    "랭킹 1위",
+    "누적 상금",
+    "농심신라면배",
+    "신한은행 세계 기선전"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "국내 랭킹 연속 1위",
+      "value": "84",
+      "unit": "개월",
+      "lines": [
+        "2020년 1월부터 2026년 12월까지",
+        "박정환의 종전 최장(59개월) 넘어"
+      ],
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "통산 누적 상금(11.25 기준)",
+      "value": "110억5468만",
+      "unit": "원",
+      "lines": [
+        "명인전 우승으로 박정환(110억4853만원)",
+        "제치고 역대 1위, 100억 돌파는 25세"
+      ],
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "프로 입단 나이",
+      "value": "12세 4개월",
+      "unit": "",
+      "lines": [
+        "2012년 제1회 영재 입단대회, 정확히",
+        "12세 3개월 30일…이세돌보다 하루 빨라"
+      ],
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "어린 시절 하루 일과표",
+      "value": "15",
+      "unit": "개",
+      "lines": [
+        "21개로 나눈 하루 일과 가운데",
+        "15개가 바둑(2021 국민일보 인터뷰)"
+      ],
+      "source_ids": [
+        "s5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "2020년 연간 승률",
+      "value": "88.37",
+      "unit": "%",
+      "lines": [
+        "76승 10패, 이창호의 1988년",
+        "88.24%(75승 10패)를 32년 만에 경신"
+      ],
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "농심신라면배 연승",
+      "value": "21",
+      "unit": "연승",
+      "lines": [
+        "2026.2.6 이치리키 료 꺾고 21연승",
+        "한국의 대회 6연패 확정"
+      ],
+      "source_ids": [
+        "s7",
+        "s3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/shin-jin-seo-20261220.jpg",
+    "cutout": "portraits/cutouts/shin-jin-seo-20261220.png",
+    "credit": "한국기원 제공",
+    "source_url": "https://m.baduk.or.kr/news/B01_view.asp?news_no=6077",
+    "usage_rights": "한국기원 보도자료 사진(2026.12.14 명인전 시상식)",
+    "layout": {
+      "scale": 0.72,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "한국기원 — 변상일, 랭킹 2위 탈환…신진서는 84개월 1위 수성",
+      "url": "https://m.baduk.or.kr/news/B01_view.asp?news_no=6066",
+      "as_of": "2026-12-05"
+    },
+    {
+      "id": "s2",
+      "name": "뉴스1 — 신진서, 80개월 연속 국내 바둑 1위 유지",
+      "url": "https://www.news1.kr/sports/general-sport/6250318",
+      "as_of": "2026-08"
+    },
+    {
+      "id": "s3",
+      "name": "한국기원 — 신진서, 한국 바둑 역대 누적 상금 1위 등극",
+      "url": "https://baduk.or.kr/news/report_view.asp?news_no=6045",
+      "as_of": "2026-11-26"
+    },
+    {
+      "id": "s4",
+      "name": "한국기원 — 영재 입단대회, 첫 주인공은 신진서",
+      "url": "https://www.baduk.or.kr/news/report_view.asp?news_no=535",
+      "as_of": "2012-07-16"
+    },
+    {
+      "id": "s5",
+      "name": "국민일보 — 신진서 9단 인터뷰(하루 일과표)",
+      "url": "https://www.kmib.co.kr/article/20210317500405",
+      "as_of": "2021-03-17"
+    },
+    {
+      "id": "s6",
+      "name": "한국기원 — 신진서, 32년 만에 연간 최고승률 경신!",
+      "url": "https://m.baduk.or.kr/news/B01_view.asp?news_no=3650",
+      "as_of": "2020-12-24"
+    },
+    {
+      "id": "s7",
+      "name": "서울신문 — 신진서 日1인자에 대역전승, 농심배 6연패",
+      "url": "https://m.seoul.co.kr/news/2026/02/06/20260206500329",
+      "as_of": "2026-02-06"
+    },
+    {
+      "id": "s8",
+      "name": "한국기원 — 신진서 등 한국 8명, 신한은행 세계 기선전 16강 진출",
+      "url": "https://m.baduk.or.kr/news/B01_view.asp?news_no=6084",
+      "as_of": "2026-12-19"
+    }
+  ],
+  "source_line": "한국기원, 국민일보, 서울신문, 뉴스1",
+  "featured": true,
+  "status": "published",
+  "image": "images/shin-jin-seo-20261220.png",
+  "seq": 33,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "b8037e9443debc00a4dbe584e49a9db9eb608420320539b3e845d88fe69c4859"
+}

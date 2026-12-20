@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "name": "강금실",
+  "slug": "kang-kum-sil",
+  "published_at": "2026-12-20",
+  "category": "politics",
+  "subtitle": "첫 여성 법무부 장관에서 첫 여성 국정원장까지",
+  "article_title": "첫 여성 법무부 장관에서 첫 여성 국정원장까지…강금실의 23년",
+  "description": [
+    "이재명 대통령이 19일 강금실 국가정보원장 임명안을 재가했습니다. 국회 인사청문보고서는 채택되지 않았습니다.",
+    "2003년 첫 여성 법무부 장관이던 그는 중앙정보부 창설 이후 첫 여성 정보기관장이 됐습니다.",
+    "야당은 중국 지방정부 고문 이력과 정보 분야 경력 부재를 문제 삼았습니다."
+  ],
+  "keywords": [
+    "강금실",
+    "국가정보원장",
+    "국정원",
+    "첫 여성",
+    "법무부 장관",
+    "지구법학"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "첫 여성 정보기관장까지",
+      "value": "65",
+      "unit": "년",
+      "lines": [
+        "1961.6.10 중앙정보부 창설 →",
+        "2026.12.19 강금실 국정원장 임명 재가"
+      ],
+      "source_ids": [
+        "k1",
+        "k2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "첫 여성 법무부 장관 이후",
+      "value": "23",
+      "unit": "년",
+      "lines": [
+        "2003.2.27 제55대 법무부 장관 →",
+        "2026.12.19 첫 여성 국정원장"
+      ],
+      "source_ids": [
+        "k3",
+        "k2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "우리법연구회 결성",
+      "value": "1989",
+      "unit": "년",
+      "lines": [
+        "1988년 2차 사법파동을 계기로",
+        "동료 판사들과 연구회 결성에 참여"
+      ],
+      "source_ids": [
+        "k4",
+        "k5"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "승무의 호흡",
+      "value": "6",
+      "unit": "박자",
+      "lines": [
+        "\"느린 여섯 박자에 호흡 한 번\"",
+        "판사 시절 몰래 배운 춤(2006 인터뷰)"
+      ],
+      "source_ids": [
+        "k6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "2006 서울시장 선거 득표율",
+      "value": "27.3",
+      "unit": "%",
+      "lines": [
+        "열린우리당 후보로 출마했으나",
+        "오세훈(61.1%)에게 패배"
+      ],
+      "source_ids": [
+        "k7",
+        "k5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "'지구와사람' 창립",
+      "value": "2015",
+      "unit": "년",
+      "lines": [
+        "생태문명·지구법학 연구 공동체",
+        "\"자연에도 법적 권리를\""
+      ],
+      "source_ids": [
+        "k8"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kang-kum-sil-20261220.jpg",
+    "cutout": "portraits/cutouts/kang-kum-sil-20261220.png",
+    "credit": "Wikimedia Commons (KumsilKang.JPG, 2006)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:KumsilKang.JPG",
+    "usage_rights": "Wikimedia Commons — Copyrighted free use(2006년 사진)",
+    "layout": {
+      "scale": 0.75,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "k1",
+      "name": "국가정보원 — 주요연혁(1961 중앙정보부 창설)",
+      "url": "https://www.nis.go.kr/ID/1_5_2.do",
+      "as_of": "2026-12-20"
+    },
+    {
+      "id": "k2",
+      "name": "뉴스1 — 李대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
+      "url": "https://www.news1.kr/politics/president/6392302",
+      "as_of": "2026-12-19"
+    },
+    {
+      "id": "k3",
+      "name": "법률신문 — 국정원장 후보자에 강금실 전 법무부 장관 지명",
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=229905",
+      "as_of": "2026-11-23"
+    },
+    {
+      "id": "k4",
+      "name": "뉴데일리 — 우리법연구회 창립 멤버(1989년 출범)",
+      "url": "https://www.newdaily.co.kr/site/data/html/2025/03/01/2025030100014.html",
+      "as_of": "2025-03-01"
+    },
+    {
+      "id": "k5",
+      "name": "위키백과 — 강금실",
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4",
+      "as_of": "2026-12-20"
+    },
+    {
+      "id": "k6",
+      "name": "오마이뉴스 — 강금실 인터뷰(승무)",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000321874",
+      "as_of": "2006"
+    },
+    {
+      "id": "k7",
+      "name": "아시아경제 — 2006 지방선거, 열린우리당에 재앙",
+      "url": "https://view.asiae.co.kr/article/2023012513284648257",
+      "as_of": "2023-01-25"
+    },
+    {
+      "id": "k8",
+      "name": "경기도 — 경기도 첫 기후대사 강금실(지구와사람 창립)",
+      "url": "https://www.gg.go.kr/myggd/vol168/sub2_2.html",
+      "as_of": "2026-12-20"
+    }
+  ],
+  "source_line": "국가정보원, 뉴스1, 법률신문, 오마이뉴스, 아시아경제, 경기도",
+  "featured": true,
+  "status": "published",
+  "image": "images/kang-kum-sil-20261220.png",
+  "seq": 34,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "5d56b65220d58266bbec8960f93ddea31a6bc97b58b6fe8d1f13be8674ca0dba"
+}

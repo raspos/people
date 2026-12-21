@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "name": "정승기",
+  "slug": "jung-seung-gi",
+  "published_at": "2026-12-21",
+  "category": "sports",
+  "subtitle": "올림픽 10위에서 세계 정상까지…정승기의 0.01초",
+  "article_title": "올림픽 10위에서 세계 정상까지…정승기의 0.01초",
+  "description": [
+    "스켈레톤 정승기가 19일 이탈리아 코르티나담페초 월드컵 4차 대회에서 2위를 0.01초 차로 제치고 우승했습니다.",
+    "올해 2월 동계올림픽에서 10위에 그쳤던 바로 그 트랙입니다.",
+    "2024년 허리 디스크 파열로 수술을 받은 뒤 스타트 대신 주행을 다듬어 두 대회 연속 정상에 섰습니다."
+  ],
+  "keywords": [
+    "정승기",
+    "스켈레톤",
+    "IBSF 월드컵",
+    "코르티나담페초",
+    "윤성빈",
+    "밀라노·코르티나 올림픽"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "2위와의 차이",
+      "value": "0.01",
+      "unit": "초",
+      "lines": [
+        "2026.12.19 코르티나 월드컵, 1분53초34",
+        "1차 시기 5위 → 2차 시기 1위로 역전"
+      ],
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "스켈레톤을 시작한 해",
+      "value": "2014",
+      "unit": "년",
+      "lines": [
+        "중학교 3학년 때 소치 올림픽에서",
+        "한국 선수들의 경기를 보고 입문"
+      ],
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "허리 디스크 파열 후 재활",
+      "value": "8",
+      "unit": "개월",
+      "lines": [
+        "2024년 훈련 중 다쳐 응급 수술",
+        "스타트 대신 주행을 다듬어 복귀"
+      ],
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "평창올림픽 개회식",
+      "value": "18",
+      "unit": "세",
+      "lines": [
+        "'동계스포츠의 미래'로",
+        "오륜기를 들고 입장"
+      ],
+      "source_ids": [
+        "s6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "올림픽 10위에서 정상까지",
+      "value": "10",
+      "unit": "개월",
+      "lines": [
+        "2026년 2월 같은 코르티나 트랙",
+        "올림픽 10위 → 12월 월드컵 우승"
+      ],
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "월드컵 통산 우승",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "2023 라플라뉴 · 2026 인스브루크",
+        "· 코르티나, 뒤의 두 번은 8일 간격"
+      ],
+      "source_ids": [
+        "s7",
+        "s3",
+        "s2"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/jung-seung-gi-20261221.jpg",
+    "cutout": "portraits/cutouts/jung-seung-gi-20261221.png",
+    "credit": "Sandro Halank, Wikimedia Commons (CC BY-SA 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2023-01-20_Men%27s_Skeleton_(IBSF_World_Cup_Bob_%26_Skeleton_2022-23_Altenberg_and_European_Championships_2023)_by_Sandro_Halank%E2%80%93137.jpg",
+    "usage_rights": "CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023-01-20_Men%27s_Skeleton_(IBSF_World_Cup_Bob_%26_Skeleton_2022-23_Altenberg_and_European_Championships_2023)_by_Sandro_Halank%E2%80%93137.jpg (2023-01-20 알텐베르크 월드컵, 배경 제거)",
+    "layout": {
+      "scale": 0.63,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "이탈리아올림픽위원회(CONI) — 코르티나 월드컵 남자 스켈레톤 결과",
+      "url": "https://www.coni.it/it/news/bagnis-sfiora-la-terza-vittoria-di-fila-in-coppa-del-mondo-secondo-per-un-solo-centesimo-a-cortina.html",
+      "as_of": "2026-12-19"
+    },
+    {
+      "id": "s2",
+      "name": "뉴스핌 — 정승기, 월드컵 2개 대회 연속 우승",
+      "url": "https://www.newspim.com/news/view/20261220000098",
+      "as_of": "2026-12-20"
+    },
+    {
+      "id": "s3",
+      "name": "뉴스핌 — 정승기, 인스브루크 월드컵 공동 우승",
+      "url": "http://www.newspim.com/news/view/20261212000031",
+      "as_of": "2026-12-12"
+    },
+    {
+      "id": "s4",
+      "name": "이데일리 — 정승기 인터뷰(부상·재활·주행)",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01085686645680816",
+      "as_of": "2026-12-21"
+    },
+    {
+      "id": "s5",
+      "name": "한국일보 — 정승기 올림픽 앞 인터뷰",
+      "url": "https://www.hankookilbo.com/news/article/A2026020123340002321",
+      "as_of": "2026-02-03"
+    },
+    {
+      "id": "s6",
+      "name": "SBS — 정승기 올림픽 특집(입문·부상·평창 개회식)",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008422042",
+      "as_of": "2026-01-28"
+    },
+    {
+      "id": "s7",
+      "name": "이탈리아동계스포츠연맹(FISI) — 라플라뉴 월드컵, 정승기 첫 우승",
+      "url": "https://www.fisi.org/bagnis-sesto-e-gaspari-11mo-a-la-plagne-primo-successo-per-il-coreano-jung/",
+      "as_of": "2023-12-08"
+    }
+  ],
+  "source_line": "CONI, FISI, 뉴스핌, 이데일리, 한국일보, SBS",
+  "featured": true,
+  "status": "published",
+  "image": "images/jung-seung-gi-20261221.png",
+  "seq": 36,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "ae749e0f615a7847129da76057e9ad4a298d1cfb16bbf61c365983683f261757"
+}

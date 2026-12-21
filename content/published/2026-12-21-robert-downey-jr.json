@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "name": "로버트 다우니 주니어",
+  "slug": "robert-downey-jr",
+  "published_at": "2026-12-21",
+  "category": "culture",
+  "subtitle": "아이언맨에서 닥터 둠으로…7년 만의 귀환",
+  "article_title": "아이언맨에서 닥터 둠으로…로버트 다우니 주니어의 7년 만의 귀환",
+  "description": [
+    "로버트 다우니 주니어가 출연한 '어벤져스: 둠스데이'가 16일 국내 개봉해 나흘 만에 관객 200만명을 넘었습니다.",
+    "2019년 '어벤져스: 엔드게임'의 토니 스타크 이후 7년 만의 MCU 영화 복귀로, 이번에는 닥터 둠을 연기합니다.",
+    "약물 문제로 실형을 선고받았던 배우는 아이언맨으로 재기했고, 2024년 세 번째 후보 지명 만에 첫 오스카를 받았습니다."
+  ],
+  "keywords": [
+    "로버트 다우니 주니어",
+    "어벤져스: 둠스데이",
+    "닥터 둠",
+    "아이언맨",
+    "오펜하이머",
+    "아카데미"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "MCU 영화 복귀",
+      "value": "7",
+      "unit": "년",
+      "lines": [
+        "2019 '엔드게임' 토니 스타크 →",
+        "2026 '둠스데이' 닥터 둠 역"
+      ],
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "1999년 선고 형량",
+      "value": "3",
+      "unit": "년",
+      "lines": [
+        "보호관찰 위반으로 받은 주 교도소형",
+        "2000년 8월 항소심 판단 뒤 풀려나"
+      ],
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "토니 스타크로 나온 영화",
+      "value": "10",
+      "unit": "편",
+      "lines": [
+        "2008 '아이언맨'('인크레더블 헐크' 포함)부터",
+        "2019 '어벤져스: 엔드게임'까지"
+      ],
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "첫 영화 출연",
+      "value": "5",
+      "unit": "살",
+      "lines": [
+        "아버지가 쓴 1970년 영화",
+        "'파운드(Pound)'로 데뷔"
+      ],
+      "source_ids": [
+        "s10"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "첫 후보에서 첫 수상까지",
+      "value": "31",
+      "unit": "년",
+      "lines": [
+        "1993 '채플린' 남우주연상 후보 →",
+        "2024 '오펜하이머' 남우조연상"
+      ],
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "'둠스데이' 국내 관객",
+      "value": "200만",
+      "unit": "명",
+      "lines": [
+        "12월 16일 개봉 나흘 만에 돌파",
+        "19일까지 누적 219만7061명"
+      ],
+      "source_ids": [
+        "s8",
+        "s9"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/robert-downey-jr-20261221.jpg",
+    "cutout": "portraits/cutouts/robert-downey-jr-20261221.png",
+    "credit": "PhilipRomano, Wikimedia Commons (CC BY-SA 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano.jpg",
+    "usage_rights": "CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano.jpg (2026-05-18 촬영, 축소·배경 제거)",
+    "layout": {
+      "scale": 0.58,
+      "offset_x": 10,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "name": "D23(디즈니) — 샌디에이고 코믹콘, 로버트 다우니 주니어 닥터 둠 발표",
+      "url": "https://d23.com/marvel-studios-announces-the-return-of-robert-downey-jr-in-avengers-doomsday-among-other-san-diego-comic-con-highlights/",
+      "as_of": "2024-07-28"
+    },
+    {
+      "id": "s2",
+      "name": "CBS News(AP) — 3 Years For Robert Downey Jr.",
+      "url": "https://www.cbsnews.com/news/3-years-for-robert-downey-jr/",
+      "as_of": "1999-08-05"
+    },
+    {
+      "id": "s3",
+      "name": "ABC News — 로버트 다우니 주니어 보석 석방",
+      "url": "https://abcnews.com/Entertainment/story?id=116346&page=1",
+      "as_of": "2000-08-02"
+    },
+    {
+      "id": "s4",
+      "name": "D23 — 디즈니 레전드 로버트 다우니 주니어",
+      "url": "https://d23.com/walt-disney-legend/robert-downey-jr/",
+      "as_of": "2019"
+    },
+    {
+      "id": "s5",
+      "name": "아카데미 — 제65회 시상식(1993)",
+      "url": "https://www.oscars.org/oscars/ceremonies/1993",
+      "as_of": "1993"
+    },
+    {
+      "id": "s6",
+      "name": "아카데미 — 제81회 시상식(2009)",
+      "url": "https://www.oscars.org/oscars/ceremonies/2009",
+      "as_of": "2009"
+    },
+    {
+      "id": "s7",
+      "name": "아카데미 — 제96회 시상식(2024)",
+      "url": "https://www.oscars.org/oscars/ceremonies/2024",
+      "as_of": "2024"
+    },
+    {
+      "id": "s8",
+      "name": "뉴스1 — '어벤져스: 둠스데이' 4일 만에 200만 돌파(KOBIS)",
+      "url": "https://www.news1.kr/entertain/movie/6392355",
+      "as_of": "2026-12-20"
+    },
+    {
+      "id": "s9",
+      "name": "뉴스1 — '어벤져스: 둠스데이' 주말 박스오피스(KOBIS)",
+      "url": "https://www.news1.kr/entertain/movie/6393023",
+      "as_of": "2026-12-21"
+    },
+    {
+      "id": "s10",
+      "name": "NPR Fresh Air — Actor Robert Downey Jr.",
+      "url": "https://freshairarchive.org/segments/actor-robert-downey-jr-0",
+      "as_of": "2003-10-22"
+    }
+  ],
+  "source_line": "D23, 아카데미, CBS·AP, ABC, 뉴스1(KOBIS), NPR",
+  "featured": false,
+  "status": "published",
+  "image": "images/robert-downey-jr-20261221.png",
+  "seq": 35,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "96486fcad19f7746ca9f1b9790afa2ac16b58d76f6110306a335ec2ecc41adb2"
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "name": "윤동윤",
+  "slug": "yoon-dong-yoon",
+  "published_at": "2026-12-22",
+  "category": "economy",
+  "subtitle": "체신부 사무관에서 마지막 체신부 장관까지",
+  "article_title": "세계 최초 CDMA 상용화 30년…정보 고속도로를 설계한 윤동윤",
+  "description": [
+    "윤동윤 전 체신부 장관이 21일 88세로 별세했습니다.",
+    "1993년 장관으로서 제2이동전화에 국내 개발 중이던 디지털 방식을 쓰겠다고 결정했고, 초고속정보통신망 구축과 정보통신부 출범을 추진했습니다.",
+    "세계 첫 CDMA 상용 서비스는 그가 물러난 뒤인 1996년 1월 시작됐습니다."
+  ],
+  "keywords": [
+    "윤동윤",
+    "체신부",
+    "CDMA",
+    "정보통신부",
+    "초고속정보통신망",
+    "별세"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "세계 최초 CDMA 상용화",
+      "value": "30",
+      "unit": "년",
+      "lines": [
+        "1996년 1월 세계 첫 CDMA 상용 서비스",
+        "(개발 ETRI·퀄컴·국내 기업)"
+      ],
+      "source_ids": [
+        "y1",
+        "y3"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "행정고시 합격",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "1965년 제3회 행정고시 합격,",
+        "1966년 체신부 행정사무관으로 출발"
+      ],
+      "source_ids": [
+        "y2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "사무관에서 장관까지",
+      "value": "27",
+      "unit": "년",
+      "lines": [
+        "1966년 사무관 → 국장·실장·차관 →",
+        "1993년 2월 체신부 장관"
+      ],
+      "source_ids": [
+        "y2",
+        "y3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "고교 친구들과 당구",
+      "value": "2",
+      "unit": "회",
+      "lines": [
+        "골프·당구·바둑이 취미,",
+        "당구는 주 2회(2015년 인터뷰 당시)"
+      ],
+      "source_ids": [
+        "y5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "디지털 이동통신 결정",
+      "value": "1993",
+      "unit": "년",
+      "lines": [
+        "6월 15일 제2이동전화에",
+        "국내 개발 디지털 방식 적용 발표"
+      ],
+      "source_ids": [
+        "y4",
+        "y3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "ETRI 평가 수입 대체 효과",
+      "value": "13조1000억",
+      "unit": "원",
+      "lines": [
+        "CDMA 상용화의 효과(ETRI 평가)",
+        "고용 창출 효과는 약 26만 명"
+      ],
+      "source_ids": [
+        "y1"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/yoon-dong-yoon-20261222.jpg",
+    "cutout": "portraits/cutouts/yoon-dong-yoon-20261222.png",
+    "credit": "사용자 제공 사진",
+    "source_url": "",
+    "usage_rights": "사용자 제공(체신부 장관 시절 청와대 사진)",
+    "layout": {
+      "scale": 0.8,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "y1",
+      "name": "한국전자통신연구원(ETRI) — 광복 70주년 대표성과: CDMA 상용화",
+      "url": "https://www.etri.re.kr/korcon/sub5/sub5_0503.etri",
+      "as_of": "2026-12-22"
+    },
+    {
+      "id": "y2",
+      "name": "전자신문 — 윤동윤 전 체신부 장관 별세",
+      "url": "https://www.etnews.com/20261221000007",
+      "as_of": "2026-12-21"
+    },
+    {
+      "id": "y3",
+      "name": "연합뉴스 — '세계 첫 CDMA 서비스' 이끈 마지막 체신부 장관…윤동윤씨 별세",
+      "url": "https://www.yna.co.kr/view/AKR20261221062900505",
+      "as_of": "2026-12-21"
+    },
+    {
+      "id": "y4",
+      "name": "MBC 뉴스데스크 — 제2이동전화통신 디지털 방식으로 확정",
+      "url": "https://imnews.imbc.com/replay/1993/nwdesk/article/1756507_30684.html",
+      "as_of": "1993-06-15"
+    },
+    {
+      "id": "y5",
+      "name": "전자신문 — [이현덕이 만난 생각의 리더] 정통부 산파역 윤동윤",
+      "url": "https://m.etnews.com/20151203000157",
+      "as_of": "2015-12-03"
+    }
+  ],
+  "source_line": "ETRI, 전자신문, 연합뉴스, MBC",
+  "featured": true,
+  "status": "published",
+  "image": "images/yoon-dong-yoon-20261222.png",
+  "seq": 37,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "8cdd9b199878acb56b8bc45c659f5350a73d7c7fb45106bfb2bf11dc395225bb"
+}

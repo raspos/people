@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "name": "최가온",
+  "slug": "choi-gaon",
+  "published_at": "2026-12-22",
+  "category": "sports",
+  "subtitle": "X게임 최연소 우승자에서 올림픽 금메달리스트로",
+  "article_title": "두 번의 실패, 마지막 90.25점…설원의 역전극 최가온",
+  "description": [
+    "최가온이 21일 한국체육기자연맹 시상식에서 올해의 선수상을 받았습니다.",
+    "2월 동계올림픽 하프파이프 결선에서 1·2차 시기를 실패한 뒤 3차 시기 90.25점으로 한국 설상 첫 금메달을 땄습니다.",
+    "척추 부상과 세 차례 수술을 딛고 이룬 역전이었습니다."
+  ],
+  "keywords": [
+    "최가온",
+    "스노보드",
+    "하프파이프",
+    "동계올림픽",
+    "금메달",
+    "올해의 선수상"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "올림픽 결선 3차 시기",
+      "value": "90.25",
+      "unit": "점",
+      "lines": [
+        "1·2차 시기 실패 뒤 마지막 3차 시기",
+        "밀라노·코르티나 하프파이프 금메달"
+      ],
+      "source_ids": [
+        "c1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "X게임 최연소 우승",
+      "value": "14",
+      "unit": "세",
+      "lines": [
+        "2023년 애스펀 X게임 슈퍼파이프 우승",
+        "클로이 김의 최연소 기록 경신"
+      ],
+      "source_ids": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "부상 뒤 받은 수술",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "2024년 라악스 훈련 중 척추 골절",
+        "1년 뒤 같은 대회에서 다시 시상대"
+      ],
+      "source_ids": [
+        "c3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "아버지가 사준 첫 보드",
+      "value": "5만",
+      "unit": "원",
+      "lines": [
+        "7살 때 떼를 써 얻은 첫 스노보드",
+        "시즌권 없이 걸어 올라가 탔다"
+      ],
+      "source_ids": [
+        "c4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "월드컵 우승(올림픽 전)",
+      "value": "4",
+      "unit": "회",
+      "lines": [
+        "2023.12 코퍼마운틴 첫 우승,",
+        "2025~26 시즌 3개 대회 연속 우승"
+      ],
+      "source_ids": [
+        "c5",
+        "c3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "올림픽 금메달 당시 나이",
+      "value": "17",
+      "unit": "세",
+      "lines": [
+        "2008년 11월생, 만 17세에",
+        "한국 설상 종목 첫 올림픽 금메달"
+      ],
+      "source_ids": [
+        "c1",
+        "c6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/choi-gaon-20261222.jpg",
+    "cutout": "portraits/cutouts/choi-gaon-20261222.png",
+    "credit": "Korea.net(청와대), CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_hosts_luncheon_to_celebrate_Olympic_national_team_-_55131390783.jpg",
+    "usage_rights": "CC BY-SA 4.0 — 2026.3.5 청와대 올림픽 선수단 오찬 단체사진에서 잘라 배경 제거",
+    "layout": {
+      "scale": 0.85,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "c1",
+      "name": "뉴시스 — '사상 첫 올림픽 金→올해의 선수' 스노보드 최가온",
+      "url": "https://mobile.newsis.com/view/NISX20261221_0003917929",
+      "as_of": "2026-12-21"
+    },
+    {
+      "id": "c2",
+      "name": "X Games — Gaon Choi 선수 프로필",
+      "url": "https://www.xgames.com/athletes/gaon-choi/",
+      "as_of": "2026-12-22"
+    },
+    {
+      "id": "c3",
+      "name": "FIS — Gaon Choi: The Crystal Globe interview",
+      "url": "https://www.fis-ski.com/snowboard-park-and-pipe/news/2025-26/gaon-choi-the-crystal-globe-interview",
+      "as_of": "2026-07-24"
+    },
+    {
+      "id": "c4",
+      "name": "뉴시스 — 최가온 인터뷰(첫 스노보드)",
+      "url": "https://www.newsis.com/view/NISX20260106_0003467177",
+      "as_of": "2026-01-06"
+    },
+    {
+      "id": "c5",
+      "name": "FIS — Gaon Choi 월드컵 경기 기록",
+      "url": "https://www.fis-ski.com/DB/general/athlete-biography.html?categorycode=WC&competitorid=264594&type=result&sectorcode=SB",
+      "as_of": "2026-12-22"
+    },
+    {
+      "id": "c6",
+      "name": "FIS — Gaon Choi 선수 프로필",
+      "url": "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=264594&sectorcode=sb",
+      "as_of": "2026-12-22"
+    }
+  ],
+  "source_line": "FIS, X Games, 뉴시스",
+  "featured": true,
+  "status": "published",
+  "image": "images/choi-gaon-20261222.png",
+  "seq": 38,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "3c0a6e5538b8a27e70c63ec1c23f9eded2c4e391cebe9de39f2351f55827260d"
+}

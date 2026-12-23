@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "name": "김주원",
+  "slug": "kim-joo-won",
+  "published_at": "2026-12-24",
+  "category": "sports",
+  "subtitle": "전체 6순위 신인에서 KBO 최고액 유격수로",
+  "article_title": "24세에 310억원…프로야구 최고 몸값의 주인공",
+  "description": [
+    "NC 다이노스가 23일 유격수 김주원과 10년 최대 310억원에 비FA 다년계약을 맺었습니다.",
+    "옵션 58억원을 포함한 금액으로, KBO리그 단일 계약 최고액입니다.",
+    "2027·2028시즌 뒤에는 메이저리그 포스팅을 신청할 수 있습니다."
+  ],
+  "keywords": [
+    "김주원",
+    "NC 다이노스",
+    "비FA 다년계약",
+    "골든글러브",
+    "유격수",
+    "스위치히터"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "10년 최대 계약 총액",
+      "value": "310억",
+      "unit": "원",
+      "lines": [
+        "연봉 252억 + 옵션 58억원",
+        "구자욱의 최대 308억원 넘어"
+      ],
+      "source_ids": [
+        "b1",
+        "b2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "2021 신인 드래프트",
+      "value": "6",
+      "unit": "순위",
+      "lines": [
+        "유신고 졸업, NC 2차 1라운드",
+        "데뷔 시즌 69경기 5홈런"
+      ],
+      "source_ids": [
+        "b4",
+        "b3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "2025년 정규시즌 출전",
+      "value": "144",
+      "unit": "경기",
+      "lines": [
+        "한 경기도 빠지지 않은 시즌",
+        "타율 0.289, 44도루"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "양손 타격을 시작한 때",
+      "value": "5",
+      "unit": "학년",
+      "lines": [
+        "초등학생 때 집에서 아버지와 연습",
+        "중학교에서 본격 훈련"
+      ],
+      "source_ids": [
+        "b6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "2025 골든글러브 득표율",
+      "value": "82.3",
+      "unit": "%",
+      "lines": [
+        "316표 중 260표",
+        "생애 첫 황금장갑"
+      ],
+      "source_ids": [
+        "b5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "2026년 개인 최다 홈런",
+      "value": "18",
+      "unit": "홈런",
+      "lines": [
+        "종전 최다는 2025년 15개",
+        "타율 0.280, 30도루"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-joo-won-20261224.jpg",
+    "cutout": "portraits/cutouts/kim-joo-won-20261224.png",
+    "credit": "NC 다이노스 제공",
+    "source_url": "https://www.hani.co.kr/arti/sports/baseball/1293323.html",
+    "usage_rights": "NC 다이노스 제공 보도사진(2026-12-23 계약 발표) — 2026-12-24 사용자가 사용 승인(구단의 별도 이용 허가는 미확인)",
+    "layout": {
+      "scale": 0.58,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "한겨레 — NC, 김주원과 10년 최대 310억원 계약…KBO 신기록",
+      "url": "https://www.hani.co.kr/arti/sports/baseball/1293323.html",
+      "as_of": "2026-12-23"
+    },
+    {
+      "id": "b2",
+      "name": "KBO 게재(OSEN) — NC 김주원과 10년 총액 310억 비FA 다년계약",
+      "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=560248",
+      "as_of": "2026-12-23"
+    },
+    {
+      "id": "b3",
+      "name": "KBO — 김주원 통산 기록",
+      "url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=51907",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "b4",
+      "name": "KBO — 김주원 선수 정보",
+      "url": "https://www.koreabaseball.com/Record/Player/HitterDetail/Basic.aspx?playerId=51907",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "b5",
+      "name": "KBO 게재(OSEN) — 김주원 생애 첫 유격수 골든글러브",
+      "url": "https://www.koreabaseball.com/MediaNews/News/KboPhoto/View.aspx?bdSe=515610",
+      "as_of": "2025-12-09"
+    },
+    {
+      "id": "b6",
+      "name": "MBC — 김주원 인터뷰",
+      "url": "https://imnews.imbc.com/newszoomin/maxmlb/6762727_29222.html",
+      "as_of": "2025-10-04"
+    }
+  ],
+  "source_line": "KBO, 한겨레, OSEN, MBC",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-joo-won-20261224.png",
+  "seq": 42,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "4a2adaeb5e558bc6288f65646da8726b88ea68bd4b06f9a282d788df4a0f44bc"
+}

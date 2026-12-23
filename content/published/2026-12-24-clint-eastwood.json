@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "name": "클린트 이스트우드",
+  "slug": "clint-eastwood",
+  "published_at": "2026-12-24",
+  "category": "culture",
+  "subtitle": "이름 없는 총잡이에서 아카데미 감독으로",
+  "article_title": "94세에도 영화를 찍었다…96세에 떠난 할리우드의 거장",
+  "description": [
+    "배우이자 감독 클린트 이스트우드가 22일(현지시간) 96세로 세상을 떠났습니다.",
+    "서부극의 이름 없는 총잡이로 스타가 됐고, 감독으로 아카데미 작품상과 감독상을 두 번씩 받았습니다.",
+    "마지막 연출작은 94세에 내놓은 '배심원 2번'입니다."
+  ],
+  "keywords": [
+    "클린트 이스트우드",
+    "배심원 2번",
+    "용서받지 못한 자",
+    "밀리언 달러 베이비",
+    "황야의 무법자",
+    "아카데미상"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "1930~2026",
+      "value": "96",
+      "unit": "세",
+      "lines": [
+        "22일 캘리포니아 카멀의",
+        "자신의 목장에서 별세"
+      ],
+      "source_ids": [
+        "a1"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "세계에 이름을 알린 3부작",
+      "value": "3",
+      "unit": "편",
+      "lines": [
+        "황야의 무법자 → 석양의 건맨",
+        "→ 석양의 무법자"
+      ],
+      "source_ids": [
+        "a6",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "감독으로 산 시간",
+      "value": "53",
+      "unit": "년",
+      "lines": [
+        "1971년 감독 데뷔",
+        "→ 2024년 배심원 2번"
+      ],
+      "source_ids": [
+        "a2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "시장 선거 득표율",
+      "value": "72",
+      "unit": "%",
+      "lines": [
+        "1986년 카멀 시장 선거에서",
+        "현직 시장을 꺾고 당선"
+      ],
+      "source_ids": [
+        "a5",
+        "a4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "작품상·감독상 2번씩",
+      "value": "4",
+      "unit": "회",
+      "lines": [
+        "용서받지 못한 자,",
+        "밀리언 달러 베이비"
+      ],
+      "source_ids": [
+        "a6",
+        "a2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "마지막 연출작 개봉 때",
+      "value": "94",
+      "unit": "세",
+      "lines": [
+        "2024년 법정 드라마",
+        "'배심원 2번' 개봉"
+      ],
+      "source_ids": [
+        "a3",
+        "a2"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/clint-eastwood-20261224.jpg",
+    "cutout": "portraits/cutouts/clint-eastwood-20261224.png",
+    "credit": "Wikimedia Commons(1964년 황야의 무법자 홍보 사진)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_-_1960s.JPG",
+    "usage_rights": "Public domain — 위키미디어 공용 PD-Pre1978 표기(1964년 영화사 홍보 사진)",
+    "layout": {
+      "scale": 0.62,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "AP — Clint Eastwood, star and Oscar winner, dies at 96",
+      "url": "https://apnews.com/article/71c7109f48464406a64c1347ecdfbb63",
+      "as_of": "2026-12-23"
+    },
+    {
+      "id": "a2",
+      "name": "AP — Clint Eastwood dies: A list of his notable films",
+      "url": "https://apnews.com/article/68402c2c9a5a408e63c5a550576a8f4a",
+      "as_of": "2026-12-23"
+    },
+    {
+      "id": "a3",
+      "name": "AP — The 'Juror #2' cast on working with Clint Eastwood",
+      "url": "https://apnews.com/article/e481412b89da33949ef4317d645edc9e",
+      "as_of": "2024-10-30"
+    },
+    {
+      "id": "a4",
+      "name": "Carmel-by-the-Sea — Mayor Clint Eastwood",
+      "url": "https://www.carmelcalifornia.com/mayor-clint-eastwood/",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "a5",
+      "name": "Los Angeles Times — 1986년 카멀 시장 선거 보도",
+      "url": "https://www.latimes.com/archives/la-xpm-1986-04-09-mn-3527-story.html",
+      "as_of": "1986-04-09"
+    },
+    {
+      "id": "a6",
+      "name": "미국 영화예술과학아카데미 — Clint Eastwood",
+      "url": "https://www.oscars.org/collection-highlights/clint-eastwood",
+      "as_of": "2026-12-24"
+    }
+  ],
+  "source_line": "AP, 미국 영화예술과학아카데미, LA타임스",
+  "featured": true,
+  "status": "published",
+  "image": "images/clint-eastwood-20261224.png",
+  "seq": 41,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "2a56ff0b34b9c307a6085845c2d992c8f732091bb25c8b0f3111bb417903e35b"
+}

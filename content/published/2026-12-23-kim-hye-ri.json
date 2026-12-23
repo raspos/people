@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "name": "김혜리",
+  "slug": "kim-hye-ri",
+  "published_at": "2026-12-23",
+  "category": "sports",
+  "subtitle": "가장 늦게 찾아온 생애 첫 올해의 선수상",
+  "article_title": "149경기를 뛰고서야…36세에 처음 올해의 선수가 된 김혜리",
+  "description": [
+    "수원FC 위민 수비수 김혜리가 22일 KFA 어워즈에서 생애 첫 올해의 선수상을 받았습니다.",
+    "만 36세로, 2010년 남녀 분리 시상 이후 최고령 수상입니다.",
+    "수상 소식에 오랜 친구 지소연이 케이크를 들고 집으로 찾아왔습니다."
+  ],
+  "keywords": [
+    "김혜리",
+    "여자축구",
+    "수원FC 위민",
+    "KFA 어워즈",
+    "올해의 선수",
+    "지소연"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "역대 최고령 올해의 선수",
+      "value": "36",
+      "unit": "세",
+      "lines": [
+        "2010년 남녀 분리 시상 이후 최고령",
+        "종전 기록은 2016년 김정미 32세"
+      ],
+      "source_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "A매치 출전",
+      "value": "149",
+      "unit": "경기",
+      "lines": [
+        "한국 여자축구 대표 수비수",
+        "국가대표팀 주장도 지냈다"
+      ],
+      "source_ids": [
+        "a2",
+        "a1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "여자 월드컵 본선",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "2015·2019·2023년",
+        "세 대회 연속 출전"
+      ],
+      "source_ids": [
+        "a1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "'스타킹' 동반 출연",
+      "value": "16",
+      "unit": "년",
+      "lines": [
+        "2010년 지소연과 예능 출연,",
+        "16년 뒤 케이크 들고 온 지소연"
+      ],
+      "source_ids": [
+        "a4",
+        "a1"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "올해의 선수 최종 점수",
+      "value": "33.3",
+      "unit": "점",
+      "lines": [
+        "역대 최다 8회 수상자",
+        "지소연(25.0점)을 제쳤다"
+      ],
+      "source_ids": [
+        "a1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "AFC 올해의 선수 최종 후보",
+      "value": "2",
+      "unit": "회",
+      "lines": [
+        "2023년 이어 2026년에도 후보",
+        "두 차례 오른 첫 한국 선수"
+      ],
+      "source_ids": [
+        "a3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-hye-ri-20261223.jpg",
+    "cutout": "portraits/cutouts/kim-hye-ri-20261223.png",
+    "credit": "대한축구협회 제공",
+    "source_url": "https://www.yna.co.kr/view/AKR20261222151700007",
+    "usage_rights": "대한축구협회 제공 보도사진(2026.3.2 아시안컵 이란전, 연합뉴스 게재) — 2026-12-23 사용자가 사용 승인(제공 기관의 별도 이용 허가는 미확인)",
+    "layout": {
+      "scale": 0.76,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "연합뉴스 — 김혜리, 만 36세에 생애 첫 KFA 올해의 선수상",
+      "url": "https://www.yna.co.kr/view/AKR20261222151700007",
+      "as_of": "2026-12-22"
+    },
+    {
+      "id": "a2",
+      "name": "대한축구협회 — 선수별 A매치 기록: 김혜리(1990.06.25)",
+      "url": "https://www.kfa.or.kr/archive/player_record.php?search_val=%EA%B9%80%ED%98%9C%EB%A6%AC",
+      "as_of": "2026-12-23"
+    },
+    {
+      "id": "a3",
+      "name": "AFC — AFC Awards Bangkok 2026 최종 후보",
+      "url": "https://www.the-afc.com/en/about_afc/afc_annual_awards.html/news/afc-awards-bangkok-2026-asias-finest-vie-player-of-the-year-glory",
+      "as_of": "2026-11"
+    },
+    {
+      "id": "a4",
+      "name": "조선일보(OSEN) — '스타킹', 女축구대표 3인방 지소연-김혜리-문소리 출연",
+      "url": "https://www.chosun.com/site/data/html_dir/2010/08/11/2010081101529.html",
+      "as_of": "2010-08-11"
+    }
+  ],
+  "source_line": "연합뉴스, 대한축구협회, AFC, 조선일보",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-hye-ri-20261223.png",
+  "seq": 39,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "d770ba9bced1f5abab248f1799fd3ef8767ee0d69549ddc6fe59e4b2e76077dd"
+}

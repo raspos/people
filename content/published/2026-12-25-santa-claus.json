@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "name": "산타클로스",
+  "slug": "santa-claus",
+  "published_at": "2026-12-25",
+  "category": "culture",
+  "subtitle": "실존한 주교에서 태어난 전설 속 인물",
+  "article_title": "4세기 성직자는 어떻게 빨간 옷의 산타클로스가 됐을까",
+  "description": [
+    "산타클로스는 4세기 미라의 주교 성 니콜라스를 모델로 태어난 전설 속 인물입니다.",
+    "시와 삽화, 광고를 거치며 순록 썰매와 빨간 옷을 갖췄습니다.",
+    "루돌프는 1939년 미국 백화점의 홍보용 이야기에서 나왔습니다."
+  ],
+  "keywords": [
+    "산타클로스",
+    "성 니콜라스",
+    "크리스마스",
+    "루돌프",
+    "토머스 내스트",
+    "NORAD"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "모델이 된 성 니콜라스",
+      "value": "4",
+      "unit": "세기",
+      "lines": [
+        "오늘날 튀르키예 땅 미라의 주교",
+        "선물을 나눴다는 전승의 주인공"
+      ],
+      "source_ids": [
+        "b1",
+        "b2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "썰매를 끄는 순록",
+      "value": "8",
+      "unit": "마리",
+      "lines": [
+        "1823년 신문에 실린 시에 등장",
+        "루돌프는 아직 없었다"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "토머스 내스트의 산타",
+      "value": "1863",
+      "unit": "년",
+      "lines": [
+        "하퍼스 위클리에 첫 산타 삽화",
+        "북극에 산다는 설정도 그가"
+      ],
+      "source_ids": [
+        "b8",
+        "b3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "산타에게 건 전화",
+      "value": "1955",
+      "unit": "년",
+      "lines": [
+        "아이가 잘못 건 곳은 방공사령부",
+        "NORAD 산타 추적의 시작"
+      ],
+      "source_ids": [
+        "b7"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "코카콜라 광고 속 산타",
+      "value": "1931",
+      "unit": "년",
+      "lines": [
+        "빨간 옷 산타를 널리 퍼뜨린 광고",
+        "발명한 것은 아니다"
+      ],
+      "source_ids": [
+        "b5",
+        "b4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "루돌프 이야기책",
+      "value": "250만",
+      "unit": "부",
+      "lines": [
+        "1939년 백화점 홍보용 책자",
+        "첫해에만 250만부 넘게 배포"
+      ],
+      "source_ids": [
+        "b6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/santa-claus-20261225.jpg",
+    "cutout": "portraits/cutouts/santa-claus-20261225.png",
+    "credit": "FinnishGovernment / CC BY 2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:North-South_Summit_21_December_2024._Saariselk%C3%A4,_Finland_-_24.jpg",
+    "usage_rights": "CC BY 2.0(출처 표시, 배경 제거함)",
+    "layout": {
+      "scale": 0.76,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "Medievalists.net — From St. Nicholas to Santa Claus",
+      "url": "https://www.medievalists.net/2023/12/from-st-nicholas-to-santa-claus/",
+      "as_of": "2023-12-23"
+    },
+    {
+      "id": "b2",
+      "name": "Smithsonian Magazine — The Evolving Face of Santa",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/evolving-face-santa-smithsonian-vast-collections-180953571/",
+      "as_of": "2014-12-11"
+    },
+    {
+      "id": "b3",
+      "name": "미국 의회도서관 — A Visit from Santa",
+      "url": "https://blogs.loc.gov/loc/2020/12/a-visit-from-santa-who-you-might-not-recognize/",
+      "as_of": "2020-12"
+    },
+    {
+      "id": "b4",
+      "name": "미국 의회도서관 — The Changing Geography of the Gift Giver",
+      "url": "https://blogs.loc.gov/maps/2024/12/the-changing-geography-of-the-gift-giver/",
+      "as_of": "2024-12-13"
+    },
+    {
+      "id": "b5",
+      "name": "코카콜라 — Haddon Sundblom and the Coca-Cola Santas",
+      "url": "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "b6",
+      "name": "미국 의회도서관 — Rudolph's First Starring Film Role",
+      "url": "https://blogs.loc.gov/now-see-hear/2014/12/rudolph-the-red-nosed-reindeers-first-starring-film-role/",
+      "as_of": "2014-12"
+    },
+    {
+      "id": "b7",
+      "name": "NORAD — NORAD Tracks Santa",
+      "url": "https://www.norad.mil/NORAD-Tracks-Santa/",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "b8",
+      "name": "Smithsonian Magazine — A Civil War Cartoonist Created the Modern Image of Santa Claus",
+      "url": "https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-union-propaganda-180971074/",
+      "as_of": "2018-12-19"
+    }
+  ],
+  "source_line": "미국 의회도서관, 스미스소니언, 코카콜라, NORAD",
+  "featured": true,
+  "status": "published",
+  "image": "images/santa-claus-20261225.png",
+  "seq": 44,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "e3120291e29919f0c813d557689251824100f47bf49d7593ccbf856fac0d4ad8"
+}

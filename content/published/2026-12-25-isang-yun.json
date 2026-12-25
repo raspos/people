@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "name": "윤이상",
+  "slug": "isang-yun",
+  "published_at": "2026-12-25",
+  "category": "culture",
+  "subtitle": "동양과 서양의 음악을 이은 작곡가",
+  "article_title": "고향에 돌아오기까지 49년, 누명을 벗기까지 59년",
+  "description": [
+    "작곡가 윤이상(1917~1995)이 24일 동백림 사건 재심에서 무죄를 선고받았습니다.",
+    "1967년 사건 발생 59년, 세상을 떠난 지 31년 만입니다.",
+    "간첩 혐의는 당시에도 무죄였고, 이번에 국가보안법 위반 등 남은 유죄가 뒤집혔습니다."
+  ],
+  "keywords": [
+    "윤이상",
+    "동백림 사건",
+    "재심 무죄",
+    "통영",
+    "심청",
+    "작곡가"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "재심 무죄까지",
+      "value": "59",
+      "unit": "년",
+      "lines": [
+        "1967년 동백림 사건 →",
+        "2026년 12월 24일 무죄"
+      ],
+      "source_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "유럽 유학길에 오른 나이",
+      "value": "38",
+      "unit": "세",
+      "lines": [
+        "통영·부산의 음악교사에서",
+        "1956년 파리로 유학"
+      ],
+      "source_ids": [
+        "a3",
+        "a4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "동양과 서양을 이은 작품",
+      "value": "100",
+      "unit": "곡",
+      "lines": [
+        "유럽에서 쓴 작품만 100곡 이상",
+        "한국 전통음악과 현대음악을 잇다"
+      ],
+      "source_ids": [
+        "a3",
+        "a4"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "올림픽에 오른 심청",
+      "value": "1972",
+      "unit": "년",
+      "lines": [
+        "뮌헨 올림픽 문화축전에서",
+        "오페라 '심청' 초연"
+      ],
+      "source_ids": [
+        "a7",
+        "a3"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "1980년대에 쓴 교향곡",
+      "value": "5",
+      "unit": "편",
+      "lines": [
+        "서로 이어지는 다섯 편",
+        "평화와 화해를 담은 후기"
+      ],
+      "source_ids": [
+        "a4",
+        "a5"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "통영으로 돌아오기까지",
+      "value": "49",
+      "unit": "년",
+      "lines": [
+        "1969년 한국을 떠나",
+        "2018년 유해로 귀향"
+      ],
+      "source_ids": [
+        "a6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/isang-yun-20261225.jpg",
+    "cutout": "portraits/cutouts/isang-yun-20261225.png",
+    "credit": "Wikimedia Commons(1970년, 촬영자 미상)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Isang_Yun_in_front_of_the_poster_of_a_concert_on_his_composition.jpg",
+    "usage_rights": "Public domain — 위키미디어 공용 PD-South Korea 표기(윤이상평화재단·통영국제음악재단 보유 사진)",
+    "layout": {
+      "scale": 0.62,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "연합뉴스 — '동백림 사건' 윤이상, 59년 만에 재심 무죄",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261224124800004",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "a2",
+      "name": "MBC — '동백림 사건' 작곡가 윤이상, 59년 만에 재심 무죄",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10002995_36918.html",
+      "as_of": "2026-12-24"
+    },
+    {
+      "id": "a3",
+      "name": "통영국제음악재단 — 작곡가 윤이상",
+      "url": "https://www.timf.org/kr/sub/business/yoon_life.asp",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "a4",
+      "name": "국제윤이상협회 — Isang Yun Biography",
+      "url": "https://yun-gesellschaft.de/en/isang-yun-en/biography/",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "a5",
+      "name": "Boosey & Hawkes — Isang Yun",
+      "url": "https://www.boosey.com/pages/cr/composer/composer_main?composerid=2698",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "a6",
+      "name": "코리아넷뉴스 — 49년만에 통영에 귀향한 작곡가 윤이상",
+      "url": "https://www.korean-culture.org/koreanet/view.do?seq=10181",
+      "as_of": "2018-03-30"
+    },
+    {
+      "id": "a7",
+      "name": "연합뉴스 — 마침내 돌아온 윤이상 오페라 '심청'",
+      "url": "https://www.yna.co.kr/view/AKR20221119034600005",
+      "as_of": "2022-11-19"
+    }
+  ],
+  "source_line": "연합뉴스, MBC, 통영국제음악재단, 국제윤이상협회",
+  "featured": true,
+  "status": "published",
+  "image": "images/isang-yun-20261225.png",
+  "seq": 43,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "6a8332c6ae7df99a56451421542377ae27efa7c5284ed446c4fb3dd6441fdc84"
+}

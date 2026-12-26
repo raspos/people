@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "name": "김주애",
+  "slug": "kim-ju-ae",
+  "published_at": "2026-12-26",
+  "category": "politics",
+  "subtitle": "공개활동으로 본 김정은의 딸",
+  "article_title": "첫 등장 이후 4년…숫자로 살펴본 북한의 후계 구도",
+  "description": [
+    "김정은 북한 국무위원장의 딸 김주애가 처음 공개된 지 4년이 지났습니다.",
+    "국정원과 전문가들은 공개활동을 근거로 후계 가능성을 분석합니다.",
+    "북한이 후계자 지명이나 공식 직책을 발표한 적은 없습니다."
+  ],
+  "keywords": [
+    "김주애",
+    "김정은",
+    "북한",
+    "후계 구도",
+    "국정원",
+    "세종연구소"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "첫 공개 이후",
+      "value": "4",
+      "unit": "년",
+      "lines": [
+        "2022년 11월 미사일 발사 현장 →",
+        "2026년 12월 스키장 준공식"
+      ],
+      "source_ids": [
+        "b1",
+        "b2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "공개활동",
+      "value": "72",
+      "unit": "회",
+      "lines": [
+        "2022년 11월~2026년 8월",
+        "정성장 세종연구소 부소장 집계"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "군사 분야 비중",
+      "value": "55.6",
+      "unit": "%",
+      "lines": [
+        "72회 중 40회가 군사 활동",
+        "경제·민생은 16회"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "이름을 알린 로드먼",
+      "value": "2013",
+      "unit": "년",
+      "lines": [
+        "방북한 NBA 스타 로드먼이",
+        "가디언에 '주애' 이름 공개"
+      ],
+      "source_ids": [
+        "b6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "첫 해외 방문",
+      "value": "2025",
+      "unit": "년",
+      "lines": [
+        "9월 김정은 방중에 동행",
+        "공개된 첫 해외 일정"
+      ],
+      "source_ids": [
+        "b1"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "공개된 공식 직책",
+      "value": "0",
+      "unit": "개",
+      "lines": [
+        "9차 당대회에서도 직책 없어",
+        "후계자 지명 발표도 없었다"
+      ],
+      "source_ids": [
+        "b4",
+        "b3"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-ju-ae-20261226.jpg",
+    "cutout": "portraits/cutouts/kim-ju-ae-20261226.png",
+    "credit": "조선중앙통신(연합뉴스 배포)",
+    "source_url": "https://www.yna.co.kr/view/AKR20261226008400504",
+    "usage_rights": "2026-12-26 공개 조선중앙통신 사진, 연합뉴스 표기: 국내에서만 사용가능, 재배포 금지. 별도 이용 허락 미확인 (2026-12-26 사용자가 이 사진 사용을 승인, 저작권자 허락과는 별개)",
+    "layout": {
+      "scale": 0.5,
+      "offset_x": -65,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "한겨레 — 12살 김주애 첫 '국외 후계자 수업'",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1216693.html",
+      "as_of": "2025-09-04"
+    },
+    {
+      "id": "b2",
+      "name": "연합뉴스 — 김정은, 삼지연 스키휴양지 준공식 참석",
+      "url": "https://www.yna.co.kr/view/AKR20261226008400504",
+      "as_of": "2026-12-26"
+    },
+    {
+      "id": "b3",
+      "name": "월간중앙 — 72회 공개활동으로 해부한 김주애 후계 구도(정성장)",
+      "url": "https://www.m-joongang.com/news/articleView.html?idxno=403307",
+      "as_of": "2026-11"
+    },
+    {
+      "id": "b4",
+      "name": "세종연구소 — 김주애 후계 구도 연구(정성장)",
+      "url": "https://www.sejong.org/web/boad/1/egoread.php?bd=78&itm=&pg=1&seq=13231&txt=",
+      "as_of": "2026"
+    },
+    {
+      "id": "b5",
+      "name": "연합뉴스 — 국정원 국정감사 보고",
+      "url": "https://www.yna.co.kr/view/AKR20261029147551001",
+      "as_of": "2026-10-29"
+    },
+    {
+      "id": "b6",
+      "name": "The Guardian — Dennis Rodman gives away name of Kim Jong-un's daughter",
+      "url": "https://www.theguardian.com/world/2013/sep/09/dennis-rodman-north-korea-baby-name",
+      "as_of": "2013-09-09"
+    }
+  ],
+  "source_line": "세종연구소, 월간중앙, 연합뉴스, 한겨레, 가디언",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-ju-ae-20261226.png",
+  "seq": 46,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "6af818a2c3f9e0e7b839544bbe35b78ca57022511b4ccc629e5d74e2b24792bd"
+}

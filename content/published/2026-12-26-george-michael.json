@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "name": "조지 마이클",
+  "slug": "george-michael",
+  "published_at": "2026-12-26",
+  "category": "culture",
+  "subtitle": "'라스트 크리스마스'를 남긴 영국의 팝스타",
+  "article_title": "크리스마스에 떠난 가수, 10년 뒤 크리스마스에 다시 1위",
+  "description": [
+    "조지 마이클이 만든 왬의 '라스트 크리스마스'가 2026년 영국 크리스마스 1위에 올랐습니다.",
+    "2016년 12월 25일 53세로 세상을 떠난 지 꼭 10년 만입니다.",
+    "같은 녹음으로 크리스마스 1위를 세 번 차지한 첫 기록입니다."
+  ],
+  "keywords": [
+    "조지 마이클",
+    "왬",
+    "라스트 크리스마스",
+    "크리스마스 1위",
+    "Wham!",
+    "그래미"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "세상을 떠난 지",
+      "value": "10",
+      "unit": "년",
+      "lines": [
+        "2016년 성탄절 53세로 별세 →",
+        "2026년 성탄절 다시 1위"
+      ],
+      "source_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "영국 크리스마스 1위",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "2023년, 2024년, 2026년",
+        "'라스트 크리스마스'로 정상"
+      ],
+      "source_ids": [
+        "a1"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "영국 누적 스트리밍",
+      "value": "6억6270만",
+      "unit": "회",
+      "lines": [
+        "영국에서 가장 많이 스트리밍된",
+        "크리스마스 노래"
+      ],
+      "source_ids": [
+        "a1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "왬의 고별 공연",
+      "value": "7만2000",
+      "unit": "명",
+      "lines": [
+        "1986년 6월 28일 런던 웸블리",
+        "공연을 끝으로 왬 해체"
+      ],
+      "source_ids": [
+        "a5",
+        "a6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "전 세계 음반 판매",
+      "value": "1억2000만",
+      "unit": "장",
+      "lines": [
+        "1억2000만장 이상",
+        "소니뮤직 소개 기준"
+      ],
+      "source_ids": [
+        "a3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "그래미 수상",
+      "value": "2",
+      "unit": "회",
+      "lines": [
+        "아레사 프랭클린과의 듀엣,",
+        "솔로 앨범 'Faith'로"
+      ],
+      "source_ids": [
+        "a4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/george-michael-20261226.jpg",
+    "cutout": "portraits/cutouts/george-michael-20261226.png",
+    "credit": "Louise Palanker, CC BY-SA 2.0 (배경 제거)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:George_Michael_in_the_mid_1980s.jpg",
+    "usage_rights": "CC BY-SA 2.0 — 1984~1985년 촬영",
+    "layout": {
+      "scale": 0.54,
+      "offset_x": 14,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "Official Charts — Wham!'s Last Christmas crowned Christmas Number 1",
+      "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "a2",
+      "name": "ITV News — Wham! claim Christmas number one",
+      "url": "https://www.itv.com/news/2026-12-25/wham-claim-christmas-number-one-on-10th-anniversary-of-george-michael-death",
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "a3",
+      "name": "Sony Music UK — George Michael",
+      "url": "https://www.sonymusic.co.uk/artist/george-michael/",
+      "as_of": "2026-12-26"
+    },
+    {
+      "id": "a4",
+      "name": "Recording Academy — George Michael",
+      "url": "https://www.grammy.com/artists/george-michael/12041",
+      "as_of": "2026-12-26"
+    },
+    {
+      "id": "a5",
+      "name": "The Current — Wham! played their farewell concert",
+      "url": "https://www.thecurrent.org/feature/2026/06/28/june-28-in-music-history-wham-played-their-farewell-concert",
+      "as_of": "2026-06-28"
+    },
+    {
+      "id": "a6",
+      "name": "Smooth Radio — Wham! at Wembley, 1986",
+      "url": "https://www.smoothradio.com/artists/george-michael/last-performance-wham-wembley-1986-video/",
+      "as_of": "2026-12-26"
+    }
+  ],
+  "source_line": "오피셜 차트, 소니뮤직, 그래미, The Current",
+  "featured": true,
+  "status": "published",
+  "image": "images/george-michael-20261226.png",
+  "seq": 45,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "e898fffb02d6b604612da5be5becaa228eaf67ec5cdab5f5d1d60c252fcdbb47"
+}

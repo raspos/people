@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "name": "호산 스님",
+  "slug": "hosan",
+  "published_at": "2026-12-27",
+  "category": "sports",
+  "subtitle": "스노보드 타는 봉선사 주지",
+  "article_title": "절에 스노보드 경기장을 만든 스님, 올림픽 메달리스트를 키우다",
+  "description": [
+    "남양주 봉선사 경내에서 12월 26일 스노보드 대회 '달마배'가 열렸습니다.",
+    "주지 호산 스님은 20년 넘게 이 대회를 이어왔습니다.",
+    "2026년 동계올림픽 스노보드 메달리스트 3명도 달마배를 거쳤습니다."
+  ],
+  "keywords": [
+    "호산 스님",
+    "봉선사",
+    "달마배",
+    "스노보드",
+    "최가온",
+    "김상겸",
+    "유승은"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "달마배 스노보드 대회",
+      "value": "21",
+      "unit": "회",
+      "lines": [
+        "올해는 봉선사 경내 특설 슬로프",
+        "전국에서 100여 명 참가"
+      ],
+      "source_ids": [
+        "a1",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "달마배 거친 메달리스트",
+      "value": "3",
+      "unit": "명",
+      "lines": [
+        "최가온, 김상겸, 유승은",
+        "2026 동계올림픽 금·은·동"
+      ],
+      "source_ids": [
+        "a2",
+        "a4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "스노보드와의 인연",
+      "value": "30여",
+      "unit": "년",
+      "lines": [
+        "1995년 스키장에 기도하러",
+        "갔다가 스노보드에 매료"
+      ],
+      "source_ids": [
+        "a4",
+        "a2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "출가한 나이",
+      "value": "14",
+      "unit": "세",
+      "lines": [
+        "태권도 배우던 소년",
+        "무술하는 스님 보고 출가"
+      ],
+      "source_ids": [
+        "a5"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "대회 한 번 여는 비용",
+      "value": "최대 1억",
+      "unit": "원",
+      "lines": [
+        "5000만원에서 1억원까지",
+        "사찰·후원사 도움으로 마련"
+      ],
+      "source_ids": [
+        "a4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "스노보드 장학금",
+      "value": "1700만",
+      "unit": "원",
+      "lines": [
+        "5월 한맘불자회 전달식",
+        "선수·꿈나무 12명에게"
+      ],
+      "source_ids": [
+        "a6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/hosan-20261227.jpg",
+    "cutout": "portraits/cutouts/hosan-20261227.png",
+    "credit": "중앙일보",
+    "source_url": "",
+    "usage_rights": "중앙일보 사진 — 2026-12-27 사용자가 사진을 제공하고 사용을 승인. 원문 주소 미확인",
+    "layout": {
+      "scale": 0.72,
+      "offset_x": -34,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "연합뉴스 — 봉선사서 26일 '달마배 스노보드' 대회",
+      "url": "https://www.yna.co.kr/view/AKR20261221092300007",
+      "as_of": "2026-12-21"
+    },
+    {
+      "id": "a2",
+      "name": "MBN — 천년 고찰 스노보드 대회",
+      "url": "https://mbn.co.kr/pages/vod/_programView.mbn?bcastSeqNo=1437012",
+      "as_of": "2026-12-26"
+    },
+    {
+      "id": "a3",
+      "name": "전자신문 — 경기도교육청, 호산 스님에게 감사패",
+      "url": "https://www.etnews.com/20261226000069",
+      "as_of": "2026-12-26"
+    },
+    {
+      "id": "a4",
+      "name": "연합뉴스 — '달마 키즈' 키운 호산스님 인터뷰",
+      "url": "https://www.yna.co.kr/view/AKR20260212201300005",
+      "as_of": "2026-02-13"
+    },
+    {
+      "id": "a5",
+      "name": "서울신문 — [김문이 만난사람] 호산 스님",
+      "url": "https://www.seoul.co.kr/news/plan/weekenddate/2011/02/11/20110211028008",
+      "as_of": "2011-02-11"
+    },
+    {
+      "id": "a6",
+      "name": "불교신문 — 호산스님 체육훈장 거상장",
+      "url": "https://www.ibulgyo.com/news/articleViewAmp.html?idxno=444686",
+      "as_of": "2026-12-02"
+    },
+    {
+      "id": "a7",
+      "name": "현대불교 — 호산 스님 체육훈장 거상장 수훈",
+      "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=506700",
+      "as_of": "2026-12-02"
+    }
+  ],
+  "source_line": "연합뉴스, MBN, 불교신문, 서울신문",
+  "featured": true,
+  "status": "published",
+  "image": "images/hosan-20261227.png",
+  "seq": 47,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "5c6ed9ea3aa889084e0e0602ce98faedbf4f9c6bc367a44acd0fe777ad0111f0"
+}

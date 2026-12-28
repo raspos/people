@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "name": "김민수",
+  "slug": "kim-minsu",
+  "published_at": "2026-12-28",
+  "category": "sports",
+  "subtitle": "스코틀랜드 레인저스 공격수",
+  "article_title": "열 살에 스페인으로 떠난 소년, 레인저스의 10번이 되다",
+  "description": [
+    "김민수가 12월 27일 킬마녹전에서 골을 넣어 공식전 3경기 연속 득점했습니다.",
+    "열 살에 스페인으로 건너가 지로나에서 라리가에 데뷔했습니다.",
+    "2026년 8월 레인저스로 옮겨 등번호 10번을 달았습니다."
+  ],
+  "keywords": [
+    "김민수",
+    "레인저스",
+    "지로나",
+    "FC 안도라",
+    "스코틀랜드 프리미어십"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "공식전 연속 득점",
+      "value": "3",
+      "unit": "경기",
+      "lines": [
+        "12월 14일 리그컵 결승부터",
+        "27일 킬마녹전까지"
+      ],
+      "source_ids": [
+        "b5"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "라리가 데뷔",
+      "value": "18",
+      "unit": "세",
+      "lines": [
+        "2024년 10월 지로나 소속",
+        "한국인 8번째 라리가 출전"
+      ],
+      "source_ids": [
+        "b7"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "안도라 임대 시즌",
+      "value": "40",
+      "unit": "경기",
+      "lines": [
+        "2025~2026시즌 출전 기록",
+        "6골 4도움"
+      ],
+      "source_ids": [
+        "b6"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "스페인으로 떠난 나이",
+      "value": "10",
+      "unit": "세",
+      "lines": [
+        "축구 위해 바르셀로나로",
+        "지금은 등번호 10번"
+      ],
+      "source_ids": [
+        "b2",
+        "b3"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "레인저스 이적료",
+      "value": "1000만",
+      "unit": "유로",
+      "lines": [
+        "약 160억원, 현지 보도 기준",
+        "구단 공식 발표는 아님"
+      ],
+      "source_ids": [
+        "b6"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "레인저스 한국인 선수",
+      "value": "1",
+      "unit": "호",
+      "lines": [
+        "남자 1군 최초",
+        "4년 계약, 1년 연장 옵션"
+      ],
+      "source_ids": [
+        "b3",
+        "b1"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-minsu-20261228.jpg",
+    "cutout": "portraits/cutouts/kim-minsu-20261228.png",
+    "credit": "Rangers FC",
+    "source_url": "https://www.rangers.co.uk/article/minsu-kim-the-journey-behind-his-move-to-rangers/5pUpjgl4DXCgT1hDx2rWux",
+    "usage_rights": "레인저스 구단 공식 사이트 사진. 2026-12-28 사용자가 사용을 승인, 저작권자 허락과는 별개(별도 이용 허락 미확인)",
+    "layout": {
+      "scale": 0.66,
+      "offset_x": -10,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "Rangers FC — Minsu Kim signing",
+      "url": "https://www.rangers.co.uk/article/rangers-confirm-signing-of-minsu-kim-from-girona/TnXd0YC1uDZzzQqTv1s2x",
+      "as_of": "2026-08-27"
+    },
+    {
+      "id": "b2",
+      "name": "Rangers FC — Minsu Kim interview",
+      "url": "https://www.rangers.co.uk/article/minsu-kim-excited-by-the-gers-fans-passion-for-football/4QlGlpwxOlPANyuqlcGUNo",
+      "as_of": "2026-08-27"
+    },
+    {
+      "id": "b3",
+      "name": "Rangers FC — The Journey Behind His Move To Rangers",
+      "url": "https://www.rangers.co.uk/article/minsu-kim-the-journey-behind-his-move-to-rangers/5pUpjgl4DXCgT1hDx2rWux",
+      "as_of": "2026-08-31"
+    },
+    {
+      "id": "b4",
+      "name": "Girona FC — Minsu and Jastin first-team registration",
+      "url": "https://www.gironafc.cat/en/news/minsu-and-jastin-will-have-first-team-registration",
+      "as_of": "2026-08"
+    },
+    {
+      "id": "b5",
+      "name": "연합뉴스 — 김민수 3경기 연속골",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261227006300007",
+      "as_of": "2026-12-27"
+    },
+    {
+      "id": "b6",
+      "name": "연합뉴스 — 김민수, 레인저스로 이적",
+      "url": "https://www.yna.co.kr/view/AKR20260827195000007",
+      "as_of": "2026-08-27"
+    },
+    {
+      "id": "b7",
+      "name": "연합뉴스 — 김민수 라리가 데뷔",
+      "url": "https://www.yna.co.kr/view/AKR20241020008400007",
+      "as_of": "2024-10-20"
+    }
+  ],
+  "source_line": "레인저스, 연합뉴스",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-minsu-20261228.png",
+  "seq": 50,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "51322103f6f9ab3a4c3f7564df649c2960823083c3c9ad3b0f651e7907ccffad"
+}

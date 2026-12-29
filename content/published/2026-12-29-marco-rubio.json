@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "name": "마코 루비오",
+  "slug": "marco-rubio",
+  "published_at": "2026-12-29",
+  "category": "international",
+  "subtitle": "제72대 미국 국무장관",
+  "article_title": "쿠바 이민자의 아들, 미국 최초의 라틴계 국무장관이 되다",
+  "description": [
+    "마코 루비오는 1971년 미국 마이애미에서 쿠바 이민자 부모 사이에 태어났습니다.",
+    "연방 상원의원을 14년 지낸 뒤 2025년 1월 국무장관에 취임했습니다.",
+    "2026년 12월 28일 미군의 쿠바 군사시설 공격으로 다시 주목받고 있습니다."
+  ],
+  "keywords": [
+    "마코 루비오",
+    "미국 국무장관",
+    "쿠바계 미국인",
+    "도널드 트럼프",
+    "미국 상원"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "부모의 미국 이주",
+      "value": "1956",
+      "unit": "년",
+      "lines": [
+        "쿠바에서 미국으로 이민",
+        "1959년 쿠바 혁명 이전"
+      ],
+      "source_ids": [
+        "b5"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "연방 상원의원 재임",
+      "value": "14",
+      "unit": "년",
+      "lines": [
+        "2011년 1월~2025년 1월",
+        "플로리다주에서 3선"
+      ],
+      "source_ids": [
+        "b2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "상원 인준 표결",
+      "value": "99대 0",
+      "unit": "",
+      "lines": [
+        "2025년 1월 20일",
+        "찬성 99표, 반대 0표"
+      ],
+      "source_ids": [
+        "b1",
+        "b6"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "트럼프와 대선 경선",
+      "value": "2016",
+      "unit": "년",
+      "lines": [
+        "공화당 후보 자리 놓고 경쟁",
+        "지금은 트럼프 정부 국무장관"
+      ],
+      "source_ids": [
+        "b2",
+        "b6"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "미국 국무장관",
+      "value": "72",
+      "unit": "대",
+      "lines": [
+        "2025년 1월 21일 취임",
+        "2기 내각 첫 상원 인준"
+      ],
+      "source_ids": [
+        "b1",
+        "b4"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "라틴계 국무장관",
+      "value": "1",
+      "unit": "호",
+      "lines": [
+        "미국 역사상 처음",
+        "마이애미 출생 쿠바계"
+      ],
+      "source_ids": [
+        "b6",
+        "b4"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/marco-rubio-20261229.jpg",
+    "cutout": "portraits/cutouts/marco-rubio-20261229.png",
+    "credit": "U.S. Department of State",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Andrii_Sybiha_Foreign_Minister_of_Ukraine_meets_United_States_Secretary_of_State_Marco_Rubio_in_Antalya,_Turkey_on_May_14,_2025.jpg",
+    "usage_rights": "Public domain(미국 연방정부 저작물). 변경 사항: 배경 제거, 인물만 자름.",
+    "layout": {
+      "scale": 0.76,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "미국 국무부 — Secretary of State Marco Rubio",
+      "url": "https://www.state.gov/foreign-affairs-day-2025",
+      "as_of": "2025"
+    },
+    {
+      "id": "b2",
+      "name": "미국 하원 역사실 — RUBIO, Marco",
+      "url": "https://history.house.gov/People/Detail/15032401309",
+      "as_of": "2026-12-29"
+    },
+    {
+      "id": "b4",
+      "name": "MCC — Marco Rubio",
+      "url": "https://www.mcc.gov/about/profile/bio-rubio-marco/",
+      "as_of": "2026-12-29"
+    },
+    {
+      "id": "b5",
+      "name": "주헝가리 미국대사관 — America's New Secretary of State",
+      "url": "https://hu.usembassy.gov/marco-rubio-americas-new-secretary-of-state/",
+      "as_of": "2025-02-05"
+    },
+    {
+      "id": "b6",
+      "name": "AP — 상원, 루비오 국무장관 인준",
+      "url": "https://apnews.com/article/39c378e19d0327a7f091f302daf8ca3e",
+      "as_of": "2025-01-21"
+    },
+    {
+      "id": "b8",
+      "name": "PBS — What we know about the U.S. military strike on Cuba",
+      "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+      "as_of": "2026-12-28"
+    }
+  ],
+  "source_line": "미국 국무부, 미국 하원 역사실, AP, PBS",
+  "featured": true,
+  "status": "published",
+  "image": "images/marco-rubio-20261229.png",
+  "seq": 52,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "fa521a1dc554e893f2c5435c71180fad53615d6c7a295c1e71dfa660cd1871a8"
+}

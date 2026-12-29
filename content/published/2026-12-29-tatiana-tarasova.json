@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "name": "타티야나 타라소바",
+  "slug": "tatiana-tarasova",
+  "published_at": "2026-12-29",
+  "category": "sports",
+  "subtitle": "러시아 피겨스케이팅의 전설적 지도자",
+  "article_title": "올림픽 금메달 7차례, 빙판 위에서 보낸 지도자 인생 60년",
+  "description": [
+    "피겨스케이팅 지도자 타티야나 타라소바가 2026년 12월 27일 별세했습니다.",
+    "제자들은 올림픽 금메달을 7차례 땄고, 아사다 마오도 그의 지도를 받았습니다.",
+    "김연아의 밴쿠버 올림픽 점수에 의문을 제기해 한국에서 논란이 되기도 했습니다."
+  ],
+  "keywords": [
+    "타티야나 타라소바",
+    "피겨스케이팅",
+    "아사다 마오",
+    "러시아",
+    "올림픽"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "세상을 떠난 나이",
+      "value": "79",
+      "unit": "세",
+      "lines": [
+        "1947년 2월 13일 출생",
+        "2026년 12월 27일 별세"
+      ],
+      "source_ids": [
+        "a1",
+        "a5"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "제자들의 올림픽 금메달",
+      "value": "7",
+      "unit": "회",
+      "lines": [
+        "페어 2회, 아이스댄스 3회",
+        "남자 싱글 2회"
+      ],
+      "source_ids": [
+        "a2",
+        "a5"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "지도자 생활",
+      "value": "약 60",
+      "unit": "년",
+      "lines": [
+        "부상으로 선수 생활 마감",
+        "1967년부터 지도자의 길"
+      ],
+      "source_ids": [
+        "a2"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "아버지의 올림픽 우승",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "소련 아이스하키 대표팀 코치",
+        "1964·1968·1972년 우승"
+      ],
+      "source_ids": [
+        "a6",
+        "a7"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "명예의 전당 헌액",
+      "value": "2008",
+      "unit": "년",
+      "lines": [
+        "세계 피겨스케이팅",
+        "명예의 전당에 이름 올려"
+      ],
+      "source_ids": [
+        "a3",
+        "a2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "아사다 마오 은메달",
+      "value": "2010",
+      "unit": "년",
+      "lines": [
+        "밴쿠버 동계올림픽",
+        "김연아에 이어 2위"
+      ],
+      "source_ids": [
+        "a2",
+        "a5"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/tatiana-tarasova-20261229.jpg",
+    "cutout": "portraits/cutouts/tatiana-tarasova-20261229.png",
+    "credit": "duma.gov.ru / CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Opening_of_exhibition_to_100th_anniversary_of_Anatoly_Tarasov_03.jpg",
+    "usage_rights": "CC BY 4.0. 출처 duma.gov.ru(2018-11-27). 변경 사항: 배경 제거, 인물만 자름.",
+    "layout": {
+      "scale": 0.66,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "러시아 피겨스케이팅연맹 — 타라소바 부고",
+      "url": "https://fsrussia.ru/news/ushla-iz-zhizni-tarasova-tat-yana-anatol-evna/",
+      "as_of": "2026-12-27"
+    },
+    {
+      "id": "a2",
+      "name": "러시아 피겨스케이팅연맹 간행물 2015년 3호 37쪽",
+      "url": "https://fsrussia.ru/files/mfk_magazine/wfk_3_2015.pdf#page=37",
+      "as_of": "2015"
+    },
+    {
+      "id": "a3",
+      "name": "미국 피겨스케이팅협회 — World Figure Skating Hall of Fame",
+      "url": "https://usfigureskating.org/sports/2025/9/18/world-figure-skating-hall-of-fame.aspx",
+      "as_of": "2025-09-18"
+    },
+    {
+      "id": "a5",
+      "name": "연합뉴스 — '러시아 피겨 대모' 타라소바 별세",
+      "url": "https://www.yna.co.kr/view/AKR20261228047500007",
+      "as_of": "2026-12-28"
+    },
+    {
+      "id": "a6",
+      "name": "러시아 아이스하키연맹 — Anatoly Tarasov",
+      "url": "https://en.fhr.ru/news/item/2541/",
+      "as_of": "2016-12-10"
+    },
+    {
+      "id": "a7",
+      "name": "Olympedia — Anatoly Tarasov",
+      "url": "https://www.olympedia.org/athletes/5000048",
+      "as_of": "2026-12-29"
+    }
+  ],
+  "source_line": "러시아 피겨스케이팅연맹, 미국 피겨스케이팅협회, 연합뉴스, Olympedia",
+  "featured": true,
+  "status": "published",
+  "image": "images/tatiana-tarasova-20261229.png",
+  "seq": 51,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "527e098c5b4df649ab4f7866b9305c931e4078e327c7f5f113f7ea7a1548eed2"
+}

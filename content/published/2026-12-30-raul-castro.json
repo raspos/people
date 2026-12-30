@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "name": "라울 카스트로",
+  "slug": "raul-castro",
+  "published_at": "2026-12-30",
+  "category": "international",
+  "subtitle": "전 쿠바 국가평의회 의장",
+  "article_title": "54년 만에 미국과 국교를 복원했던 95세의 쿠바 혁명가",
+  "description": [
+    "라울 카스트로는 형 피델과 쿠바 혁명을 이끌고 국가평의회 의장을 지냈습니다.",
+    "경제 개혁과 대미 관계 개선을 추진했지만, 일당 체제와 강압 통치로 비판받았습니다.",
+    "1996년 민간기 격추 사건으로 미국에서 기소됐고, 이달 미군의 쿠바 공습으로 다시 주목받고 있습니다."
+  ],
+  "keywords": [
+    "라울 카스트로",
+    "쿠바",
+    "피델 카스트로",
+    "미국 쿠바 관계",
+    "버락 오바마"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "현재 나이",
+      "value": "95",
+      "unit": "세",
+      "lines": [
+        "1931년 6월 3일 쿠바 비란 출생",
+        "피델 카스트로의 동생"
+      ],
+      "source_ids": [
+        "b1",
+        "b2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "국방장관 재임",
+      "value": "약 49",
+      "unit": "년",
+      "lines": [
+        "1959년부터 2008년까지",
+        "쿠바 혁명무력부 장관"
+      ],
+      "source_ids": [
+        "b2"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "국가평의회 의장 재임",
+      "value": "10",
+      "unit": "년",
+      "lines": [
+        "2008년 2월~2018년 4월",
+        "2006년부터 직무 대행"
+      ],
+      "source_ids": [
+        "b1"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "오바마와 야구 관람",
+      "value": "2016",
+      "unit": "년",
+      "lines": [
+        "3월 22일 아바나에서",
+        "탬파베이와 쿠바 대표팀 경기"
+      ],
+      "source_ids": [
+        "b4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "미국과 국교 복원까지",
+      "value": "54",
+      "unit": "년",
+      "lines": [
+        "1961년 1월 단교",
+        "2015년 7월 20일 복원"
+      ],
+      "source_ids": [
+        "b3"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "공산당 제1서기 퇴임",
+      "value": "2021",
+      "unit": "년",
+      "lines": [
+        "후임은 디아스카넬",
+        "현 쿠바 대통령"
+      ],
+      "source_ids": [
+        "b5",
+        "b7",
+        "b6"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/raul-castro-20261230.jpg",
+    "cutout": "portraits/cutouts/raul-castro-20261230.png",
+    "credit": "엘살바도르 대통령실(2016-06-04 촬영), CC0 1.0(creativecommons.org/publicdomain/zero/1.0), 배경 제거·자르기",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raul-castro-2016.jpg",
+    "usage_rights": "CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ 변경 사항: 배경 제거, 상반신만 자름.",
+    "layout": {
+      "scale": 0.5,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "b1",
+      "name": "EBSCO — Raúl Castro",
+      "url": "https://www.ebsco.com/research-starters/politics-and-government/raul-castro/",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "b2",
+      "name": "Biography — Raúl Castro",
+      "url": "https://www.biography.com/political-figures/raul-castro",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "b3",
+      "name": "미국 국무부 역사실 — Cuba",
+      "url": "https://history.state.gov/countries/cuba",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "b4",
+      "name": "The American Presidency Project — 2016년 3월 22일 백악관 일정",
+      "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2832",
+      "as_of": "2016-03-22"
+    },
+    {
+      "id": "b5",
+      "name": "AP·유로뉴스 — 라울 카스트로 제1서기 사임",
+      "url": "https://www.euronews.com/2021/04/16/raul-castro-confirms-he-s-resigning-ending-long-era-in-cuba",
+      "as_of": "2021-04-16"
+    },
+    {
+      "id": "b6",
+      "name": "연합뉴스 — 라울 카스트로 관련 보도",
+      "url": "https://www.yna.co.kr/view/AKR20261230004900087",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "b7",
+      "name": "알자지라 — Cuba has a new leader and it's not a Castro",
+      "url": "https://aljazeera.com/news/2021/4/19/cuba-has-a-new-leader-and-its-not-a-castro",
+      "as_of": "2021-04-19"
+    }
+  ],
+  "source_line": "EBSCO, Biography, 미국 국무부 역사실, AP, 연합뉴스",
+  "featured": true,
+  "status": "published",
+  "image": "images/raul-castro-20261230.png",
+  "seq": 54,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "156ad92266b572160409a5c58e108da81c87780e4e851c45581036890965f746"
+}

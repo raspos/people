@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "name": "김연경",
+  "slug": "kim-yeon-koung",
+  "published_at": "2026-12-30",
+  "category": "sports",
+  "subtitle": "배구 여제에서 연예대상 수상자로",
+  "article_title": "배구 MVP 7회, 이제는 연예대상까지…김연경의 새로운 전성기",
+  "description": [
+    "김연경이 '신인감독 김연경2'로 2026 MBC 방송연예대상 대상을 받았습니다.",
+    "2012년 런던과 2020년 도쿄 올림픽에서 한국의 4강 진출을 이끌었습니다.",
+    "2025년 은퇴했고, 등번호 10번은 흥국생명의 영구 결번이 됐습니다."
+  ],
+  "keywords": [
+    "김연경",
+    "MBC 방송연예대상",
+    "신인감독 김연경2",
+    "흥국생명",
+    "배구"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "여성 운동선수 출신 대상",
+      "value": "1",
+      "unit": "호",
+      "lines": [
+        "MBC 방송연예대상 첫 사례",
+        "강호동 이후 18년 만의 선수 출신"
+      ],
+      "source_ids": [
+        "a1",
+        "a3"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "V리그 정규리그 MVP",
+      "value": "7",
+      "unit": "회",
+      "lines": [
+        "챔피언결정전 MVP는",
+        "별도로 4차례 수상"
+      ],
+      "source_ids": [
+        "a4"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "런던 올림픽 득점",
+      "value": "207",
+      "unit": "점",
+      "lines": [
+        "2012년 8경기 기록",
+        "4위 팀에서 대회 MVP"
+      ],
+      "source_ids": [
+        "a6",
+        "a5"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "프로 데뷔 첫해",
+      "value": "6",
+      "unit": "관왕",
+      "lines": [
+        "정규리그·챔프전 MVP, 신인상",
+        "득점상, 공격상, 서브상"
+      ],
+      "source_ids": [
+        "a4"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "V리그 통산 득점",
+      "value": "5314",
+      "unit": "점",
+      "lines": [
+        "국내 8시즌 241경기",
+        "해외 리그 기록은 제외"
+      ],
+      "source_ids": [
+        "a4",
+        "a8"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "흥국생명 영구 결번",
+      "value": "10",
+      "unit": "번",
+      "lines": [
+        "2025년 10월 18일",
+        "공식 은퇴식에서 지정"
+      ],
+      "source_ids": [
+        "a4",
+        "a7"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/kim-yeon-koung-20261230.jpg",
+    "cutout": "portraits/cutouts/kim-yeon-koung-20261230.png",
+    "credit": "매맞는고참(2014-08-02 촬영), CC BY 4.0(creativecommons.org/licenses/by/4.0), 배경 제거·자르기",
+    "source_url": "https://commons.wikimedia.org/wiki/File:월드그랑프리2_(8).jpg",
+    "usage_rights": "CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ 변경 사항: 배경 제거, 인물만 자름. 2014 월드그랑프리 사진.",
+    "layout": {
+      "scale": 0.76,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "MBC — 2026 MBC 방송연예대상 수상내역",
+      "url": "https://www.imbc.com/broad/tv/ent/template/2026mbc/ent/winner/",
+      "as_of": "2026-12-29"
+    },
+    {
+      "id": "a3",
+      "name": "연합뉴스 — 김연경, 여성 운동선수 최초 MBC 연예대상",
+      "url": "https://www.yna.co.kr/view/AKR20261230003800005",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "a4",
+      "name": "연합뉴스 — 김연경 등번호 10번 영구 결번",
+      "url": "https://www.yna.co.kr/view/AKR20251013166101007",
+      "as_of": "2025-10-14"
+    },
+    {
+      "id": "a5",
+      "name": "FIVB — Kim Yeon-Koung",
+      "url": "https://www.fivb.com/kim-yeon-koung/",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "a6",
+      "name": "The Korea Times — Kim Yeon-koung scores 207 points",
+      "url": "https://www.koreatimes.co.kr/sports/20120812/volleyball-player-kim-yeon-koung-scores-207-points",
+      "as_of": "2012-08-12"
+    },
+    {
+      "id": "a7",
+      "name": "일간스포츠 — 김연경 공식 은퇴식",
+      "url": "https://isplus.com/article/view/isp202510190099",
+      "as_of": "2025-10-19"
+    },
+    {
+      "id": "a8",
+      "name": "한국배구연맹(KOVO) — 선수 기록, 김연경 출전 8시즌 합산",
+      "url": "https://kovo.co.kr/stats/players?department=points&seasons=002%2C003%2C004%2C005%2C017%2C019%2C020%2C021&careerType=all_time",
+      "as_of": "2026-12-30"
+    }
+  ],
+  "source_line": "MBC, 연합뉴스, FIVB, 코리아타임스, 일간스포츠",
+  "featured": true,
+  "status": "published",
+  "image": "images/kim-yeon-koung-20261230.png",
+  "seq": 53,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "f41dfac23f30b240b92a7f796b5dd624257fb3dda1da333cdb341c4528dfd8d4"
+}

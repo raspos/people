@@ -107,7 +107,7 @@
   "portrait": {
     "original": "portraits/originals/tatiana-tarasova-20261229.jpg",
     "cutout": "portraits/cutouts/tatiana-tarasova-20261229.png",
-    "credit": "duma.gov.ru / CC BY 4.0",
+    "credit": "duma.gov.ru / CC BY 4.0 (배경 제거·자르기)",
     "source_url": "https://commons.wikimedia.org/wiki/File:Opening_of_exhibition_to_100th_anniversary_of_Anatoly_Tarasov_03.jpg",
     "usage_rights": "CC BY 4.0. 출처 duma.gov.ru(2018-11-27). 변경 사항: 배경 제거, 인물만 자름.",
     "layout": {
@@ -160,5 +160,5 @@
   "image": "images/tatiana-tarasova-20261229.png",
   "seq": 51,
   "discover_missing": "editorial-skip",
-  "discover_approval": "527e098c5b4df649ab4f7866b9305c931e4078e327c7f5f113f7ea7a1548eed2"
+  "discover_approval": "2626b6472b6e93cee0105f7b5dacc3c5b0398d729e899bb02870ca4fd9a705ff"
 }

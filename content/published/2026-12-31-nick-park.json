@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "name": "닉 파크",
+  "slug": "nick-park",
+  "published_at": "2026-12-31",
+  "category": "culture",
+  "subtitle": "다락방 소년에서 오스카 4회 수상 감독으로",
+  "article_title": "월레스와 그로밋 첫 편에만 6년…오스카 4회 거장, 68세에 기사 작위",
+  "description": [
+    "닉 파크는 부모님 집 다락방에서 애니메이션을 만들던 소년이었습니다.",
+    "1985년 아드만 스튜디오에 합류해 월레스와 그로밋, 치킨 런 등을 만들었습니다.",
+    "영국의 2027년 신년 서훈 명단에서 기사 작위 수여 대상자로 선정됐습니다."
+  ],
+  "keywords": [
+    "닉 파크",
+    "월레스와 그로밋",
+    "아드만 스튜디오",
+    "아카데미상",
+    "영국 기사 작위"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "아카데미상 수상",
+      "value": "4",
+      "unit": "회",
+      "lines": [
+        "단편 1991·1994·1996년",
+        "장편 2006년(시상식 기준)"
+      ],
+      "source_ids": [
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a2"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "1991년 오스카 동시 후보",
+      "value": "2",
+      "unit": "편",
+      "lines": [
+        "'Creature Comforts' 수상",
+        "'화려한 외출'도 후보"
+      ],
+      "source_ids": [
+        "a3"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "월레스와 그로밋 첫 작품",
+      "value": "6",
+      "unit": "년",
+      "lines": [
+        "'화려한 외출' 제작 시작부터",
+        "1990년 TV 방송까지"
+      ],
+      "source_ids": [
+        "a7"
+      ]
+    },
+    {
+      "position": "right-top",
+      "type": "tmi",
+      "label": "첫 애니메이션 제작",
+      "value": "13",
+      "unit": "세",
+      "lines": [
+        "부모님 집 다락방에서 시작",
+        "당시 8mm 필름 활용"
+      ],
+      "source_ids": [
+        "a9",
+        "a10"
+      ]
+    },
+    {
+      "position": "right-middle",
+      "label": "기사 작위 대상자 선정",
+      "value": "68",
+      "unit": "세",
+      "lines": [
+        "2026년 12월 30일 명단 발표",
+        "1997년에는 CBE 받아"
+      ],
+      "source_ids": [
+        "a1",
+        "a2",
+        "a11"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "BBC 28일간 시청 수",
+      "value": "2160",
+      "unit": "만회",
+      "lines": [
+        "2024년 크리스마스 공개",
+        "신작 '복수의 날개'"
+      ],
+      "source_ids": [
+        "a8"
+      ]
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/nick-park-20261231.jpg",
+    "cutout": "portraits/cutouts/nick-park-20261231.png",
+    "credit": "Boungawa(2018-04-16 촬영), CC BY-SA 4.0(creativecommons.org/licenses/by-sa/4.0), 배경 제거·자르기·가장자리 색 보정",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nick_Park_2018.jpg",
+    "usage_rights": "CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ 변경 사항: 배경 제거, 자르기, 머리카락 가장자리에 비친 배경색 보정.",
+    "layout": {
+      "scale": 0.5,
+      "offset_x": -32,
+      "offset_y": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "a1",
+      "name": "영국 정부 — 2027년 신년 서훈 명단",
+      "url": "https://www.gov.uk/csv-preview/6b3559f41825cd19aaf71014/New_Year_Honours_List_2027.csv",
+      "as_of": "2026-12-30"
+    },
+    {
+      "id": "a2",
+      "name": "아드만 스튜디오 — Nick Park",
+      "url": "https://aardman.com/about/people/nick-park-biography",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a3",
+      "name": "아카데미 — 1991년 시상식",
+      "url": "https://www.oscars.org/oscars/ceremonies/1991",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a4",
+      "name": "아카데미 — 1994년 시상식",
+      "url": "https://www.oscars.org/oscars/ceremonies/1994",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a5",
+      "name": "아카데미 — 1996년 시상식",
+      "url": "https://www.oscars.org/oscars/ceremonies/1996",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a6",
+      "name": "아카데미 — 2006년 시상식",
+      "url": "https://www.oscars.org/oscars/ceremonies/2006",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a7",
+      "name": "월레스와 그로밋 — History",
+      "url": "https://wallaceandgromit.com/history/",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a8",
+      "name": "아드만 스튜디오 — '복수의 날개' BBC 28일 시청 수",
+      "url": "https://aardman.com/latest-news/2025/february/double-bafta-win-for-wallace-gromit-vengeance-most-fowl/",
+      "as_of": "2025-02-17"
+    },
+    {
+      "id": "a9",
+      "name": "British Animation Awards — Nick Park",
+      "url": "https://www.britishanimationawards.com/raising-the-baas/nick-park/",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "a10",
+      "name": "Royal Television Society — 2007 Craft & Design 수상자",
+      "url": "https://rts.org.uk/award/rts-craft-and-design-winners-2007",
+      "as_of": "2007-11-29"
+    },
+    {
+      "id": "a11",
+      "name": "위키백과 — Nick Park(생년월일)",
+      "url": "https://en.wikipedia.org/wiki/Nick_Park",
+      "as_of": "2026-12-31"
+    }
+  ],
+  "source_line": "영국 정부, 아드만 스튜디오, 월레스와 그로밋, 아카데미, BAA, RTS",
+  "featured": true,
+  "status": "published",
+  "image": "images/nick-park-20261231.png",
+  "seq": 55,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "7fea9d6d870e26a770f94f2814fdabbb410d9648dfb48e5fb2231cb2b9bb35ba"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "name": "양",
+  "slug": "sheep",
+  "published_at": "2027-01-01",
+  "category": "culture",
+  "subtitle": "2027년 정미년, 붉은 양의 해",
+  "article_title": "양 한 마리, 양 두 마리…양은 동료 50마리의 얼굴을 기억한다",
+  "description": [
+    "어젯밤 세다 잠든 양들을 오늘 다시 보면 알아볼 수 있을까요?",
+    "붉은 양의 해, 정미년 새해 첫 ‘오늘의 인물’로 양을 모셨습니다.",
+    "영국 케임브리지대 실험에서 양들은 사육사의 사진을 미리 익히지 않고도 낯선 사람의 사진과 구별해 냈습니다."
+  ],
+  "keywords": [
+    "양",
+    "정미년",
+    "붉은 양의 해",
+    "양띠",
+    "얼굴 기억",
+    "양털",
+    "세종실록"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "얼굴로 알아본 동료",
+      "value": "50",
+      "unit": "마리",
+      "lines": [
+        "실험에서 다른 양의 얼굴을",
+        "2년 넘게 기억"
+      ],
+      "source_ids": [
+        "memory"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "사람 얼굴 구별 정답률",
+      "value": "79.2",
+      "unit": "%",
+      "lines": [
+        "오바마 등 4명의 정면 사진을",
+        "익힌 양 8마리의 평균"
+      ],
+      "source_ids": [
+        "people",
+        "test"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "한 번에 깎은 양털 무게",
+      "value": "41.1",
+      "unit": "㎏",
+      "lines": [
+        "호주 양 크리스의 털",
+        "지금은 국립박물관 소장품"
+      ],
+      "source_ids": [
+        "record",
+        "wool"
+      ]
+    },
+    {
+      "position": "right-top",
+      "type": "tmi",
+      "label": "태종과 세종이 받은 양",
+      "value": "1052",
+      "unit": "마리",
+      "lines": [
+        "1419년 명나라 황제의 선물",
+        "관청에 나눠 기르게 함"
+      ],
+      "source_ids": [
+        "joseon"
+      ]
+    },
+    {
+      "position": "right-middle",
+      "label": "뉴질랜드의 양은 인구의",
+      "value": "4.4",
+      "unit": "배",
+      "lines": [
+        "2025년 6월 말 기준",
+        "인구 532만명, 양 2325만 마리"
+      ],
+      "source_ids": [
+        "nz1",
+        "nz2"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "전 세계 양(마리)",
+      "value": "13억6200만",
+      "unit": "",
+      "lines": [
+        "2024년 FAO 사육 통계",
+        "염소는 별도 집계"
+      ],
+      "source_ids": [
+        "fao"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "memory",
+      "name": "네이처 · 양의 얼굴 기억에 관한 연구",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11700543/",
+      "as_of": "2001-11-08"
+    },
+    {
+      "id": "people",
+      "name": "영국 왕립학회 오픈사이언스 · 양의 사람 얼굴 인식 실험",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717684/",
+      "as_of": "2017-11-08"
+    },
+    {
+      "id": "test",
+      "name": "영국 케임브리지대 · 유명인과 사육사 사진을 이용한 실험",
+      "url": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs",
+      "as_of": "2017-11-08"
+    },
+    {
+      "id": "record",
+      "name": "기네스 세계기록 · 양 한 마리에게서 한 번에 깎은 털의 무게",
+      "url": "https://www.guinnessworldrecords.com/world-records/most-wool-sheared-from-a-sheep-single-shearing",
+      "as_of": "2015-09-03"
+    },
+    {
+      "id": "wool",
+      "name": "호주 국립박물관 · 소장품이 된 크리스의 양털",
+      "url": "https://www.nma.gov.au/explore/collection/highlights/world-record-sheep-fleece",
+      "as_of": "2027-01-01"
+    },
+    {
+      "id": "joseon",
+      "name": "국사편찬위원회 · 세종실록 5권, 세종 1년 음력 8월 24일 두 번째 기사",
+      "url": "https://sillok.history.go.kr/id/wda_10108024_002",
+      "as_of": "2027-01-01"
+    },
+    {
+      "id": "fao",
+      "name": "유엔 식량농업기구(FAO) · 2024년 세계 가축 통계, Sheep 항목",
+      "url": "https://livestock.fao.org/",
+      "as_of": "2024년"
+    },
+    {
+      "id": "nz1",
+      "name": "뉴질랜드 통계청 · 2025년 6월 말 사육 양",
+      "url": "https://www.stats.govt.nz/information-releases/agricultural-production-statistics-year-to-june-2025/",
+      "as_of": "2025-06-30"
+    },
+    {
+      "id": "nz2",
+      "name": "뉴질랜드 통계청 · 2026년 9월 인구 추계 발표에 수록된 2025년 6월 말 개정치",
+      "url": "https://www.stats.govt.nz/information-releases/national-population-estimates-at-30-september-2026/",
+      "as_of": "2025-06-30"
+    }
+  ],
+  "source_line": "네이처, 케임브리지대, 기네스 세계기록, 세종실록, FAO, 뉴질랜드 통계청",
+  "verification": "양의 얼굴을 기억한 실험과 사람의 얼굴을 구별한 실험을 구분했습니다. 유명인 정면 사진 정답률은 79.22%, 사전 훈련이 없었던 사육사 사진은 71.8%입니다. 세계 사육 양 13억6199만1574마리는 100만 마리 단위로 반올림해 약 13억6200만 마리로 표기했습니다. 뉴질랜드의 양 2325만2000마리를 같은 날 추계인구 532만800명으로 나눠 소수 첫째 자리까지 표시했습니다. 세종실록의 양(羊)은 품종을 특정하지 않았습니다.",
+  "ai_usage": "AI를 활용해 자료를 찾고 원문과 수치를 대조했으며 문안과 인포그래픽 시안을 제작했습니다. 실제 사진에서 배경만 분리했습니다.",
+  "featured": true,
+  "status": "published",
+  "portrait": {
+    "original": "portraits/originals/sheep-20270101.jpg",
+    "cutout": "portraits/cutouts/sheep-20270101.png",
+    "credit": "Keven Law / Wikimedia Commons · CC BY-SA 2.0 · 2008년 5월 17일 촬영 · 배경 제거 및 자르기",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sheep,_Stodmarsh_6.jpg",
+    "usage_rights": "Sheep, Stodmarsh 6 / Keven Law / Wikimedia Commons · CC BY-SA 2.0 · 2008년 5월 17일 촬영 · 배경 제거 및 자르기 · https://creativecommons.org/licenses/by-sa/2.0/ · 배경을 제거한 편집 사진도 CC BY-SA 2.0으로 제공합니다.",
+    "layout": {
+      "scale": 0.792,
+      "offset_x": -44,
+      "offset_y": 0
+    }
+  },
+  "links": [
+    {
+      "name": "사진 원문 · Keven Law",
+      "url": "https://commons.wikimedia.org/wiki/File:Sheep,_Stodmarsh_6.jpg"
+    },
+    {
+      "name": "사진 이용 조건 · CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "name": "정미년 · 문화체육관광부 코리아넷",
+      "url": "https://www.korean-culture.org/koreanet/view.do?cateCode=&page=1&pageSize=10&photoPageSize=6&searchCondition=1&searchText=&searchType=null&seq=1056464&totalCount=0"
+    }
+  ],
+  "image": "images/sheep-20270101.png",
+  "seq": 57,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "99a5f4105270b72e5c391f56abeaa53cc9ab96223d927244f051b499c1fd3eb3"
+}

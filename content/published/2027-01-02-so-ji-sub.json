@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "published_at": "2027-01-02",
+  "status": "published",
+  "ai_usage": "AI로 원문과 수치를 대조하고 문안 및 고정 템플릿 인포그래픽을 제작했습니다. 실제 사진에서 대상 인물만 분리했습니다.",
+  "name": "소지섭",
+  "slug": "so-ji-sub",
+  "category": "culture",
+  "subtitle": "배우 데뷔 30년 차, 첫 SBS 연기대상",
+  "article_title": "수영 선수에서 배우로…30년 차에 첫 SBS 대상",
+  "description": [
+    "고교 시절 수영 선수였던 소지섭은 친구의 권유로 청바지 모델에 도전했습니다.",
+    "드라마 ‘김부장’으로 자신이 연기를 시작한 SBS에서 처음 대상을 받았습니다.",
+    "신인상과 최우수상을 거쳐 마침내 채운 마지막 빈자리입니다."
+  ],
+  "keywords": [
+    "소지섭",
+    "김부장",
+    "SBS 연기대상",
+    "수영",
+    "드라마"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "연기 데뷔 연차",
+      "value": "30",
+      "unit": "년 차",
+      "lines": [
+        "1997년 SBS 드라마 ‘모델’",
+        "2026년 첫 SBS 대상"
+      ],
+      "source_ids": [
+        "sbs",
+        "yna"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "‘김부장’ 최종회 시청률",
+      "value": "23.0",
+      "unit": "%",
+      "lines": [
+        "닐슨코리아 전국 기준",
+        "수도권은 23.4%"
+      ],
+      "source_ids": [
+        "ratings"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "MBC 대상 이후",
+      "value": "8",
+      "unit": "년",
+      "lines": [
+        "2018년 ‘내 뒤에 테리우스’",
+        "2026년 SBS 대상"
+      ],
+      "source_ids": [
+        "mbc",
+        "sbs"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "고교 전국체전 수영",
+      "value": "3",
+      "unit": "위",
+      "lines": [
+        "고3 때 수영 대회 동메달",
+        "2022년 유퀴즈에서 회고"
+      ],
+      "source_ids": [
+        "swim"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "이전 SBS 최우수상",
+      "value": "3",
+      "unit": "회",
+      "lines": [
+        "신인상·최우수상 거쳐",
+        "2026년 첫 SBS 대상"
+      ],
+      "source_ids": [
+        "yna"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "‘김부장’ 수상 기록",
+      "value": "8",
+      "unit": "관왕",
+      "lines": [
+        "2026 SBS 연기대상",
+        "작품 전체 수상 합계"
+      ],
+      "source_ids": [
+        "sbs",
+        "yna"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sbs",
+      "name": "SBS · 2026 SBS 연기대상 종합",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919321",
+      "as_of": "2027-01-01"
+    },
+    {
+      "id": "yna",
+      "name": "연합뉴스 · 첫 SBS 대상과 이전 최우수상",
+      "url": "https://www.yna.co.kr/view/AKR20270101003400005",
+      "as_of": "2027-01-01"
+    },
+    {
+      "id": "ratings",
+      "name": "SBS · 김부장 종영 시청률",
+      "url": "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1008676010",
+      "as_of": "2026-07-27"
+    },
+    {
+      "id": "mbc",
+      "name": "MBC · 2018 MBC 연기대상",
+      "url": "https://enews.imbc.com/News/RetrieveNewsInfo/251244",
+      "as_of": "2018-12-31"
+    },
+    {
+      "id": "swim",
+      "name": "매일경제 스타투데이 · 유퀴즈 소지섭 본인 발언",
+      "url": "https://www.mk.co.kr/news/broadcasting-service/10486311",
+      "as_of": "2022-10-12"
+    }
+  ],
+  "source_line": "SBS, 연합뉴스, MBC, 매일경제 스타투데이",
+  "verification": "30년 차는 1997년 연기 데뷔를 1년 차로 포함한 2026년 기준(경과 29년)입니다. 이번은 생애 최초 대상이 아닌 첫 SBS 대상입니다. 8관왕은 소지섭 개인이 아닌 김부장 작품 전체입니다. 수영 3위는 2022년 방송에서 본인이 밝힌 내용으로 종목은 특정하지 않았습니다.",
+  "featured": false,
+  "links": [
+    {
+      "name": "사진 원문 · 4season_santa",
+      "url": "https://commons.wikimedia.org/wiki/File:So_Ji-sub_at_2011_Busan_International_Film_Festival.jpg"
+    },
+    {
+      "name": "사진 이용 조건 · CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/so-ji-sub-20270102.jpg",
+    "cutout": "portraits/cutouts/so-ji-sub-20270102.png",
+    "credit": "4season_santa / Wikimedia Commons · CC BY-SA 2.0 · 2011년 10월 7일 촬영 · 배경 제거",
+    "source_url": "https://commons.wikimedia.org/wiki/File:So_Ji-sub_at_2011_Busan_International_Film_Festival.jpg",
+    "usage_rights": "4season_santa · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/ · 배경을 제거한 사진 및 이를 포함한 인포그래픽은 CC BY-SA 2.0으로 제공합니다.",
+    "layout": {
+      "scale": 0.78,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "image": "images/so-ji-sub-20270102.png",
+  "seq": 58,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "e64a6964a3be6dd243ed9e572acb426acae1cdc4111b101e0c0d89e265c59b32"
+}

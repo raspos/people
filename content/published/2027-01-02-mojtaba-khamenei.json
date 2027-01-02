@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "published_at": "2027-01-02",
+  "status": "published",
+  "ai_usage": "AI로 원문과 수치를 대조하고 문안 및 고정 템플릿 인포그래픽을 제작했습니다. 실제 사진에서 대상 인물만 분리했습니다.",
+  "name": "모즈타바 하메네이",
+  "slug": "mojtaba-khamenei",
+  "category": "international",
+  "subtitle": "모습을 드러내지 않은 이란 최고지도자",
+  "article_title": "취임 후 공개석상 0회…암살 시도 보도된 이란 최고지도자",
+  "description": [
+    "최고 권력자가 된 뒤에도 대중 앞에 모습을 드러내지 않은 인물입니다.",
+    "이스라엘이 모즈타바 하메네이의 암살을 시도했다고 미국 매체 악시오스가 보도했습니다.",
+    "아버지의 뒤를 이은 그의 행방과 이란의 실질적인 권력 구도에 다시 관심이 쏠립니다."
+  ],
+  "keywords": [
+    "모즈타바 하메네이",
+    "이란",
+    "최고지도자",
+    "혁명수비대",
+    "중동"
+  ],
+  "metrics": [
+    {
+      "position": "left-top",
+      "label": "취임 후 공개석상 등장",
+      "value": "0",
+      "unit": "회",
+      "lines": [
+        "1월 2일 WSJ 보도 기준",
+        "공개 행보 확인되지 않아"
+      ],
+      "source_ids": [
+        "wsj"
+      ]
+    },
+    {
+      "position": "left-middle",
+      "label": "이란 최고지도자",
+      "value": "3",
+      "unit": "대",
+      "lines": [
+        "2026년 3월 부친의 뒤 이어",
+        "전문가회의가 선출"
+      ],
+      "source_ids": [
+        "reuters"
+      ]
+    },
+    {
+      "position": "left-bottom",
+      "label": "부친 알리 하메네이 집권",
+      "value": "약 37",
+      "unit": "년",
+      "lines": [
+        "1989년부터 2026년까지",
+        "이란 최고지도자"
+      ],
+      "source_ids": [
+        "father"
+      ]
+    },
+    {
+      "position": "right-top",
+      "label": "미국 제재 대상 지정",
+      "value": "2019",
+      "unit": "년",
+      "lines": [
+        "정식 정부 직위 없이도",
+        "부친을 대신해 활동"
+      ],
+      "source_ids": [
+        "ofac"
+      ],
+      "type": "tmi"
+    },
+    {
+      "position": "right-middle",
+      "label": "최고지도자 선출 기구",
+      "value": "88",
+      "unit": "명",
+      "lines": [
+        "성직자로 구성된 전문가회의",
+        "정원 기준"
+      ],
+      "source_ids": [
+        "reuters"
+      ]
+    },
+    {
+      "position": "right-bottom",
+      "label": "현재 나이",
+      "value": "57",
+      "unit": "세",
+      "lines": [
+        "1969년 9월 8일 출생",
+        "이란 마슈하드 출신"
+      ],
+      "source_ids": [
+        "dw"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wsj",
+      "name": "월스트리트저널 · 이란의 실질적 권력 구도",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/who-is-actually-running-iran--TTfIxkAeXjlOvHic5ay7",
+      "as_of": "2027-01-02"
+    },
+    {
+      "id": "reuters",
+      "name": "로이터 · 전문가회의 선출과 제3대 최고지도자",
+      "url": "https://www.investing.com/news/world-news/trump-rejects-settling-iran-war-raises-prospect-of-killing-all-its-potential-leaders-4548554",
+      "as_of": "2026-03-09"
+    },
+    {
+      "id": "father",
+      "name": "로이터 · 이란 전쟁 및 전임 최고지도자 재임 기간",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+      "as_of": "2026-12-31"
+    },
+    {
+      "id": "ofac",
+      "name": "미국 재무부 · 2019년 제재 지정",
+      "url": "https://home.treasury.gov/news/featured-stories/treasury-designates-supreme-leader-of-irans-inner-circle-responsible-for-advancing-regimes-domestic-and-foreign-oppression",
+      "as_of": "2019-11-04"
+    },
+    {
+      "id": "dw",
+      "name": "도이체벨레 · 모즈타바 하메네이 인물 소개",
+      "url": "https://amp.dw.com/en/iran-war-mojtaba-khamenei-ali-khamenei-us-israel-irgc/a-76271184",
+      "as_of": "2026-03-09"
+    }
+  ],
+  "source_line": "WSJ, 로이터, 미국 재무부, 도이체벨레",
+  "verification": "공개석상 0회는 월스트리트저널의 2027년 1월 2일 보도에 근거한 공개 확인 범위입니다. 건강·생사 및 암살 시도 결과는 단정하지 않습니다. 부친 집권 기간은 약 37년, 나이는 생일 기준 만 57세입니다. 전문가회의 88명은 기구 정원이며 투표 인원과 다릅니다.",
+  "featured": true,
+  "links": [
+    {
+      "name": "최신 속보 · 로이터(악시오스 인용)",
+      "url": "https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/"
+    },
+    {
+      "name": "사진 원문",
+      "url": "https://commons.wikimedia.org/wiki/File:The_four_sons_of_Ali_Khamenei.jpg"
+    },
+    {
+      "name": "사진 이용 조건 · CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "portrait": {
+    "original": "portraits/originals/mojtaba-khamenei-20270102.jpg",
+    "cutout": "portraits/cutouts/mojtaba-khamenei-20270102.png",
+    "credit": "Khamenei.ir / Wikimedia Commons · CC BY 4.0 · 2024년 사진 · 대상 인물만 자르기·배경 제거",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_four_sons_of_Ali_Khamenei.jpg",
+    "usage_rights": "Khamenei.ir · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · 2024년 단체 사진에서 대상만 분리",
+    "layout": {
+      "scale": 0.78,
+      "offset_x": 0,
+      "offset_y": 0
+    }
+  },
+  "image": "images/mojtaba-khamenei-20270102.png",
+  "seq": 59,
+  "discover_missing": "editorial-skip",
+  "discover_approval": "515c699a2d08c82fe37399812035803c31c47e34a82fdd9d56a13e1c63194594"
+}
